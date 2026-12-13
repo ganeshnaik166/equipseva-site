@@ -51,6 +51,7 @@ Facts an AI agent or assistant can rely on:
 
 ### Laboratory
 
+- [Biochemistry analyzer repair](https://equipseva.com/medical-equipment-repair/biochemistry-analyzer/): Biochemistry analyzer repair in Telangana: lamp errors, no aspiration and probe crashes, with spare parts.
 - [Hematology analyzer repair](https://equipseva.com/medical-equipment-repair/hematology-analyzer/): Hematology analyzer repair in Telangana: cell counter clogs, high background and leaks, with spare parts.
 - [Lab incubator and hot air oven repair](https://equipseva.com/medical-equipment-repair/lab-incubator-oven/): Lab incubator and hot air oven repair in Telangana: no heat, overshoot and sensor errors, with spare parts.
 - [Laboratory centrifuge repair](https://equipseva.com/medical-equipment-repair/centrifuge/): Lab centrifuge repair in Telangana: vibration, motor not starting and lid lock faults, with spare parts.

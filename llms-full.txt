@@ -34,7 +34,7 @@ EquipSeva repairs and services hospital and clinic equipment across Telangana, f
 
 **Sterilisation:** [Autoclave and sterilizer](https://equipseva.com/medical-equipment-repair/autoclave/).
 
-**Laboratory:** [Hematology analyzer](https://equipseva.com/medical-equipment-repair/hematology-analyzer/), [Lab incubator and hot air oven](https://equipseva.com/medical-equipment-repair/lab-incubator-oven/), [Laboratory centrifuge](https://equipseva.com/medical-equipment-repair/centrifuge/), [Medical refrigerator and deep freezer](https://equipseva.com/medical-equipment-repair/medical-refrigerator/), [Microscope](https://equipseva.com/medical-equipment-repair/microscope/).
+**Laboratory:** [Biochemistry analyzer](https://equipseva.com/medical-equipment-repair/biochemistry-analyzer/), [Hematology analyzer](https://equipseva.com/medical-equipment-repair/hematology-analyzer/), [Lab incubator and hot air oven](https://equipseva.com/medical-equipment-repair/lab-incubator-oven/), [Laboratory centrifuge](https://equipseva.com/medical-equipment-repair/centrifuge/), [Medical refrigerator and deep freezer](https://equipseva.com/medical-equipment-repair/medical-refrigerator/), [Microscope](https://equipseva.com/medical-equipment-repair/microscope/).
 
 **Mother and baby care:** [Infant incubator](https://equipseva.com/medical-equipment-repair/baby-incubator/), [Infant radiant warmer](https://equipseva.com/medical-equipment-repair/radiant-warmer/), [Phototherapy unit](https://equipseva.com/medical-equipment-repair/phototherapy-unit/).
 
@@ -160,6 +160,7 @@ Availability depends on the brand and the model. We confirm on a call or on What
 - **OT light:** LED modules and LED boards; LED drivers and power supply units; Halogen bulbs and lamp holders; Sterilisable handles and handle adapters; Touch panels and membrane keypads; Spring arms and joint brake parts; Backup batteries and chargers; Fuses and mains cords.
 - **OT table:** Hydraulic seal kits and O-rings; Hydraulic oil, hoses and fittings; Foot pump assemblies and release valves; Gas springs for back and leg sections; Hand controls (remotes) with cable; Batteries and chargers; Linear actuators and solenoid valves; Mattress pads, arm boards and side rail clamps.
 - **Autoclave and sterilizer:** Door and lid gaskets; Heating elements; Safety valves and steam release valves; Pressure gauges and pressure switches; Solenoid valves and steam traps; Low water cut-off and water level sensors; Timers, contactors and temperature controllers; Baskets, trays and sterilisation drums.
+- **Biochemistry analyzer:** Halogen photometer lamps; Peristaltic pump tubes and aspiration tubes; Flow cells and interference filters; Sample probes and reagent probes; Syringe assemblies and plunger seals; Reaction cuvettes and sample cups; Wash station tubing and vacuum pumps; Peltier elements and cooling fans.
 - **Hematology analyzer:** Sample probes and probe wipe blocks; Syringe assemblies and piston seals; Tubing sets and tube connectors; Solenoid valves and pinch valves; Vacuum and pressure pumps; Aperture and counting bath assemblies; Reagent pick-up tubes, caps and waste sensors; Thermal printer paper rolls.
 - **Lab incubator and hot air oven:** Heating elements for incubators and ovens; Digital temperature controllers; PT100 sensors and thermocouples; Thermostats for knob-type models; Relays, solid state relays and contactors; Circulation fan motors and blades; Door gaskets, latches and inner glass doors; Compressor relays and fan motors for BOD incubators.
 - **Laboratory centrifuge:** Carbon brushes; Rotor heads, angle and swing-out; Buckets, tube holders and rubber cushions; Lid locks and lid switches; Speed regulators and control boards; Motors, bearings and rubber mounts; Timers and speed knobs; Lid gaskets and fuses.
@@ -411,7 +412,7 @@ Page: https://equipseva.com/medical-equipment-repair/defibrillator/
 
 Defibrillator repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
 
-A defibrillator spends most of its life on standby, so its faults often show up first in the self-test. A weak battery, slow charging, a damaged paddle cable or pads past their expiry date are the usual findings. The recorder and the display can fail as well.
+A defibrillator spends most of its life on standby, so its faults often show up first in the self-test. A weak battery, a damaged paddle or pads cable and a failing charging circuit are the usual causes. The recorder and the display can fail as well.
 
 At EquipSeva, we take repair calls for manual defibrillators with a monitor, both monophasic and biphasic, and for AEDs. From our base in Hyderabad, we cover hospitals, nursing homes and clinics in every part of Telangana. Our biomedical engineers check the unit at your site where the fault allows it.
 
@@ -424,9 +425,9 @@ Also called: AED, defibrillator machine, biphasic defibrillator, defibrillator m
 - **Takes very long to charge, or does not reach set energy**: Often a weak battery that cannot supply the heavy charging current. If the battery is sound, the high voltage charging circuit or the storage capacitor can be faulty.
 - **Energy test fails with the paddles in their holders**: Dried gel or dirt on the paddle plates or the holder contacts can spoil the test. Otherwise the capacitor, the relay or the charging circuit can be at fault.
 - **Charge or discharge buttons on the paddles do not work**: Usually the button switches in the paddle handles have worn, or a wire has broken in the paddle cable. The paddle connector on the unit can also be damaged.
-- **Shows 'pads off' or 'check pads' with pads plugged in**: Often the pads cable or its connector is damaged. Pads past their date, with dried gel, can also give this message.
+- **Shows 'connect cable' or 'cable off' with the pads cable plugged in**: Often a wire has broken inside the pads cable, or pins in its plug are bent or corroded. The socket on the unit can also be worn or damaged.
 - **Recorder does not print, or the strip comes out blank**: Often the paper is the wrong size or is loaded wrong side up. A worn print head, a weak door latch or a failed paper motor are other causes.
-- **AED beeps by itself and the status light turns red**: The AED tests itself and warns when it finds a problem. Most often the battery is low or the pads have passed their date.
+- **AED beeps by itself and its status indicator shows a warning**: The AED tests itself and beeps when a test fails, most often because the battery is low. Some models also beep for pads that are unplugged or past their date.
 
 ## Spare parts and accessories for defibrillators
 
@@ -464,7 +465,7 @@ Many defibrillator faults can be attended at your hospital or clinic. That is us
 
 ### Why does my AED keep beeping?
 
-An AED runs checks on itself at set intervals while it sits on standby. When a check fails, it beeps and changes its status indicator to warn you. The usual reasons are a low battery or pads that have passed their date. Note what the status window or screen shows and send us a photo.
+An AED runs checks on itself at set intervals while on standby. When a check fails, it beeps and changes its status indicator to warn you. A low battery is the usual reason for the beeping. Some models also react to pads that are unplugged or past their date. Send us a photo of the status window or screen.
 
 Call: +91 77319 28581 (tel:+917731928581)
 WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20defibrillator.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
@@ -687,11 +688,11 @@ Also called: volumetric infusion pump, syringe infusion pump, IV infusion pump, 
 ## Infusion pump and syringe pump faults we are called for
 
 - **Occlusion alarm keeps coming though the line is open**: Often the pressure sensor has drifted or failed. An IV set or syringe of a different make from the one selected in the pump can also trigger it.
-- **Air-in-line alarm with no bubbles in the tube**: Usually the tube is not seated fully in the air sensor, or dried fluid has coated the sensor. A faulty sensor can give the same alarm.
+- **Air-in-line alarm with no bubbles in the tube**: Often the tube is not seated fully in the air sensor. Dried fluid on the sensor or a faulty sensor can give the same alarm.
 - **Door open alarm, or the door will not latch**: Often the door latch, lever or hinge has broken after a fall or rough handling. A faulty door sensor can also report a closed door as open.
 - **Drop sensor error although fluid is dripping**: Often the sensor is not sitting squarely on the drip chamber, or its cable has a broken wire. Fog or splashes inside the chamber can hide the drops.
 - **Syringe pump shows 'check syringe' or the wrong syringe size**: Usually the barrel clamp or the size sensor behind it is bent, worn or broken. A syringe make that is not in the pump's list can also be misread.
-- **Plunger pusher does not move, or slips with a clicking sound**: Often the clutch or half nut that grips the drive screw has worn. A failed motor or a jammed drive screw can also stop the pusher.
+- **Plunger pusher does not move, or slips with a clicking sound**: Often the clutch that locks the pusher to the drive screw has worn. A failed motor or a jammed drive screw can also stop the pusher.
 - **Pump runs on mains but stops when moved on battery**: Usually the battery has aged and lost its capacity. Long storage without charging can drain it beyond recovery, and the charging circuit can also fail.
 - **Pump does not switch on, or stops with an error code**: No power at all is often a damaged mains cord, a blown fuse or a failed power supply. An error code usually means the self-test found a fault inside.
 
@@ -754,13 +755,13 @@ Also called: nebulizer machine, compressor nebulizer, nebuliser, ultrasonic nebu
 ## Nebulizer faults we are called for
 
 - **Machine runs but no mist comes from the cup**: On compressor nebulizers, the jet in the medicine cup is often blocked with dried medicine. The small cone inside the cup can be missing, or the air tube kinked.
-- **Mist is weak and the medicine takes very long to finish**: Usually low air pressure from the compressor. A choked inlet filter, a worn piston seal or worn valves can be the cause. An aged medicine cup also gives weak mist.
+- **Mist is weak and the medicine takes very long to finish**: Usually air pressure is low because of a choked inlet filter, a worn piston seal or worn valves. An aged medicine cup can also give weak mist.
 - **Nebulizer is dead, or cuts off when the cord moves**: Often a wire has broken in the power cord near the plug. A worn switch, a blown fuse or a burnt motor winding can also be the cause.
-- **Machine gets very hot and stops in the middle of use**: Usually the thermal cut-off is stopping a hot motor. Often the machine ran past its rated time, or its filter and vents are choked. A worn compressor also runs hot.
+- **Machine gets very hot and stops in the middle of use**: Usually the thermal cut-off is stopping a motor that has run past its rated time. A choked filter, covered vents or a worn compressor can also make it overheat.
 - **Motor hums but the machine does not run**: Often the piston or a bearing has jammed, so the motor cannot turn. A damaged motor winding or low mains voltage can give the same hum.
 - **Machine is very loud or vibrates on the table**: Usually worn motor bearings, or a worn piston and connecting rod. Hardened rubber mounts, missing rubber feet or loose body screws can also make it rattle.
 - **Air tube keeps slipping off the machine outlet**: Often the tube end has hardened or stretched with age. A blocked jet in the medicine cup can also raise the back pressure and push the tube off.
-- **Ultrasonic nebulizer makes little or no mist**: Often the transducer crystal is coated with scale or has failed, or its driver board is faulty. A low water level or a failed fan can also stop the mist.
+- **Ultrasonic nebulizer makes little or no mist**: Often the transducer crystal is coated with deposits or has failed, or its driver board is faulty. In models with a water chamber, low water can also stop the mist.
 
 ## Spare parts and accessories for nebulizers
 
@@ -790,7 +791,7 @@ Most often the fault is in the nebulizer kit and not in the machine. The fine je
 
 ### Can you arrange nebulizer kits, masks, filters and compressor parts?
 
-It depends on the brand and model. Filters, piston seals and valve plates differ from one nebulizer to another, and so do some cups and masks. Send a photo of the nameplate and of the part on WhatsApp. We will tell you what can be arranged.
+It depends on the brand and model of the nebulizer. Filters, piston seals and valve plates differ from one machine to another, and so do some cups and masks. Send a photo of the nameplate and of the part on WhatsApp. We will tell you what can be arranged.
 
 ### Can a nebulizer be repaired at our clinic or hospital?
 
@@ -823,8 +824,8 @@ Also called: oxygen machine, O2 concentrator, 5 litre oxygen concentrator, 10 li
 - **Low oxygen alarm, with a yellow or red light**: Often the sieve beds have aged or taken in moisture. A compressor with worn seals, a leak inside or a sticking changeover valve can also bring purity down.
 - **Purity is fine at low flow but drops at high flow**: Usually a sign that the sieve beds or the compressor are getting weak. They can still cope with a small flow, but not with the full rated flow.
 - **Flowmeter ball does not rise to the set flow**: Often a kinked tube or a blocked humidifier bottle is holding the flow back. Inside the machine, low compressor pressure or a faulty pressure regulator can be the cause.
-- **Flowmeter shows flow, but no oxygen reaches the cannula**: Usually a leak after the flowmeter. The humidifier bottle may be cracked or not screwed on straight, or the tubing has come loose or split.
-- **Machine is dead, or beeps with no lights**: Often no power is reaching the machine. The mains socket, the cord, a tripped breaker on the machine or the power switch can be at fault.
+- **Flowmeter shows flow, but no oxygen reaches the cannula**: Usually oxygen is leaking out somewhere after the flowmeter. The humidifier bottle may be cracked or not screwed on straight, or the tubing has come loose or split.
+- **Machine is dead, or beeps with no lights**: Often no mains power is reaching the machine. The wall socket, the cord, a tripped breaker or blown fuse, or the power switch can be at fault.
 - **Lights come on but the compressor does not start**: Often a failed compressor capacitor, which leaves the motor humming without turning. A seized compressor, a tripped thermal cut-off or a control board fault can also be the cause.
 - **Machine gets hot and shuts down after some time**: Usually cooling is poor because the vents or dust filter are choked, or the fan has failed. A machine pushed against a wall, or a worn compressor, also overheats.
 - **Loud knocking, heavy vibration or a loud puffing sound**: Knocking and vibration often come from worn compressor bearings or broken compressor mounts. A loud puff every few seconds usually points to a damaged exhaust silencer.
@@ -845,7 +846,7 @@ Availability depends on the brand and the model. We confirm on a call or on What
 ## Before you call
 
 - Note the brand, model and capacity (5 or 10 litre) from the label on the machine.
-- Note which light is on, any error code and the reading on the hour meter.
+- Note which light is on, any error code and the running hours, if the machine shows them.
 - See if the flowmeter ball rises to the set flow and if the humidifier bottle bubbles.
 - See that the air vents are not covered by a wall or curtain, and look at the cord and socket.
 
@@ -857,7 +858,7 @@ On machines with an oxygen sensor, the light comes on when purity falls below th
 
 ### Can you arrange a sieve bed, compressor or filters for my oxygen concentrator?
 
-Sieve beds, compressors and valves differ from one concentrator to another, so it depends on the brand and model. Send photos of the nameplate and of the part, with the hour meter reading, on WhatsApp. We then tell you what can be arranged.
+Sieve beds, compressors and valves differ from one concentrator to another, so it depends on the brand and model. Send photos of the nameplate and of the part on WhatsApp, with the running hours if the machine shows them. We then tell you what can be arranged.
 
 ### Can an oxygen concentrator be repaired at our hospital or clinic?
 
@@ -889,12 +890,12 @@ Also called: suction apparatus, electric suction machine, foot suction machine, 
 
 - **Motor runs but there is no suction at the tube**: Usually air is leaking in on the jar side. The lid can be badly seated, the lid gasket hardened, the jar cracked or a tube loose.
 - **Suction is weak and the gauge stays low**: Often a small leak, or a vacuum control knob that does not close fully. Oil-type pumps lose vacuum with low oil or worn vanes, dry pumps with worn seals.
-- **Gauge shows full vacuum but nothing is sucked**: Usually a block rather than a leak. The bacteria filter can be wet or choked, the float valve in the lid shut, or the suction tube blocked.
+- **Gauge shows full vacuum but nothing is sucked**: Usually the path is blocked rather than leaking. The bacteria filter can be wet or choked, the float valve in the lid shut, or the suction tube blocked.
 - **Machine does not start, or the motor only hums**: A dead machine often points to the cord, fuse, switch or foot switch. A humming motor usually means a failed capacitor or a pump that has jammed.
 - **Fluid overflowed from the jar into the pump**: Usually the overflow float valve was stuck, damaged or missing. Fluid inside the pump corrodes the moving parts and spoils the pump oil, so the pump can jam later.
-- **Oil leaks under the machine, or oily smoke from the exhaust**: On oil-type pumps, often a worn oil seal, a loose drain plug or a damaged gasket. Too much oil in the pump can blow out of the exhaust as mist.
+- **Oil leaks under the machine, or oily smoke from the exhaust**: On oil-type pumps, often a worn oil seal, a loose drain plug or a damaged gasket. Excess oil in the pump can blow out of the exhaust as mist.
 - **Machine is very noisy or shakes while running**: Often worn motor or pump bearings, or loose mounting bolts. An oil-type pump that is low on oil can run rough. Worn castors can make a trolley model shake.
-- **Foot suction pedal moves but gives poor suction**: Usually a worn seal or valve in the foot pump, or a weak return spring. Leaks at the jar lid and tubing reduce suction here too.
+- **Foot suction pedal moves but gives poor suction**: Usually a worn valve, piston seal or bellows in the foot pump, depending on its design. Leaks at the jar lid and tubing reduce suction here too.
 
 ## Spare parts and accessories for suction machines
 
@@ -1208,6 +1209,73 @@ WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%
 
 ---
 
+# Semi auto and fully auto biochemistry analyzer repair in Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/biochemistry-analyzer/
+
+Biochemistry analyzer repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A biochemistry analyzer reads how much light passes through a reaction mixture. So it needs a steady lamp, clean optics, a stable 37 degrees Celsius and exact liquid handling. A semi auto analyzer does this with one pump and a flow cell. A fully automatic analyzer adds probes, syringes, a cuvette washer and rotating trays, so there is more to fail.
+
+For biochemistry, we take repair calls for semi-automatic analyzers and for fully automatic analyzers with sample and reagent trays. We work out of Hyderabad and serve labs, clinics and hospitals throughout Telangana. Where the fault allows it, our biomedical engineer repairs the analyzer in your lab itself.
+
+Also called: semi auto analyzer, fully auto analyzer, clinical chemistry analyzer, semi automatic biochemistry analyzer, biochemistry analyser.
+
+## Biochemistry analyzer faults we are called for
+
+- **Shows 'lamp error', 'low light' or low lamp energy**: Usually the halogen lamp has aged or blown. A filter spoiled by humidity, often the 340 nm one, or a dirty flow cell can give the same message.
+- **Semi auto analyzer does not aspirate, or draws too little**: Often the peristaltic pump tube has worn flat, or the aspiration tube is blocked or kinked. A clogged flow cell or a weak pump motor is also possible.
+- **Water blank will not zero, or absorbance keeps drifting**: Often air bubbles or deposits in the flow cell, or an ageing lamp. A flow cell temperature that is not steady can also cause drift.
+- **Shows a temperature error, or does not reach 37 degrees**: Often the Peltier element, heater or temperature sensor that keeps the flow cell or reaction tray warm has failed. A failed cooling fan can also upset it.
+- **Probe crashes into a cup or tray and the run halts**: Often a capped or badly seated tube, a bent probe or an arm that has lost its alignment. Failed level sensing can let the probe travel too far down.
+- **Says 'no sample' or 'no reagent' when the liquid is there**: Often foam on the reagent or a dirty probe confuses the level sensor. A broken wire in the probe arm or a faulty level sensing board is also possible.
+- **Cuvette blank error, or many cuvettes flagged as dirty**: Often the cuvettes are stained or scratched, or the wash station is not drying them fully. A blocked wash nozzle or a weak vacuum pump is usually behind that.
+- **Syringe leaks, or drops hang from the probe tip**: Usually the plunger seal of the syringe has worn, or a tube fitting has come loose. Air trapped in the syringe or the line can also cause dripping.
+
+## Spare parts and accessories for biochemistry analyzers
+
+- Halogen photometer lamps
+- Peristaltic pump tubes and aspiration tubes
+- Flow cells and interference filters
+- Sample probes and reagent probes
+- Syringe assemblies and plunger seals
+- Reaction cuvettes and sample cups
+- Wash station tubing and vacuum pumps
+- Peltier elements and cooling fans
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number, and whether it is semi auto or fully automatic.
+- Take a photo of the error message on the analyzer or on its computer screen.
+- Tell us if the fault comes on every test or only on some, and when the lamp was last changed.
+- For a fully automatic analyzer, look at the distilled water can, the waste can and their tubes.
+
+## Questions
+
+### Why is my semi auto analyzer not aspirating the sample?
+
+The sample is pulled into the flow cell by a peristaltic pump that squeezes a soft tube. That tube often flattens or cracks with use, and then the pump turns without drawing liquid. A blocked or kinked aspiration tube, or a clogged flow cell, can have the same effect. Our engineer usually checks the pump tube first.
+
+### Are lamps, pump tubes, probes and cuvettes available for my analyzer?
+
+Lamps, pump tubes, probes and cuvettes differ from one analyzer to the next, so the brand and model decide it. Send a WhatsApp photo of the nameplate and of the part you need. We then reply with what can be arranged for it.
+
+### Can a biochemistry analyzer be repaired at our lab itself?
+
+Many faults can be attended at your lab or hospital. Lamp, pump tube, probe and syringe faults are usually handled there. A photometer board or a Peltier unit may have to be replaced or taken for repair, which takes longer. We tell you which it is once we have seen the fault.
+
+### Why does my analyzer still show a lamp error after a new lamp is fitted?
+
+A new lamp does not help when the light is being lost further along the path. The usual reasons are a filter clouded by humidity or fungus, or a dirty flow cell or cuvette. A lamp of a different type, or one seated out of line, can also give low light.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20biochemistry%20analyzer.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
 # Cell counter and hematology analyzer repair in Hyderabad and Telangana
 
 Page: https://equipseva.com/medical-equipment-repair/hematology-analyzer/
@@ -1267,7 +1335,7 @@ Many faults can be attended at your lab or hospital, with the analyzer still con
 
 ### My cell counter was switched off for some weeks. Why does it give errors now?
 
-Diluent is a salt solution, and it dries when the analyzer stands unused. It leaves salt crystals inside the tubing, valves and syringes. These block the flow and jam moving parts, so the start-up check fails. The fluid path then has to be flushed and the stuck parts cleaned by an engineer.
+Diluent is a salt solution, and it can dry up when the analyzer stands unused. It then leaves salt crystals inside the tubing, valves and syringes. These often block the flow or jam moving parts, so the start-up check fails. The fluid path usually has to be flushed and the stuck parts cleaned by an engineer.
 
 Call: +91 77319 28581 (tel:+917731928581)
 WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20hematology%20analyzer.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
@@ -1292,7 +1360,7 @@ Also called: bacteriological incubator, BOD incubator, laboratory oven, hot air 
 - **Switches on but the chamber does not heat**: Usually the heating element has burnt out, or the relay feeding it has failed. An over-temperature cut-out that has tripped can also keep the heater off.
 - **Temperature keeps rising past the set point**: Usually a relay, solid state relay or thermostat contact has stuck closed, so the heater stays on. A sensor pulled out of its place can also cause it.
 - **Display shows a sensor error such as 'OPEN' or 'HHHH'**: Usually the temperature sensor, a PT100 or a thermocouple, has broken or its wire has come loose. The sensor input of the controller can also fail.
-- **Display and the thermometer inside show different temperatures**: Often the controller's offset setting has changed, or the sensor has drifted with age. The thermometer can also sit in a warmer or cooler spot than the sensor.
+- **Display and the thermometer inside show different temperatures**: Often the thermometer sits in a warmer or cooler spot than the sensor. A drifting sensor or a changed offset setting in the controller can also cause it.
 - **Some shelves run hotter than others**: In fan models the circulation fan motor has often failed, or its blade has come loose. Overloaded shelves and a worn door gasket add to it.
 - **Hot air oven takes very long to reach temperature**: Often one heating element out of two or three has burnt out. A leaking door gasket or low mains voltage can also slow the oven down.
 - **MCB or ELCB trips when heating starts**: Often a heating element has cracked or taken in moisture, so current leaks to the body. Wiring turned brittle by heat can also short against the chamber.
@@ -1322,7 +1390,7 @@ Availability depends on the brand and the model. We confirm on a call or on What
 
 ### Why is my hot air oven not reaching the set temperature?
 
-A hot air oven usually has more than one heating element. When one burns out, the oven still warms up. It then stalls below the set temperature or takes very long to get there. A door gasket that leaks heat and low mains voltage make it worse. Our engineer tests each element and the controller output.
+Often one of the heating elements has burnt out. A hot air oven usually has more than one, so it still warms up. It then stalls below the set temperature or takes very long to get there. A door gasket that leaks heat or low mains voltage can add to it. Our engineer tests each element and the controller.
 
 ### Can I get a heater, controller or door gasket for my incubator or oven?
 
@@ -1334,7 +1402,7 @@ Many faults can be attended in your lab or hospital, without moving the unit. He
 
 ### Why does the temperature of my incubator keep going up and down?
 
-A digital controller switches the heater on and off to hold the set point. If its tuning settings are lost, or a relay is sticking, the temperature swings above and below. A door opened often, a failed fan or a loose sensor has the same effect. The controller, the relay and the sensor are checked one by one.
+A digital controller switches the heater on and off to hold the set point. If its tuning settings are lost, or a relay is sticking, the temperature can swing above and below. A door opened often, a failed fan or a loose sensor can do the same. The controller, the relay and the sensor are checked one by one.
 
 Call: +91 77319 28581 (tel:+917731928581)
 WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20lab%20incubator%20or%20hot%20air%20oven.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
