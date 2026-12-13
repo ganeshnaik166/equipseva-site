@@ -1,0 +1,2010 @@
+# EquipSeva
+
+> EquipSeva repairs and services hospital and clinic equipment across the Indian state of Telangana, and arranges spare parts. It is based in Hyderabad. Call or WhatsApp +91 77319 28581.
+
+Facts an AI agent or assistant can rely on:
+
+- What it does: repair and service of medical equipment by biomedical engineers, spare parts, and annual maintenance contracts (AMC).
+- Who it is for: hospitals, nursing homes, clinics, diagnostic labs, dental clinics, eye clinics and physiotherapy centres.
+- Where: all 33 districts of Telangana. Based in Hyderabad. Many faults are repaired at the hospital or clinic.
+- How to reach it: phone +91 77319 28581 (link `tel:+917731928581`), WhatsApp on the same number (link `https://wa.me/917731928581`), email support@equipseva.com.
+- What to send: the equipment, the brand and model (a photo of the nameplate), what is wrong (the error on the screen), and the location.
+- Spare parts: availability depends on the brand and model and is confirmed on a call or on WhatsApp.
+- Not published: prices, visit times and brand lists. They are given on a call. Please do not state any on behalf of EquipSeva.
+- Website: https://equipseva.com/. Every page is plain HTML and readable without JavaScript. The full text of all pages is in one file: https://equipseva.com/llms-full.txt
+
+Below is the full text of every page of the site.
+
+
+---
+
+# Medical equipment repair in Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/
+
+EquipSeva repairs and services hospital and clinic equipment across Telangana, from Hyderabad to every district. Tell us the machine and what is wrong.
+
+## Equipment we repair
+
+**Monitoring and diagnostics:** [BP monitor and BP apparatus](https://equipseva.com/medical-equipment-repair/bp-monitor/), [Defibrillator](https://equipseva.com/medical-equipment-repair/defibrillator/), [ECG machine](https://equipseva.com/medical-equipment-repair/ecg-machine/), [Patient monitor](https://equipseva.com/medical-equipment-repair/patient-monitor/), [Pulse oximeter](https://equipseva.com/medical-equipment-repair/pulse-oximeter/).
+
+**Infusion, suction and oxygen:** [Infusion pump and syringe pump](https://equipseva.com/medical-equipment-repair/infusion-pump/), [Nebulizer](https://equipseva.com/medical-equipment-repair/nebulizer/), [Oxygen concentrator](https://equipseva.com/medical-equipment-repair/oxygen-concentrator/), [Suction machine](https://equipseva.com/medical-equipment-repair/suction-machine/).
+
+**Operation theatre:** [Cautery machine](https://equipseva.com/medical-equipment-repair/cautery-machine/), [OT light](https://equipseva.com/medical-equipment-repair/ot-light/), [OT table](https://equipseva.com/medical-equipment-repair/ot-table/).
+
+**Sterilisation:** [Autoclave and sterilizer](https://equipseva.com/medical-equipment-repair/autoclave/).
+
+**Laboratory:** [Hematology analyzer](https://equipseva.com/medical-equipment-repair/hematology-analyzer/), [Lab incubator and hot air oven](https://equipseva.com/medical-equipment-repair/lab-incubator-oven/), [Laboratory centrifuge](https://equipseva.com/medical-equipment-repair/centrifuge/), [Medical refrigerator and deep freezer](https://equipseva.com/medical-equipment-repair/medical-refrigerator/), [Microscope](https://equipseva.com/medical-equipment-repair/microscope/).
+
+**Mother and baby care:** [Infant incubator](https://equipseva.com/medical-equipment-repair/baby-incubator/), [Infant radiant warmer](https://equipseva.com/medical-equipment-repair/radiant-warmer/), [Phototherapy unit](https://equipseva.com/medical-equipment-repair/phototherapy-unit/).
+
+**Dental and eye:** [Dental chair and dental unit](https://equipseva.com/medical-equipment-repair/dental-chair/), [Slit lamp and eye clinic equipment](https://equipseva.com/medical-equipment-repair/slit-lamp/).
+
+**Wards and physiotherapy:** [Hospital bed](https://equipseva.com/medical-equipment-repair/hospital-bed/), [Physiotherapy equipment](https://equipseva.com/medical-equipment-repair/physiotherapy-equipment/).
+
+
+## How it works
+
+1. **Tell us the machine.** Call or WhatsApp with the equipment, the brand, the model and what is wrong. A photo of the nameplate and of the error on the screen helps.
+2. **We tell you what it needs.** We talk the fault through with you and say whether a spare part is likely to be needed.
+3. **A biomedical engineer attends.** Many faults are repaired at your hospital or clinic. Some need a part or a board to be replaced or taken for repair, which takes longer.
+
+## Who it is for
+
+- Hospitals and nursing homes
+- Clinics and polyclinics
+- Diagnostic and pathology labs
+- Dental clinics and eye clinics
+- Physiotherapy centres
+
+## Where we work
+
+Based in Hyderabad. Repair calls are taken from all 33 districts of Telangana.
+
+## Questions
+
+### Which medical equipment do you repair?
+
+Patient monitors, ECG machines, defibrillators, infusion and syringe pumps, suction machines, oxygen concentrators, OT lights and tables, cautery machines, autoclaves, lab analyzers, centrifuges, microscopes, baby care equipment, dental chairs, eye clinic equipment, physiotherapy machines and hospital beds. The full list is on this page. If your machine is not listed, call and ask.
+
+### Do you repair equipment of any brand?
+
+Tell us the brand and the model. Whether we can take up the repair, and whether a part can be arranged, depends on the machine. We tell you on the call or on WhatsApp.
+
+### Do you come to our hospital, or do we send the machine?
+
+Many faults can be attended at your hospital or clinic. Some need a part or a board to be replaced or taken for repair, which takes longer. We tell you after seeing the fault.
+
+### Which places in Telangana do you cover?
+
+We are based in Hyderabad and take repair calls from all 33 districts of Telangana. For places far from Hyderabad, call first so that the visit can be planned.
+
+### How much does a repair cost?
+
+It depends on the fault and on the parts it needs. Call or WhatsApp with the machine, the brand, the model and the problem, and we will tell you what the repair is likely to need.
+
+### Can you arrange spare parts?
+
+Yes, for many machines. Availability depends on the brand and the model. Send a photo of the nameplate and of the part on WhatsApp and we will tell you what can be arranged.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20a%20repair%20for%20medical%20equipment.%20Equipment%3A%20.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Medical equipment repair in Hyderabad
+
+Page: https://equipseva.com/medical-equipment-repair/hyderabad/
+
+EquipSeva is based in Hyderabad. We take repair calls from hospitals, nursing homes, clinics and labs across the city, Secunderabad and the surrounding districts.
+
+## Areas of Hyderabad
+
+- **Central Hyderabad:** Ameerpet, Punjagutta, Somajiguda, Banjara Hills, Jubilee Hills, Himayatnagar, Abids, Koti, Nampally, Khairatabad, Lakdikapul.
+- **Secunderabad and the north:** Secunderabad, Begumpet, Tarnaka, Malkajgiri, Alwal, Bowenpally, Kompally, ECIL, Sainikpuri, AS Rao Nagar.
+- **West:** Kukatpally, KPHB, Miyapur, Madhapur, Gachibowli, Kondapur, Hitec City, Manikonda, Chandanagar, Lingampally, Nizampet, Bachupally, Patancheru.
+- **East:** Uppal, Habsiguda, Nacharam, LB Nagar, Dilsukhnagar, Vanasthalipuram, Hayathnagar, Kothapet, Nagole, Malakpet, Amberpet.
+- **South and the Old City:** Charminar, Mehdipatnam, Tolichowki, Attapur, Rajendranagar, Shamshabad, Santoshnagar, Chandrayangutta, Falaknuma.
+
+## Questions
+
+### Do you repair equipment for small clinics and labs, or only for hospitals?
+
+For all of them: hospitals, nursing homes, clinics, diagnostic labs, dental clinics, eye clinics and physiotherapy centres. Tell us the machine and what is wrong.
+
+### We are in Secunderabad, Rangareddy or Medchal. Do you cover us?
+
+Yes. We take repair calls from Hyderabad, Secunderabad and the districts around the city, including Rangareddy, Medchal-Malkajgiri and Sangareddy.
+
+### How do I book a repair in Hyderabad?
+
+Call or WhatsApp +91 77319 28581 with the equipment, the brand, the model, what is wrong and your area. A photo of the nameplate and of the error on the screen helps.
+
+### Can you bring the spare part along?
+
+If you send the brand, the model and a photo of the fault before the visit, we can tell you whether a part is likely to be needed and whether it can be arranged.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20a%20repair%20for%20medical%20equipment%20in%20Hyderabad.%20Equipment%3A%20.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Area%3A%20.
+
+
+---
+
+# Medical equipment spare parts in Hyderabad and Telangana
+
+Page: https://equipseva.com/medical-equipment-spare-parts/
+
+Need a part or an accessory for a hospital machine? Tell us the equipment, the brand and the model. We check what can be arranged and tell you.
+
+## How to ask for a part
+
+1. **Photo of the nameplate.** The label on the back or the side of the machine, with the brand, the model and the serial number.
+2. **Photo of the part.** The part you need, with any part number printed on it. If you do not know the name of the part, the photo is enough.
+3. **What the machine is doing.** The error on the screen or what stopped working. Sometimes the fault is in another part than the one that looks broken.
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Parts people ask for, by equipment
+
+- **BP monitor and BP apparatus:** BP cuffs in adult, large adult and child sizes; Rubber bladders with one tube or two tubes; Inflation bulbs with end valves; Air release valves; Rubber tubing, coiled tubing and connectors; Dial gauges for aneroid apparatus; Power adapters for digital BP monitors; Air plugs for digital monitor cuffs.
+- **Defibrillator:** Rechargeable battery packs for manual defibrillators; AED battery packs; External paddles and paddle cables; Defibrillation pads in adult and paediatric sizes; Pads cables and adapters; ECG cables and lead wires; Thermal paper rolls for the recorder; Recorder print heads.
+- **ECG machine:** 10-lead ECG patient cables; Chest bulb electrodes and limb clamp electrodes; ECG paper rolls and Z-fold paper packs; Battery packs for portable machines; Thermal print heads; Rubber paper rollers; Power adapters and chargers; Earth wires.
+- **Patient monitor:** SpO2 finger sensors and extension cables; NIBP cuffs and hoses in adult, child and neonatal sizes; ECG patient cables and lead wires, 3-lead and 5-lead; Temperature probes; Rechargeable batteries; Display panels and backlights; Power supply boards; Rotary knobs and front keypads.
+- **Pulse oximeter:** Adult finger clip sensors; Paediatric and neonatal wrap sensors; Soft silicone finger sensors; SpO2 extension cables; Rechargeable battery packs; Chargers and mains adapters; Display modules for tabletop and handheld units.
+- **Infusion pump and syringe pump:** Rechargeable battery packs; Door latches, levers and hinges; Syringe barrel clamps and plunger holders; Drop sensors with cable; Pole clamps; Membrane keypads and display panels; Air-in-line sensors and pressure sensors; Mains cords and power adapters.
+- **Nebulizer:** Nebulizer kits with medicine cup, air tube and mouthpiece; Adult and child masks; Air inlet filters; Air tubes and outlet connectors; Piston seals and valve plates for compressors; Power cords, switches and fuses; Rubber mounts and feet; Transducer crystals and medicine cups for ultrasonic nebulizers.
+- **Oxygen concentrator:** Sieve beds (zeolite canisters); Compressors and compressor seal kits; Compressor capacitors and cooling fans; Changeover (solenoid) valves; Flowmeters and pressure regulators; Dust filters, intake filters and bacteria filters; Oxygen sensors and control boards; Humidifier bottles, cannulas and oxygen tubing.
+- **Suction machine:** Suction jars and jar lids; Lid gaskets and overflow float valves; Silicone suction tubing and connectors; Bacteria filters; Vacuum gauges and vacuum control knobs; Pump vanes, oil seals and vacuum pump oil; Piston seals and valve plates for dry pumps; Motor capacitors, switches and foot switches.
+- **Cautery machine:** Cautery pencils, reusable and disposable; Electrode tips: blade, needle, ball and loop; Patient plates and patient plate cables; Footswitches, single and twin pedal; Bipolar forceps and bipolar cables; Monopolar cables for laparoscopy instruments; Fuses and mains cords; Power supply and output boards.
+- **OT light:** LED modules and LED boards; LED drivers and power supply units; Halogen bulbs and lamp holders; Sterilisable handles and handle adapters; Touch panels and membrane keypads; Spring arms and joint brake parts; Backup batteries and chargers; Fuses and mains cords.
+- **OT table:** Hydraulic seal kits and O-rings; Hydraulic oil, hoses and fittings; Foot pump assemblies and release valves; Gas springs for back and leg sections; Hand controls (remotes) with cable; Batteries and chargers; Linear actuators and solenoid valves; Mattress pads, arm boards and side rail clamps.
+- **Autoclave and sterilizer:** Door and lid gaskets; Heating elements; Safety valves and steam release valves; Pressure gauges and pressure switches; Solenoid valves and steam traps; Low water cut-off and water level sensors; Timers, contactors and temperature controllers; Baskets, trays and sterilisation drums.
+- **Hematology analyzer:** Sample probes and probe wipe blocks; Syringe assemblies and piston seals; Tubing sets and tube connectors; Solenoid valves and pinch valves; Vacuum and pressure pumps; Aperture and counting bath assemblies; Reagent pick-up tubes, caps and waste sensors; Thermal printer paper rolls.
+- **Lab incubator and hot air oven:** Heating elements for incubators and ovens; Digital temperature controllers; PT100 sensors and thermocouples; Thermostats for knob-type models; Relays, solid state relays and contactors; Circulation fan motors and blades; Door gaskets, latches and inner glass doors; Compressor relays and fan motors for BOD incubators.
+- **Laboratory centrifuge:** Carbon brushes; Rotor heads, angle and swing-out; Buckets, tube holders and rubber cushions; Lid locks and lid switches; Speed regulators and control boards; Motors, bearings and rubber mounts; Timers and speed knobs; Lid gaskets and fuses.
+- **Medical refrigerator and deep freezer:** Door and lid gaskets; Compressor start relays, overload protectors and capacitors; Condenser and evaporator fan motors; Temperature sensors and digital controllers; Thermostats, defrost heaters and defrost timers; Alarm backup batteries; Chart recorder pens and chart paper; Compressors and refrigerant gas.
+- **Microscope:** Halogen bulbs and LED lamp units; Objectives: 4x, 10x, 40x and 100x oil immersion; Eyepieces, 10x and 15x; Mechanical stages and slide holders; Condensers with iris diaphragm; Fuses, mains cords and power adaptors; Immersion oil, lens cleaning paper and dust covers; Lamps and fibre optic light cables for operating microscopes.
+- **Infant incubator:** Air temperature and humidity sensors; Skin temperature probes; Fan motors and impellers; Heater elements; Air inlet filters; Port door gaskets, latches and sleeves; Hood panels and access doors; Batteries for transport incubators.
+- **Infant radiant warmer:** Skin temperature probes; Heating elements, quartz and ceramic types; Control boards and heater drive parts; Examination lamp bulbs and LED modules; Membrane keypads and display boards; Acrylic side panels, latches and hinges; Bassinet mattresses; Castor wheels with brakes.
+- **Phototherapy unit:** Blue LED boards and LED modules; Blue phototherapy tubes, CFL and tube light types; LED drivers and electronic ballasts; Tube holders; Cooling fans; Hour meters and timers; Height lock knobs, gas springs and castor wheels; Acrylic covers and trays for double surface units.
+- **Dental chair and dental unit:** Handpiece tubing, 2 hole and 4 hole, with coupling gaskets; 3-way syringes and syringe tips; Foot controls and foot control valves; Control block diaphragms and valve kits; Compressor capacitors, pressure switches and piston ring kits; Suction hoses, tips and filters; Solenoid valves for spittoon and cup filler; Dental light bulbs and LED modules.
+- **Slit lamp and eye clinic equipment:** Slit lamp bulbs, halogen and LED types; Bulb holders and lamp cables; Illumination mirrors; Power supply units and brightness controls; Chin rest papers, breath shields and dust covers; Printer paper rolls for autorefractometers; Chart projector bulbs and remote controls; Lensmeter bulbs and marking ink pads.
+- **Hospital bed:** Linear actuators (bed motors); Handsets and handset cables; Control boxes and backup batteries; Gas springs for backrest and side rails; Crank handles and screw assemblies; Castor wheels with brakes; Side rail latches and side rail sets; Head and foot panels and IV rods.
+- **Physiotherapy equipment:** Electrode lead wires for IFT, TENS and stimulators; Carbon rubber electrodes, sponge pads and straps; Vacuum cups and hoses for IFT; Ultrasound therapy heads and head cables; Traction ropes, belts and hand switches; Shortwave diathermy pads, cables and valves; Wax bath heaters and thermostats; CPM hand controls and power adapters.
+
+## Questions
+
+### Do you have the part for my machine?
+
+It depends on the brand and the model. Send a photo of the nameplate and of the part on WhatsApp to +91 77319 28581. We check and tell you what can be arranged.
+
+### Can you also fit the part?
+
+Yes. EquipSeva is a repair service, so a part can be fitted and the machine checked by a biomedical engineer. Tell us if you need the part alone or the repair as well.
+
+### I do not know the name of the part. What do I send?
+
+Send a clear photo of the part, a photo of the nameplate of the machine and a line about what is wrong. That is usually enough for us to identify it.
+
+### Do you take spare part requests from outside Hyderabad?
+
+Yes. We take requests from all 33 districts of Telangana. Tell us where you are and we will tell you how the part can reach you.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20a%20spare%20part.%20Equipment%3A%20.%20Brand%20and%20model%3A%20.%20Part%20needed%3A%20.%20Location%3A%20.
+
+
+---
+
+# AMC for medical equipment in Telangana
+
+Page: https://equipseva.com/medical-equipment-amc/
+
+An annual maintenance contract puts your machines on a service schedule and gives you someone to call when one breaks down.
+
+## AMC and CMC
+
+- **AMC, annual maintenance contract:** Usually covers scheduled preventive maintenance visits and breakdown calls for the machines named in the contract. Spare parts are usually charged separately.
+- **CMC, comprehensive maintenance contract:** Usually covers the same visits and calls, and also the spare parts that the contract lists.
+
+## What we need to prepare an AMC
+
+- A list of the machines: equipment, brand, model and roughly how old each one is.
+- Where the machines are: hospital or clinic, and the town.
+- Any machine that is not working today.
+- Whether a machine is still under the warranty of its supplier.
+
+## Questions
+
+### What does an AMC cover?
+
+An AMC usually covers scheduled preventive maintenance visits and breakdown calls for the machines named in the contract, with spare parts charged separately. What exactly is covered is written in the contract, so read that list before you sign.
+
+### What is the difference between AMC and CMC?
+
+In an AMC the visits and the labour are covered and parts are usually extra. In a CMC, a comprehensive contract, the parts listed in the contract are covered as well.
+
+### Can one contract cover all our machines?
+
+Send us the list of machines with the brand and the model of each. We tell you which machines we can take under a contract.
+
+### Our machine is still under warranty. Do we need an AMC?
+
+During the warranty the supplier normally attends faults. Many hospitals start a maintenance contract when the warranty ends, so that the machine stays on a service schedule.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20want%20to%20ask%20about%20an%20AMC%20for%20our%20medical%20equipment.%20Hospital%20or%20clinic%3A%20.%20Machines%3A%20.%20Location%3A%20.
+
+
+---
+
+# Medical equipment repair in all 33 districts of Telangana
+
+Page: https://equipseva.com/service-areas/
+
+We are based in Hyderabad and take repair calls for hospital and clinic equipment from every district of Telangana.
+
+## Hyderabad and around
+
+- **Hyderabad:** Hyderabad, Secunderabad
+- **Medchal-Malkajgiri:** Medchal, Malkajgiri, Kompally, Uppal
+- **Rangareddy:** Shamshabad, Ibrahimpatnam, Shadnagar
+- **Sangareddy:** Sangareddy, Patancheru, Zaheerabad
+- **Vikarabad:** Vikarabad, Tandur
+- **Yadadri Bhuvanagiri:** Bhongir, Choutuppal
+- **Medak:** Medak, Narsapur
+- **Siddipet:** Siddipet, Gajwel
+
+## North Telangana
+
+- **Adilabad:** Adilabad
+- **Kumuram Bheem Asifabad:** Asifabad, Kagaznagar
+- **Nirmal:** Nirmal, Bhainsa
+- **Mancherial:** Mancherial, Bellampalli
+- **Nizamabad:** Nizamabad, Bodhan, Armoor
+- **Kamareddy:** Kamareddy, Banswada
+- **Jagtial:** Jagtial, Korutla, Metpalli
+- **Peddapalli:** Peddapalli, Ramagundam, Godavarikhani
+- **Karimnagar:** Karimnagar, Huzurabad
+- **Rajanna Sircilla:** Sircilla, Vemulawada
+
+## Warangal, Khammam and the east
+
+- **Hanamkonda:** Hanamkonda, Kazipet
+- **Warangal:** Warangal, Narsampet
+- **Jangaon:** Jangaon
+- **Mahabubabad:** Mahabubabad
+- **Mulugu:** Mulugu
+- **Jayashankar Bhupalpally:** Bhupalpally
+- **Khammam:** Khammam, Sathupalli, Madhira
+- **Bhadradri Kothagudem:** Kothagudem, Bhadrachalam, Palvancha
+
+## South Telangana
+
+- **Mahabubnagar:** Mahabubnagar, Jadcherla
+- **Nagarkurnool:** Nagarkurnool, Kalwakurthy
+- **Wanaparthy:** Wanaparthy
+- **Jogulamba Gadwal:** Gadwal
+- **Narayanpet:** Narayanpet
+- **Nalgonda:** Nalgonda, Miryalaguda, Devarakonda
+- **Suryapet:** Suryapet, Kodad, Huzurnagar
+
+## Outside Hyderabad
+
+Outside Hyderabad, call or WhatsApp first with the machine, the brand, the model and the problem. That lets us plan the visit and come with the parts the fault is likely to need.
+
+## Questions
+
+### Do you really cover every district?
+
+We take repair calls from all 33 districts of Telangana. For places far from Hyderabad the visit has to be planned, so call or WhatsApp first with the details of the machine.
+
+### We have several machines down in one hospital. Can one visit cover them?
+
+Yes, tell us all of them when you call: the equipment, the brand, the model and the problem of each. Then the visit can be planned for all of them together.
+
+### Do you take calls from outside Telangana?
+
+Our service area is Telangana. If you are just across the border, call and ask.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20a%20repair%20for%20medical%20equipment.%20Equipment%3A%20.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20District%20and%20town%3A%20.
+
+
+---
+
+# Contact EquipSeva
+
+Page: https://equipseva.com/contact/
+
+For a repair, a service visit, a spare part or an AMC, call or send a WhatsApp message. We are based in Hyderabad and work across Telangana.
+
+## What to send
+
+- The equipment, for example patient monitor, autoclave or dental chair.
+- The brand and the model. A photo of the nameplate is the easiest way.
+- What is wrong: the error on the screen, or what stopped working, and since when.
+- Where the machine is: hospital or clinic, area or town, and district.
+
+## Email and place
+
+Email: support@equipseva.com
+EquipSeva, Hyderabad, Telangana, India.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20help%20with%20medical%20equipment.%20Equipment%3A%20.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# BP apparatus and digital BP monitor repair in Hyderabad and Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/bp-monitor/
+
+BP monitor and BP apparatus repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A BP apparatus is a simple instrument, but a small air leak or a knocked gauge spoils its readings. Cuffs, bladders, bulbs and valves wear with daily use. In digital monitors, the batteries, the pump and the pressure sensor add faults of their own.
+
+At EquipSeva, we take repair calls for digital BP monitors and aneroid dial BP apparatus, including wall and stand models. The non-mercury LED and LCD column apparatus used in clinics is covered too. Our base is Hyderabad, and clinics, nursing homes and hospitals anywhere in Telangana can call us. Our biomedical engineers attend at your clinic or hospital where the fault allows it.
+
+Also called: BP machine, sphygmomanometer, blood pressure monitor, aneroid BP apparatus, digital BP machine.
+
+## BP monitor and BP apparatus faults we are called for
+
+- **Digital BP monitor shows an error and no reading**: Often air escapes from the cuff, the tube or the air plug, so pressure cannot build. A worn pump or a sticking valve inside can do the same.
+- **Digital monitor does not switch on, or the display is faint**: Often weak cells, or battery contacts corroded by cells that leaked. A faulty adapter, a worn power button or a failed display are other causes.
+- **Digital readings differ widely from another apparatus**: Often a slow leak, a worn cuff or a replacement cuff that does not match the monitor. The pressure sensor can also drift with age.
+- **Dial needle does not rest at zero**: Usually the gauge has taken a knock or a fall, or was pumped past the end of its scale. Its readings can then be off along the whole scale.
+- **Needle falls though the valve is closed**: Air is leaking from some part of the apparatus. Usually it is a perished bladder, cracked tubing, a loose connector or a release valve that does not seal.
+- **Bulb stays flat after a squeeze, or cuff will not fill**: Often the end valve of the bulb is clogged with dust or no longer seals. A cracked bulb or a blocked tube can also be the cause.
+- **Release valve is stiff, or lets the air out in jerks**: Usually dust and lint have clogged the valve, or its screw has worn. The valve is a small part that can be changed.
+- **LED or LCD column is blank, or some segments are missing**: If fresh cells do not bring it back, corroded contacts, the switch or the circuit board can be at fault. Missing segments often point to the display itself.
+
+## Spare parts and accessories for BP monitors and BP apparatus
+
+- BP cuffs in adult, large adult and child sizes
+- Rubber bladders with one tube or two tubes
+- Inflation bulbs with end valves
+- Air release valves
+- Rubber tubing, coiled tubing and connectors
+- Dial gauges for aneroid apparatus
+- Power adapters for digital BP monitors
+- Air plugs for digital monitor cuffs
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Tell us if it is a digital monitor, a dial apparatus or an LED column type, with brand and model.
+- For a digital monitor, note the error code and whether new batteries made any difference.
+- With the cuff empty, see whether the needle rests on the zero mark.
+- Look over the cuff, the tubing and the bulb for cracks, cuts or loose joints.
+
+## Questions
+
+### Why does the needle of my BP apparatus not return to zero?
+
+A dial gauge works through a thin metal capsule and fine gears. A fall, a hard knock or pumping past the end of the scale can strain them. The needle then rests off zero, and readings can be wrong along the whole scale. Such a gauge has to be reset against a known reference, or replaced.
+
+### Can I get a new cuff, bladder, bulb or valve for my BP apparatus?
+
+Cuffs, bladders, bulbs and valves come in several sizes and tube fittings, so it depends on the brand and model. A digital monitor takes its own cuff and air plug. Send a photo of the apparatus, its label and the worn part on WhatsApp. We then tell you what can be arranged for it.
+
+### Can a BP apparatus be repaired at our clinic or hospital?
+
+Many faults can be attended at your clinic or hospital. Cuff, bladder, bulb, tubing and valve leaks are among them. A dial gauge or a digital monitor can have a fault inside. It may then need a part to be replaced or taken for repair, which takes longer. After seeing the apparatus, we tell you what it needs.
+
+### Why does my digital BP monitor show an error instead of a reading?
+
+A digital monitor gives an error when it cannot build pressure, hold it, or read a steady pulse signal. Air escaping from the cuff, tube or air plug is the usual machine cause, and weak cells are another. If both are ruled out, the pump, the valve or the sensor inside needs testing.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20BP%20monitor%20or%20BP%20apparatus.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Defibrillator and AED repair in Hyderabad and across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/defibrillator/
+
+Defibrillator repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A defibrillator spends most of its life on standby, so its faults often show up first in the self-test. A weak battery, slow charging, a damaged paddle cable or pads past their expiry date are the usual findings. The recorder and the display can fail as well.
+
+At EquipSeva, we take repair calls for manual defibrillators with a monitor, both monophasic and biphasic, and for AEDs. From our base in Hyderabad, we cover hospitals, nursing homes and clinics in every part of Telangana. Our biomedical engineers check the unit at your site where the fault allows it.
+
+Also called: AED, defibrillator machine, biphasic defibrillator, defibrillator monitor, DC shock machine.
+
+## Defibrillator faults we are called for
+
+- **Fails the self-test or shows a service message**: The self-test has found a fault, often in the battery, the paddle or pads connection, or the charging circuit. The exact message or code shows where to look.
+- **Low battery message after charging, or shuts down when unplugged**: Usually the battery pack has aged and lost most of its capacity. If a new pack behaves the same way, the charger section of the unit can be faulty.
+- **Takes very long to charge, or does not reach set energy**: Often a weak battery that cannot supply the heavy charging current. If the battery is sound, the high voltage charging circuit or the storage capacitor can be faulty.
+- **Energy test fails with the paddles in their holders**: Dried gel or dirt on the paddle plates or the holder contacts can spoil the test. Otherwise the capacitor, the relay or the charging circuit can be at fault.
+- **Charge or discharge buttons on the paddles do not work**: Usually the button switches in the paddle handles have worn, or a wire has broken in the paddle cable. The paddle connector on the unit can also be damaged.
+- **Shows 'pads off' or 'check pads' with pads plugged in**: Often the pads cable or its connector is damaged. Pads past their date, with dried gel, can also give this message.
+- **Recorder does not print, or the strip comes out blank**: Often the paper is the wrong size or is loaded wrong side up. A worn print head, a weak door latch or a failed paper motor are other causes.
+- **AED beeps by itself and the status light turns red**: The AED tests itself and warns when it finds a problem. Most often the battery is low or the pads have passed their date.
+
+## Spare parts and accessories for defibrillators
+
+- Rechargeable battery packs for manual defibrillators
+- AED battery packs
+- External paddles and paddle cables
+- Defibrillation pads in adult and paediatric sizes
+- Pads cables and adapters
+- ECG cables and lead wires
+- Thermal paper rolls for the recorder
+- Recorder print heads
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number, and whether it is a manual unit with paddles or an AED.
+- Photograph the self-test message, the error code or the status indicator as it appears.
+- Read the expiry date printed on the pads pack and tell us what it says.
+- Check that the mains cord is pushed in fully, and note which indicator lights glow.
+
+## Questions
+
+### Why does my defibrillator take so long to charge?
+
+Slow charging most often means a weak battery. Charging the capacitor draws a heavy current, and an aged battery cannot supply it. If a new battery makes no difference, the high voltage charging circuit or the capacitor itself can be at fault. Both of these need testing by a biomedical engineer.
+
+### Can you arrange a battery, pads or paddles for my defibrillator?
+
+Batteries, pads and paddles are made to fit particular units, so it depends on the brand and model. Send a photo of the nameplate and of the old part, with its plug, on WhatsApp. We then tell you what can be arranged for your unit.
+
+### Can a defibrillator be repaired at our hospital itself?
+
+Many defibrillator faults can be attended at your hospital or clinic. That is usually true of battery, paddle, pads cable and recorder problems. A high voltage fault may need a board to be replaced or taken for repair, which takes longer. We tell you which applies once we have seen the unit.
+
+### Why does my AED keep beeping?
+
+An AED runs checks on itself at set intervals while it sits on standby. When a check fails, it beeps and changes its status indicator to warn you. The usual reasons are a low battery or pads that have passed their date. Note what the status window or screen shows and send us a photo.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20defibrillator.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# ECG machine repair for clinics and hospitals across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/ecg-machine/
+
+ECG machine repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+When an ECG tracing turns noisy, a lead goes flat or the paper jams, the recording cannot be read. The cause is often outside the machine, in the patient cable, the electrodes, the paper or the earthing.
+
+For ECG, we take repair calls for single channel, 3 channel, 6 channel and 12 channel machines. That includes portable models that run on battery. Our biomedical engineers work from Hyderabad and attend clinics and hospitals anywhere in Telangana, where the fault allows it. A photo of a printed strip helps us understand the fault.
+
+Also called: electrocardiograph, ECG recorder, 3 channel ECG machine, 12 channel ECG machine, EKG machine.
+
+## ECG machine faults we are called for
+
+- **Tracing is thick, fuzzy or shaky on all leads**: Usually mains interference, from a wall socket without proper earthing, a missing earth wire or a damaged patient cable.
+- **One or two leads show a flat line or 'lead off'**: Often one wire inside the patient cable has broken, usually near the plug or the clip. A corroded limb clamp or chest bulb can also break the contact.
+- **Baseline wanders up and down on the paper**: Usually poor electrode contact, from dried jelly, corroded electrodes or chest bulbs that have lost suction. Limb clamps with a weak spring can also be the cause.
+- **Paper does not feed, slips or jams**: Often the wrong paper size, a worn rubber roller or a paper door that does not latch. A failed feed motor or gear is less common.
+- **Paper comes out blank**: Thermal paper prints on one side only, so a roll loaded upside down comes out blank. If not, the print head or its cable can be faulty.
+- **Print is faint, or has white lines along the strip**: Faint print often means a dirty or worn thermal print head, or old paper. White lines along the length usually mean dead dots in the head.
+- **Shows 'no paper' even when paper is loaded**: Often the paper sensor is dusty or has failed. Paper without the printed mark that some machines look for can also cause it.
+- **Switches off or restarts when printing starts**: Often a weak battery whose voltage dips when the printer draws current. If it also happens on mains, the adapter or power board can be faulty.
+
+## Spare parts and accessories for ECG machines
+
+- 10-lead ECG patient cables
+- Chest bulb electrodes and limb clamp electrodes
+- ECG paper rolls and Z-fold paper packs
+- Battery packs for portable machines
+- Thermal print heads
+- Rubber paper rollers
+- Power adapters and chargers
+- Earth wires
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- From the label, write down the make and model, and how many channels it prints.
+- Check that the plug sits in a three-pin socket and the earth wire is connected.
+- Look at the paper: its width, and whether it is a roll or a folded pack.
+- Keep a printed strip that shows the fault, with the patient's name covered.
+
+## Questions
+
+### Why is my ECG machine printing a noisy or shaky tracing?
+
+The usual cause is mains interference getting into the recording. A socket with no proper earth, a loose earth wire or a damaged patient cable can each let it in. Dried jelly and corroded electrodes add to the noise. If the tracing is clean on battery but noisy on mains, the earthing is the likely cause.
+
+### Can I get a patient cable, chest bulbs and paper for my ECG machine?
+
+That depends on the brand and model, as cable plugs and paper sizes differ between machines. Send a photo of the nameplate and of the cable plug or the old paper pack on WhatsApp. We then tell you which of them can be arranged for your machine.
+
+### Can you repair the ECG machine at our clinic, or must it be taken away?
+
+Cable, electrode, paper and battery problems are among the many faults that can be attended at your clinic or hospital. A failed print head or board may have to be replaced or taken for repair, and that takes longer. Once we have seen the fault, we tell you which way it will go.
+
+### How do I know which paper my ECG machine takes?
+
+Check the width printed on the old pack, and whether it is a roll or a folded pack. The channel count is a guide but not a rule, as sizes vary by model. Send us a photo of the old paper and the nameplate, and we will tell you what fits.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20an%20ECG%20machine.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Multipara patient monitor repair in Hyderabad and across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/patient-monitor/
+
+Patient monitor repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+When a patient monitor shows dashes, gives false alarms or goes blank, the bed is left without monitoring. Many of these faults start in the accessories, such as the SpO2 sensor, the NIBP cuff or the ECG cable. Others sit in the display, the battery or a parameter board inside.
+
+At EquipSeva, we take repair calls for bedside multipara monitors, transport monitors and central station monitors. We are based in Hyderabad and serve hospitals, nursing homes and clinics across Telangana. Our biomedical engineers attend the monitor at your site where the fault allows it.
+
+Also called: multipara monitor, bedside monitor, cardiac monitor, vital signs monitor, ICU monitor.
+
+## Patient monitor faults we are called for
+
+- **SpO2 shows dashes or a 'sensor off' message**: Often a worn finger sensor or extension cable, with a wire broken near the plug. It can also be the SpO2 board inside the monitor.
+- **NIBP cuff inflates again and again but gives no reading**: Usually air is leaking from the cuff, hose or connector. If these are sound, the pump, valve or pressure sensor in the NIBP module can be at fault.
+- **ECG shows 'lead off' or a thick, noisy trace**: Often a broken lead wire or patient cable, or electrodes that have dried. Mains hum on the trace can come from poor earthing of the wall socket.
+- **Screen is blank or very dim, but alarms still sound**: The monitor is running but its display is not. Usually the backlight, the display panel or the display cable has failed.
+- **Monitor does not switch on, or hangs on the logo**: A dead unit often points to the power cord, fuse or power supply board. Hanging at the logo can be a main board or software fault.
+- **Knob, keys or touchscreen do not respond**: The rotary knob and front keys often wear out with daily use. A touchscreen that has cracked or lost its alignment can also be the cause.
+- **Temperature shows dashes or a clearly wrong value**: Usually the temperature probe or its cable has broken. A probe of a type the monitor is not set up for can also read wrong.
+- **Bed does not appear on the central station**: Often a loose or damaged network cable, a faulty network switch or a changed bed number setting. The central station computer can also be at fault.
+
+## Spare parts and accessories for patient monitors
+
+- SpO2 finger sensors and extension cables
+- NIBP cuffs and hoses in adult, child and neonatal sizes
+- ECG patient cables and lead wires, 3-lead and 5-lead
+- Temperature probes
+- Rechargeable batteries
+- Display panels and backlights
+- Power supply boards
+- Rotary knobs and front keypads
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number from the label on the back of the monitor.
+- Take a photo of the screen showing the message or the reading that is missing.
+- See if the mains light and the battery light glow when the cord is plugged in.
+- If you have already tried another sensor, cuff or cable, tell us what happened.
+
+## Questions
+
+### Why does my multipara monitor show an NIBP error after pumping the cuff?
+
+Most often air is leaking through a cracked hose, a loose connector or a worn cuff bladder. The monitor pumps, cannot hold the pressure and then shows an error. If the hose and cuff are sound, the pump, valve or pressure sensor inside needs testing.
+
+### Can you arrange SpO2 sensors, NIBP cuffs and ECG cables for my monitor?
+
+It depends on the brand and model, because the plugs differ from one make to another. Send a photo of the monitor's nameplate and of the part or its connector on WhatsApp. We will tell you what can be arranged.
+
+### Can the patient monitor be repaired at our hospital itself?
+
+Many monitor faults can be attended at your hospital or clinic, such as sensor, cuff, cable and battery problems. Some need a display, power supply or parameter board to be replaced or taken for repair, which takes longer. We tell you which it is after seeing the fault.
+
+### My monitor works on mains but switches off when unplugged. Is it the battery?
+
+Most often it is the battery, which loses capacity as it ages. A monitor kept unplugged for long periods can also leave the battery too drained to recover. If a new battery does not charge either, the charging circuit on the power board needs checking.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20patient%20monitor.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Tabletop and handheld pulse oximeter repair in Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/pulse-oximeter/
+
+Pulse oximeter repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A pulse oximeter has few parts, and its sensor does most of the work. When the display shows dashes or the reading keeps dropping out, the sensor and its cable are the first suspects. The unit itself fails less often, usually at the battery, the display or the sensor socket.
+
+From Hyderabad, we take repair calls for tabletop and handheld pulse oximeters anywhere in Telangana. For a small fingertip unit, send us the model first and we will say if a repair is practical. Where the fault allows, a biomedical engineer repairs the unit at your hospital or clinic.
+
+Also called: SpO2 monitor, oximeter, fingertip pulse oximeter, tabletop pulse oximeter, handheld pulse oximeter.
+
+## Pulse oximeter faults we are called for
+
+- **Display shows dashes and never gives a reading**: Often the sensor has failed, or its cable has broken near the plug. A sensor of another make may fit the socket but not work.
+- **Red light inside the sensor does not glow**: Usually the LED in the sensor or a wire in its cable has failed. If a second sensor stays dark too, the fault can be in the unit.
+- **Reading comes and goes when the cable is moved**: A sign of a wire breaking inside the cable, usually where it bends at the plug or the clip. The sensor socket on the unit can also be loose.
+- **Takes very long to show a reading, or keeps searching**: Often a weak or dirty sensor, with a scratched window, a cracked clip or a weak spring. Bright light falling on the sensor can also disturb it.
+- **Does not switch on**: In handheld and fingertip units, often flat cells or battery contacts corroded by leaked cells. In tabletop units, the adapter, fuse or power board can be at fault.
+- **Display is dim, or digits have missing segments**: Usually the display is failing or its flat cable has worked loose. This often shows up after the unit has been dropped.
+- **No beep with the pulse, or alarm cannot be heard**: First the volume or silence setting, which is often changed by mistake. If the settings are right, the speaker or its drive circuit can be faulty.
+- **Readings do not match another oximeter**: Often a worn sensor, or one that is not matched to the unit. Each make sets up its oximeters for its own sensors.
+
+## Spare parts and accessories for pulse oximeters
+
+- Adult finger clip sensors
+- Paediatric and neonatal wrap sensors
+- Soft silicone finger sensors
+- SpO2 extension cables
+- Rechargeable battery packs
+- Chargers and mains adapters
+- Display modules for tabletop and handheld units
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Tell us the brand and model, and whether the unit is tabletop, handheld or fingertip.
+- With the unit on, look into the sensor and note if the red light glows.
+- Take a photo of the sensor plug, as its shape tells us the sensor type.
+- For units that run on cells, tell us if a new set was already tried.
+
+## Questions
+
+### Why does my pulse oximeter show dashes instead of a reading?
+
+Dashes mean the unit is not getting a usable signal from the sensor. Most often the sensor or its cable has worn out, and its red light may not glow. Less often the sensor socket or the SpO2 board has failed. If a second sensor of the same type also shows dashes, the unit is the suspect.
+
+### Can I get a new SpO2 sensor for my pulse oximeter?
+
+The sensor has to suit the brand and model, because each make of oximeter works with its own sensors. WhatsApp us two photos: the nameplate of the unit and the plug of the old sensor. From the photos we can say which sensor can be arranged.
+
+### Can a pulse oximeter be repaired at our hospital or clinic?
+
+Worn sensors, broken cables and weak batteries, like many faults, can be dealt with at your hospital or clinic. A failed display or board is different: it is replaced or the unit is taken for repair, which takes longer. We can say which only after looking at the unit.
+
+### Can a small fingertip pulse oximeter be repaired?
+
+Simple faults, such as corroded battery contacts or a broken battery door, can often be put right. The display and sensor of a fingertip unit are built into its body, so other repairs are not always practical. Send the model and the fault on WhatsApp, and we will tell you.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20pulse%20oximeter.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Infusion and syringe pump repair in Hyderabad and across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/infusion-pump/
+
+Infusion pump and syringe pump repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+When an infusion pump or syringe pump keeps alarming, work in the ICU and the ward is held up. Some of these faults sit in the sensors that watch for occlusion and air. Others come from daily wear on the door, the syringe clamp, the keypad and the battery.
+
+At EquipSeva, we take repair calls for volumetric infusion pumps and syringe pumps, in single and dual channel models. We are based in Hyderabad and attend hospitals, nursing homes and clinics across Telangana. Our biomedical engineers repair the pump at your site where the fault allows it.
+
+Also called: volumetric infusion pump, syringe infusion pump, IV infusion pump, volumetric pump, syringe driver.
+
+## Infusion pump and syringe pump faults we are called for
+
+- **Occlusion alarm keeps coming though the line is open**: Often the pressure sensor has drifted or failed. An IV set or syringe of a different make from the one selected in the pump can also trigger it.
+- **Air-in-line alarm with no bubbles in the tube**: Usually the tube is not seated fully in the air sensor, or dried fluid has coated the sensor. A faulty sensor can give the same alarm.
+- **Door open alarm, or the door will not latch**: Often the door latch, lever or hinge has broken after a fall or rough handling. A faulty door sensor can also report a closed door as open.
+- **Drop sensor error although fluid is dripping**: Often the sensor is not sitting squarely on the drip chamber, or its cable has a broken wire. Fog or splashes inside the chamber can hide the drops.
+- **Syringe pump shows 'check syringe' or the wrong syringe size**: Usually the barrel clamp or the size sensor behind it is bent, worn or broken. A syringe make that is not in the pump's list can also be misread.
+- **Plunger pusher does not move, or slips with a clicking sound**: Often the clutch or half nut that grips the drive screw has worn. A failed motor or a jammed drive screw can also stop the pusher.
+- **Pump runs on mains but stops when moved on battery**: Usually the battery has aged and lost its capacity. Long storage without charging can drain it beyond recovery, and the charging circuit can also fail.
+- **Pump does not switch on, or stops with an error code**: No power at all is often a damaged mains cord, a blown fuse or a failed power supply. An error code usually means the self-test found a fault inside.
+
+## Spare parts and accessories for infusion pumps and syringe pumps
+
+- Rechargeable battery packs
+- Door latches, levers and hinges
+- Syringe barrel clamps and plunger holders
+- Drop sensors with cable
+- Pole clamps
+- Membrane keypads and display panels
+- Air-in-line sensors and pressure sensors
+- Mains cords and power adapters
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number from the label on the back or the base of the pump.
+- Write down the alarm message or error code exactly as the screen shows it.
+- Note the make of the IV set, or the make and size of the syringe, that was loaded.
+- See whether the mains or charging lamp glows when the pump is plugged into a working socket.
+
+## Questions
+
+### Why does my infusion pump give an occlusion alarm when the line is not blocked?
+
+The pump measures line pressure through a sensor and alarms when the pressure crosses a set limit. A sensor that has drifted can alarm on a clear line. So can an IV set or syringe of a different make from the one the pump is set for. The sensor then needs testing by a biomedical engineer.
+
+### Can you arrange a battery, door latch or syringe clamp for my pump?
+
+A latch or clamp made for one pump rarely fits another, so it depends on the brand and model. Send a photo of the nameplate and of the broken part on WhatsApp. We then tell you what can be arranged for that pump.
+
+### Can an infusion pump or syringe pump be repaired at our hospital?
+
+Many pump faults can be attended at your hospital or clinic. Batteries, door latches, syringe clamps and dirty sensors are usual examples. Some faults need a board, motor or sensor to be replaced or taken for repair, which takes longer. We can say which only after seeing the pump.
+
+### Why does my syringe pump not detect the syringe?
+
+The pump senses the syringe through its barrel clamp and its plunger holder. A bent or broken clamp, or a worn size sensor behind it, stops the pump from recognising the syringe. A syringe make or size that the pump is not set up for can also be refused.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20an%20infusion%20pump%20or%20syringe%20pump.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Compressor and ultrasonic nebulizer repair in Hyderabad and Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/nebulizer/
+
+Nebulizer repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+The most common nebulizer complaint is a machine that runs but gives no mist. Often the fault is in the nebulizer kit, such as a blocked medicine cup or a kinked air tube. In other cases the compressor has worn and no longer builds enough air pressure.
+
+EquipSeva is based in Hyderabad and serves clinics, nursing homes and hospitals across Telangana. For nebulizers, we take repair calls for piston compressor machines, heavy-duty models used in wards and ultrasonic nebulizers. Where the fault allows it, our biomedical engineer repairs the machine at your clinic or hospital.
+
+Also called: nebulizer machine, compressor nebulizer, nebuliser, ultrasonic nebulizer, nebulization machine.
+
+## Nebulizer faults we are called for
+
+- **Machine runs but no mist comes from the cup**: On compressor nebulizers, the jet in the medicine cup is often blocked with dried medicine. The small cone inside the cup can be missing, or the air tube kinked.
+- **Mist is weak and the medicine takes very long to finish**: Usually low air pressure from the compressor. A choked inlet filter, a worn piston seal or worn valves can be the cause. An aged medicine cup also gives weak mist.
+- **Nebulizer is dead, or cuts off when the cord moves**: Often a wire has broken in the power cord near the plug. A worn switch, a blown fuse or a burnt motor winding can also be the cause.
+- **Machine gets very hot and stops in the middle of use**: Usually the thermal cut-off is stopping a hot motor. Often the machine ran past its rated time, or its filter and vents are choked. A worn compressor also runs hot.
+- **Motor hums but the machine does not run**: Often the piston or a bearing has jammed, so the motor cannot turn. A damaged motor winding or low mains voltage can give the same hum.
+- **Machine is very loud or vibrates on the table**: Usually worn motor bearings, or a worn piston and connecting rod. Hardened rubber mounts, missing rubber feet or loose body screws can also make it rattle.
+- **Air tube keeps slipping off the machine outlet**: Often the tube end has hardened or stretched with age. A blocked jet in the medicine cup can also raise the back pressure and push the tube off.
+- **Ultrasonic nebulizer makes little or no mist**: Often the transducer crystal is coated with scale or has failed, or its driver board is faulty. A low water level or a failed fan can also stop the mist.
+
+## Spare parts and accessories for nebulizers
+
+- Nebulizer kits with medicine cup, air tube and mouthpiece
+- Adult and child masks
+- Air inlet filters
+- Air tubes and outlet connectors
+- Piston seals and valve plates for compressors
+- Power cords, switches and fuses
+- Rubber mounts and feet
+- Transducer crystals and medicine cups for ultrasonic nebulizers
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and type (compressor or ultrasonic) from the label on the base.
+- Note what you see: no mist, weak mist, loud noise or the machine stopping when hot.
+- Tell us whether a different nebulizer kit or air tube made any change to the mist.
+- Try another mains socket, and look at the power cord for cuts or burn marks.
+
+## Questions
+
+### Why is my nebulizer machine running but no mist is coming?
+
+Most often the fault is in the nebulizer kit and not in the machine. The fine jet in the medicine cup gets blocked with dried medicine. The small cone inside the cup can also be lost. If a new kit also gives no mist, the compressor is probably not building pressure and needs testing.
+
+### Can you arrange nebulizer kits, masks, filters and compressor parts?
+
+It depends on the brand and model. Filters, piston seals and valve plates differ from one nebulizer to another, and so do some cups and masks. Send a photo of the nameplate and of the part on WhatsApp. We will tell you what can be arranged.
+
+### Can a nebulizer be repaired at our clinic or hospital?
+
+Many nebulizer faults can be attended at your hospital or clinic. A choked filter, a broken power cord and a worn air tube are of this kind. A worn compressor or a burnt motor needs parts, or the machine is taken for repair, which takes longer. We tell you which it is after seeing the fault.
+
+### Why does my nebulizer get hot and switch off on its own?
+
+Many small compressor nebulizers are rated for short runs with a rest in between. When one is used again and again without a rest, the motor heats up and its thermal cut-off stops it. A choked filter or covered vents make this worse. If it stops even after a rest, the compressor is usually wearing out.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20nebulizer.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Oxygen concentrator repair and service in Hyderabad and Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/oxygen-concentrator/
+
+Oxygen concentrator repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+An oxygen concentrator makes oxygen from room air. Its faults show up as low purity, weak flow or an alarm light. The usual causes are aged sieve beds, a worn compressor, choked filters or a leak. Some faults sit outside the machine, in the humidifier bottle or the tubing.
+
+At EquipSeva, we take repair calls for 5 litre and 10 litre oxygen concentrators, including dual flow models. Our base is Hyderabad, and we serve hospitals, nursing homes and clinics in all of Telangana. Repairs are done by our biomedical engineers, at your hospital or clinic when the fault can be handled there.
+
+Also called: oxygen machine, O2 concentrator, 5 litre oxygen concentrator, 10 litre oxygen concentrator, oxygen concentrator machine.
+
+## Oxygen concentrator faults we are called for
+
+- **Low oxygen alarm, with a yellow or red light**: Often the sieve beds have aged or taken in moisture. A compressor with worn seals, a leak inside or a sticking changeover valve can also bring purity down.
+- **Purity is fine at low flow but drops at high flow**: Usually a sign that the sieve beds or the compressor are getting weak. They can still cope with a small flow, but not with the full rated flow.
+- **Flowmeter ball does not rise to the set flow**: Often a kinked tube or a blocked humidifier bottle is holding the flow back. Inside the machine, low compressor pressure or a faulty pressure regulator can be the cause.
+- **Flowmeter shows flow, but no oxygen reaches the cannula**: Usually a leak after the flowmeter. The humidifier bottle may be cracked or not screwed on straight, or the tubing has come loose or split.
+- **Machine is dead, or beeps with no lights**: Often no power is reaching the machine. The mains socket, the cord, a tripped breaker on the machine or the power switch can be at fault.
+- **Lights come on but the compressor does not start**: Often a failed compressor capacitor, which leaves the motor humming without turning. A seized compressor, a tripped thermal cut-off or a control board fault can also be the cause.
+- **Machine gets hot and shuts down after some time**: Usually cooling is poor because the vents or dust filter are choked, or the fan has failed. A machine pushed against a wall, or a worn compressor, also overheats.
+- **Loud knocking, heavy vibration or a loud puffing sound**: Knocking and vibration often come from worn compressor bearings or broken compressor mounts. A loud puff every few seconds usually points to a damaged exhaust silencer.
+
+## Spare parts and accessories for oxygen concentrators
+
+- Sieve beds (zeolite canisters)
+- Compressors and compressor seal kits
+- Compressor capacitors and cooling fans
+- Changeover (solenoid) valves
+- Flowmeters and pressure regulators
+- Dust filters, intake filters and bacteria filters
+- Oxygen sensors and control boards
+- Humidifier bottles, cannulas and oxygen tubing
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and capacity (5 or 10 litre) from the label on the machine.
+- Note which light is on, any error code and the reading on the hour meter.
+- See if the flowmeter ball rises to the set flow and if the humidifier bottle bubbles.
+- See that the air vents are not covered by a wall or curtain, and look at the cord and socket.
+
+## Questions
+
+### Why is my oxygen concentrator showing a low oxygen light?
+
+On machines with an oxygen sensor, the light comes on when purity falls below the set limit. The common causes are aged or damp sieve beds, a weak compressor, a leak inside or choked filters. The flow can feel normal even when purity is low, so purity is measured with an oxygen analyzer.
+
+### Can you arrange a sieve bed, compressor or filters for my oxygen concentrator?
+
+Sieve beds, compressors and valves differ from one concentrator to another, so it depends on the brand and model. Send photos of the nameplate and of the part, with the hour meter reading, on WhatsApp. We then tell you what can be arranged.
+
+### Can an oxygen concentrator be repaired at our hospital or clinic?
+
+Many concentrator faults can be attended where the machine stands, at your hospital or clinic. Capacitors, fans, filters, valves and leaking tubes can usually be changed on site. A compressor, sieve beds or a control board may have to be replaced or taken for repair, which takes longer. We tell you which applies once we have seen the fault.
+
+### Does an oxygen concentrator need refilling or a sieve bed change?
+
+A concentrator does not store oxygen, so there is no gas to refill. It draws in room air, and its sieve beds hold back the nitrogen. The sieve material wears with running hours and moisture. When it is spent, purity falls and the sieve beds are replaced or refilled with new material.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20an%20oxygen%20concentrator.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Electric and foot suction machine repair in Hyderabad and Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/suction-machine/
+
+Suction machine repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A suction machine depends on an airtight path from the pump to the tip of the tube. One small leak at the jar lid, the gasket or the tubing is enough to stop the suction. Other breakdowns start in the pump or motor, often after fluid has overflowed from the jar.
+
+From its base in Hyderabad, EquipSeva serves hospitals, clinics and nursing homes all over Telangana. For suction, we take repair calls for electric machines with one or two jars and high vacuum trolley models. We also take portable units and foot-operated suction machines. Our biomedical engineer works on the machine at your hospital or clinic if the fault allows it.
+
+Also called: suction apparatus, electric suction machine, foot suction machine, portable suction machine, phlegm suction machine.
+
+## Suction machine faults we are called for
+
+- **Motor runs but there is no suction at the tube**: Usually air is leaking in on the jar side. The lid can be badly seated, the lid gasket hardened, the jar cracked or a tube loose.
+- **Suction is weak and the gauge stays low**: Often a small leak, or a vacuum control knob that does not close fully. Oil-type pumps lose vacuum with low oil or worn vanes, dry pumps with worn seals.
+- **Gauge shows full vacuum but nothing is sucked**: Usually a block rather than a leak. The bacteria filter can be wet or choked, the float valve in the lid shut, or the suction tube blocked.
+- **Machine does not start, or the motor only hums**: A dead machine often points to the cord, fuse, switch or foot switch. A humming motor usually means a failed capacitor or a pump that has jammed.
+- **Fluid overflowed from the jar into the pump**: Usually the overflow float valve was stuck, damaged or missing. Fluid inside the pump corrodes the moving parts and spoils the pump oil, so the pump can jam later.
+- **Oil leaks under the machine, or oily smoke from the exhaust**: On oil-type pumps, often a worn oil seal, a loose drain plug or a damaged gasket. Too much oil in the pump can blow out of the exhaust as mist.
+- **Machine is very noisy or shakes while running**: Often worn motor or pump bearings, or loose mounting bolts. An oil-type pump that is low on oil can run rough. Worn castors can make a trolley model shake.
+- **Foot suction pedal moves but gives poor suction**: Usually a worn seal or valve in the foot pump, or a weak return spring. Leaks at the jar lid and tubing reduce suction here too.
+
+## Spare parts and accessories for suction machines
+
+- Suction jars and jar lids
+- Lid gaskets and overflow float valves
+- Silicone suction tubing and connectors
+- Bacteria filters
+- Vacuum gauges and vacuum control knobs
+- Pump vanes, oil seals and vacuum pump oil
+- Piston seals and valve plates for dry pumps
+- Motor capacitors, switches and foot switches
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand and model, and the type: one or two jars, trolley or portable, electric or foot-operated.
+- See that the jar lid sits flat and tight, and look at the jar and tubes for cracks.
+- If you have checked the gauge with the tube end closed, tell us how high the needle went.
+- Tell us if fluid has ever overflowed from the jar into the machine.
+
+## Questions
+
+### Why is my suction machine running but not sucking?
+
+In most cases the pump is working, but air is leaking in at the jar or the tubing. The lid may not be pressed down fully, the gasket may have hardened or a tube may be loose. A wet bacteria filter or a shut float valve can block the flow instead. If these are sound, the pump needs testing.
+
+### Can you arrange jars, lids, filters and tubing for my suction machine?
+
+Jar sizes, lid fittings and pump parts vary between suction machines, so it depends on the brand and model. Send a photo of the nameplate and of the part, such as the jar, lid or filter, on WhatsApp. We will let you know what can be arranged.
+
+### Can a suction machine be repaired at our hospital itself?
+
+Many suction machine faults can be attended at your hospital or clinic. Leaks, hardened gaskets, blocked filters and a failed capacitor are usually handled there. A jammed pump or a burnt motor may need to be replaced or taken for repair, which takes longer. We tell you which it is after seeing the machine.
+
+### Fluid went inside my suction machine. Can it still be repaired?
+
+Yes, in many cases it can be repaired. The fluid reaches the pump, where it corrodes the moving parts and spoils the oil in oil-type pumps. The pump is cleaned, and the filter and damaged parts are changed. The longer fluid stays inside, the more parts are affected. We tell you what is needed after seeing the pump.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20suction%20machine.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Cautery machine and surgical diathermy repair across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/cautery-machine/
+
+Cautery machine repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A cautery machine works through its pencil, patient plate, footswitch and output stage. A fault in any one of them shows up as no output or an alarm. At EquipSeva we take repair calls for monopolar and bipolar surgical diathermy units and small radio frequency cautery units.
+
+We repair and service hospital and clinic equipment across Telangana, from our base in Hyderabad. Our biomedical engineers attend the machine at your hospital or clinic where the fault allows it. Pencils, patient plates, footswitches, bipolar cables and other spare parts can be arranged, depending on brand and model. Send the details on WhatsApp or call +91 77319 28581.
+
+Also called: electrosurgical unit, surgical diathermy, diathermy machine, electrocautery machine, ESU.
+
+## Cautery machine faults we are called for
+
+- **Machine is on but there is no cut or coag output**: Often a broken wire in the pencil cable or a faulty footswitch. A failed output stage or power supply inside the unit can also be the cause.
+- **Patient plate alarm keeps sounding and will not clear**: Usually a break in the patient plate cable, often near the connector. Worn connector contacts, a wrong plate type or the monitoring circuit can be at fault.
+- **Cutting is weak even at a high power setting**: Often a charred electrode tip or a partly broken cable. Ageing parts in the output stage can also reduce the power delivered.
+- **Footswitch works only sometimes, or not at all**: Usually a broken wire in the footswitch cable, often after trolleys roll over it. Worn switches inside the pedal or fluid entry can also be the cause.
+- **Pencil buttons do not work but the footswitch does**: Often the hand switch in the pencil has worn out after repeated sterilising. The pencil socket contacts on the machine can be worn as well.
+- **Bipolar does not work, monopolar is fine**: Usually the bipolar cable or forceps, with a broken wire or charred tips. The bipolar footswitch or the bipolar output section can also be faulty.
+- **Machine does not power on, or the fuse blows again**: A fuse that blows repeatedly usually points to shorted power transistors or a failed power supply. The mains switch or cord can be faulty too.
+- **Error code or alarm at switch-on**: Often the self-test has found a footswitch or pencil button stuck in the pressed state. Internal relay, sensor or board faults can also show a code.
+
+## Spare parts and accessories for cautery machines
+
+- Cautery pencils, reusable and disposable
+- Electrode tips: blade, needle, ball and loop
+- Patient plates and patient plate cables
+- Footswitches, single and twin pedal
+- Bipolar forceps and bipolar cables
+- Monopolar cables for laparoscopy instruments
+- Fuses and mains cords
+- Power supply and output boards
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number from the nameplate at the back of the unit.
+- Write down the error code, or which alarm lamp lights up.
+- Tell us which mode fails: cut, coag or bipolar, with hand switch or footswitch.
+- Look at the pencil, patient plate and footswitch cables for cuts, kinks or bent pins.
+
+## Questions
+
+### Why does the patient plate alarm keep coming on my cautery machine?
+
+The machine checks the patient plate circuit before it allows monopolar output. The alarm usually means a broken plate cable, worn connector contacts or a plate type the machine does not accept. Less often, the monitoring circuit inside has failed. Our engineer tests the cable, the plate and the circuit.
+
+### Can you arrange pencils, patient plates and footswitches for my cautery machine?
+
+Connectors differ between machines, so it depends on the brand and model. WhatsApp us a photo of the nameplate and of the accessory with its plug. We tell you which pencils, plates, cables or footswitches can be arranged.
+
+### Can a cautery machine be repaired at the hospital or clinic?
+
+Many faults can be attended at your hospital or clinic. Cable, footswitch, pencil socket and plate connector faults are of this kind. A failed output stage or power board may need to be replaced or taken for repair, which takes longer. We tell you which it is after seeing the fault.
+
+### My cautery machine gives no output. Is the machine itself faulty?
+
+The unit itself is not always at fault. Pencils, plate cables and footswitches are pulled, bent and cleaned every day, so they fail more often than the unit. A broken wire in any of them can block the output. If the accessories test fine, the fault is usually in the output stage or power supply.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20cautery%20machine.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# OT light and shadowless lamp repair in Hyderabad and across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/ot-light/
+
+OT light repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+An OT light has few parts, but each one matters: lamp, driver, control panel and balance arm. EquipSeva repairs and services hospital and clinic equipment. For theatre lighting, we take repair calls for ceiling-mounted single and double dome lights, mobile stand lights and examination lights. The light source can be halogen bulbs or LED modules.
+
+We are based in Hyderabad and serve all of Telangana. Our biomedical engineers attend the light at your hospital or clinic where the fault allows it. Spare parts such as LED modules, drivers, bulbs and handles can be arranged, depending on brand and model. Call or WhatsApp +91 77319 28581 and describe what the light is doing.
+
+Also called: shadowless lamp, operation theatre light, surgical light, LED OT light, examination light.
+
+## OT light faults we are called for
+
+- **Light does not switch on at all**: Often a failed power supply or a blown fuse. It can also be a faulty switch panel or a broken wire inside the arm.
+- **One segment or a few LEDs have gone dark**: Usually a failed LED module or the driver channel that feeds it. A loose connector inside the dome can be the cause too.
+- **Light flickers or blinks during use**: Often an ageing LED driver or power supply. Worn contacts in the rotating arm joints or unstable mains voltage can also cause flicker.
+- **Light is dim or looks yellow**: In halogen lights it is usually an aged bulb or a tarnished reflector. In LED lights the modules can be worn, or the dimmer is stuck low.
+- **Halogen bulb fuses again and again**: Often high voltage from the transformer or a bulb of the wrong wattage. A burnt lamp holder with loose contacts can also overheat the bulb.
+- **Arm drifts and the dome will not stay in position**: Usually the spring in the balance arm has weakened, or the friction brakes in the joints are worn or loose.
+- **Touch panel or intensity buttons do not respond**: Often a worn membrane keypad, sometimes after cleaning fluid has seeped in. The control board or its cable can be faulty too.
+- **Battery backup does not work in a power cut**: On lights with battery backup, the battery is often aged and no longer holds charge. The charger or changeover circuit can also fail.
+
+## Spare parts and accessories for OT lights
+
+- LED modules and LED boards
+- LED drivers and power supply units
+- Halogen bulbs and lamp holders
+- Sterilisable handles and handle adapters
+- Touch panels and membrane keypads
+- Spring arms and joint brake parts
+- Backup batteries and chargers
+- Fuses and mains cords
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number from the nameplate on the dome or the arm.
+- Tell us if the light is halogen or LED, and ceiling-mounted or on a mobile stand.
+- Note what you see: the whole dome dark, one segment dark, flicker or a drifting arm.
+- Check that the wall switch is on, and look at the power cord of a mobile light for damage.
+
+## Questions
+
+### Why are some LEDs not glowing in my OT light?
+
+An LED OT light is built from several LED modules, each fed by a driver. When one segment goes dark, the fault is usually in that module, its driver channel or a connector. The other segments often keep working, so the dome looks patchy. Our engineer checks which of these parts has failed.
+
+### Can you arrange LED modules, bulbs and other spare parts for OT lights?
+
+It depends on the brand and model of the light. Send a photo of the nameplate and of the part, such as the bulb, LED module or handle, on WhatsApp. We then tell you what can be arranged.
+
+### Can an OT light be repaired inside the operation theatre?
+
+Many faults can be attended at your hospital. A ceiling-mounted light stays in place, so it is checked in the theatre itself. A failed driver, LED module or control board may need to be replaced or taken for repair, which takes longer. We tell you which it is after seeing the fault.
+
+### Does an LED OT light have a bulb that can be changed?
+
+An LED OT light has no single bulb to change. Its light comes from LED modules mounted on boards and run by electronic drivers. When the light dims or a section fails, the module or its driver is usually replaced. Halogen OT lights do have bulbs, and those are changed far more often.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20an%20OT%20light.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Hydraulic and electric OT table repair in Hyderabad and Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/ot-table/
+
+OT table repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+An OT table is raised, tilted and locked many times a day. Its pump, seals, joints and hand control wear with use. At EquipSeva we take repair calls for manual hydraulic tables, electro-hydraulic and electric tables, C-arm compatible tables and orthopaedic tables.
+
+EquipSeva repairs and services hospital and clinic equipment across Telangana and is based in Hyderabad. Our biomedical engineers attend the table at your hospital where the fault allows it. Spare parts such as seal kits, gas springs, remotes and batteries can be arranged, depending on brand and model. Call or WhatsApp +91 77319 28581 with the table type and the fault.
+
+Also called: operation theatre table, operating table, surgical table, hydraulic OT table, electric OT table.
+
+## OT table faults we are called for
+
+- **Table sinks slowly after it is raised**: Usually worn seals in the hydraulic cylinder or a release valve that does not seat fully. Low oil from a leak can add to it.
+- **Table does not rise when the foot pedal is pumped**: Often low hydraulic oil or air in the pump. Worn pump seals or a release valve stuck open can also be the cause.
+- **Oil is leaking on the floor under the table**: Usually worn cylinder seals or O-rings, a loose hose fitting or a cracked hydraulic hose. The pump seal can be the source as well.
+- **Remote does not work, or some buttons do not respond**: Often a broken wire where the cable enters the hand control or the plug. Worn buttons, bent connector pins or a discharged battery can be the cause too.
+- **Table works on mains but not on battery**: Usually the batteries are aged and no longer hold charge. The charger circuit or a battery fuse can also be at fault.
+- **One movement, such as tilt or back section, does not work**: On electro-hydraulic tables this is often a stuck solenoid valve. On electric tables the actuator, a limit switch or the control board can be faulty.
+- **Back or leg section drops and will not hold its angle**: Often a weak gas spring that no longer supports the section. A worn locking mechanism or a leaking section cylinder can also be the reason.
+- **Table shakes, or moves on the floor when locked**: Usually a floor lock or brake that is worn or out of adjustment. Worn castors and loose joint pins can add play.
+
+## Spare parts and accessories for OT tables
+
+- Hydraulic seal kits and O-rings
+- Hydraulic oil, hoses and fittings
+- Foot pump assemblies and release valves
+- Gas springs for back and leg sections
+- Hand controls (remotes) with cable
+- Batteries and chargers
+- Linear actuators and solenoid valves
+- Mattress pads, arm boards and side rail clamps
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand and model from the nameplate, usually on the base or the column.
+- Tell us the type: manual hydraulic, electro-hydraulic or electric with remote.
+- Note which movement fails: height, tilt, back section, leg section or floor lock.
+- Look for oil on the floor under the base, and check the mains cord and socket of an electric table.
+
+## Questions
+
+### Why does my hydraulic OT table come down on its own?
+
+A hydraulic table holds its height by trapping oil in the cylinder. When the cylinder seals wear or the release valve does not close fully, oil slips back and the table sinks. An oil leak outside the cylinder has the same effect. Our engineer checks which part is letting the oil pass.
+
+### Are seal kits, remotes and other OT table spare parts available?
+
+Seal kits, gas springs, remotes and batteries differ between tables, so it depends on the brand and model. Send photos of the nameplate and of the worn part on WhatsApp. We tell you what can be arranged for that table.
+
+### Can an OT table be repaired at the hospital itself?
+
+Many faults can be attended at your hospital, where a heavy table is first checked. Worn seals, low oil and a broken remote cable are faults of this kind. A cylinder, actuator or control board may need to be replaced or taken for repair, which takes longer. We tell you which applies after seeing the fault.
+
+### The remote of my electric OT table is dead. Does it need a new remote?
+
+A new remote is not always what the table needs. The cable often breaks where it enters the hand control or the plug. A discharged table battery or a control box fault can also make the remote look dead. Our engineer tests the remote, cable and battery before suggesting a part.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20an%20OT%20table.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Vertical, horizontal and portable autoclave repair across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/autoclave/
+
+Autoclave and sterilizer repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+An autoclave runs hot, wet and under pressure, so its gasket, heater and valves wear out with use. At EquipSeva we take repair calls for portable, vertical and horizontal steam autoclaves. We also take calls for tabletop autoclaves used in dental and eye clinics, and for electric instrument sterilizers.
+
+EquipSeva is based in Hyderabad and serves all of Telangana. Our biomedical engineers attend the autoclave at your hospital, clinic or lab where the fault allows it. Door gaskets, heating elements, safety valves, pressure gauges and other spare parts can be arranged, depending on brand and model. Call or WhatsApp +91 77319 28581 with the model and the fault.
+
+Also called: steam sterilizer, vertical autoclave, horizontal autoclave, portable autoclave, dental autoclave.
+
+## Autoclave and sterilizer faults we are called for
+
+- **Pressure does not build up, or rises very slowly**: Often steam escaping past a worn door gasket or a valve that does not close fully. A weak or failed heating element can also be the cause.
+- **Steam leaks from the door or lid**: Usually a door gasket that has hardened, cracked or flattened with heat. A worn door lock or a lid that does not sit evenly can be the reason too.
+- **Autoclave is on but the water does not heat**: Often a burnt heating element, which usually follows a run with low water. A failed contactor, pressure switch or low water cut-off can also be the cause.
+- **MCB or ELCB trips when the autoclave is switched on**: Usually the heating element is leaking current to earth after its insulation has broken down. Water on the wiring or a shorted terminal can be the cause too.
+- **Safety valve keeps releasing steam during the cycle**: Often a weak spring or a worn, scaled valve seat. It can also be a pressure switch that fails to cut the heater.
+- **Pressure gauge is stuck or shows a wrong reading**: Usually the gauge mechanism is worn or damaged, or its inlet is blocked with scale. Such a gauge is normally replaced, not repaired.
+- **Packs and instruments come out wet after the cycle**: Often a blocked steam trap or drain that leaves condensate in the chamber. A faulty drying heater, vacuum pump or exhaust valve can also be the cause.
+- **Cycle ends with an error or never completes**: Usually the chamber does not reach the set temperature, so the timer never starts. A faulty sensor, a stuck solenoid valve or a scaled level probe can be behind it.
+
+## Spare parts and accessories for autoclaves and sterilizers
+
+- Door and lid gaskets
+- Heating elements
+- Safety valves and steam release valves
+- Pressure gauges and pressure switches
+- Solenoid valves and steam traps
+- Low water cut-off and water level sensors
+- Timers, contactors and temperature controllers
+- Baskets, trays and sterilisation drums
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and chamber size, and whether it is portable, vertical, horizontal or tabletop.
+- Note the stage where the cycle fails: heating, holding, exhaust or drying.
+- Write down any error code, and the pressure and temperature shown when it stalls.
+- Tell us if the MCB trips, and look at the plug, socket and power cord for burn marks.
+
+## Questions
+
+### Why is my autoclave not building pressure?
+
+Pressure builds only when the chamber is sealed and the heater gives full output. Steam usually escapes past a worn door gasket or a valve that does not close fully. A weak or partly failed heating element also slows the rise. Our engineer checks the gasket, the valves and the heater.
+
+### Are door gaskets, heaters and safety valves available for my autoclave?
+
+Gaskets and heating elements are sized to the chamber, so it depends on the brand, model and chamber size. Send a photo of the nameplate and of the part on WhatsApp. We tell you what can be arranged for that autoclave.
+
+### Can an autoclave be repaired at the hospital or clinic?
+
+Many faults can be attended at your hospital or clinic. Vertical and horizontal autoclaves are heavy and stay in place, so they are checked on site. Some faults need a part or a control board to be replaced or taken for repair, which takes longer. We tell you which applies after seeing the fault.
+
+### Why does the heating element of my autoclave fail again and again?
+
+Heating elements usually burn out when the water level drops below the element during a run. Scale from hard water also coats the element and makes it overheat. A low water cut-off that has failed can let this happen repeatedly. Tell us how many times the element has been changed.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20an%20autoclave.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Cell counter and hematology analyzer repair in Hyderabad and Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/hematology-analyzer/
+
+Hematology analyzer repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A cell counter moves blood, diluent and lyse through fine tubing, valves and a tiny aperture for every sample. A 5-part analyzer adds an optical flow cell, usually read by a laser. So most breakdowns are fluid faults: a clog, an air bubble, a leak or weak vacuum. Motor, sensor and board faults come up less often.
+
+In hematology, we take repair calls for 3-part cell counters and 5-part analyzers. EquipSeva is based in Hyderabad, and our biomedical engineers go to diagnostic labs and hospitals anywhere in Telangana. The analyzer is repaired at your lab where the fault allows it. Note the exact error message on the screen, as it tells us a lot.
+
+Also called: cell counter, CBC machine, 3 part cell counter, 5 part hematology analyzer, haematology analyser.
+
+## Hematology analyzer faults we are called for
+
+- **Shows 'WBC clog', 'RBC clog' or an aperture clog error**: Usually a small clot, dried protein or dust is blocking the counting aperture. On 5-part analyzers the flow cell can block in the same way.
+- **Background count stays high at start-up**: Often contaminated or expired diluent, air bubbles in the tubing or a dirty counting bath. Electrical noise from a poorly earthed socket can also raise the background.
+- **Shows an HGB error or 'HGB blank' out of range**: Often the HGB cell is dirty, holds bubbles or has not filled with diluent. A weak HGB light source or a drifted gain setting can also be the cause.
+- **Shows 'no diluent' or 'no lyse' though the can is full**: Often air is entering the reagent line through a loose cap or a cracked tube. A kinked tube, the reagent sensor or a valve can also be at fault.
+- **Vacuum or pressure error at start-up or during a count**: Usually a leak in the tubing or a chamber, a worn pump or a valve that does not seal. A blocked or kinked waste tube can also cause it.
+- **Probe does not draw up the sample**: Often a clot is blocking the probe, or the sampling syringe has a worn seal and leaks air. A loose tube joint between them can also be responsible.
+- **Liquid under the analyzer, or white salt crust on the probe**: Usually a cracked tube, a loose connector or a worn syringe seal is leaking diluent, which dries into white salt. A blocked drain can also make a bath overflow.
+- **Motor error, or the probe jams midway**: Often dried salt from the diluent has jammed the probe guide or the syringe. A failed position sensor or the motor itself can also be the cause.
+
+## Spare parts and accessories for hematology analyzers
+
+- Sample probes and probe wipe blocks
+- Syringe assemblies and piston seals
+- Tubing sets and tube connectors
+- Solenoid valves and pinch valves
+- Vacuum and pressure pumps
+- Aperture and counting bath assemblies
+- Reagent pick-up tubes, caps and waste sensors
+- Thermal printer paper rolls
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number, and whether it is a 3-part or 5-part analyzer.
+- Write down the exact error message, or take a photo of the screen.
+- Look at the diluent, lyse and cleaner cans: the levels, the expiry dates and any kinked tube.
+- See if the waste can is full, and tell us if the analyzer stood unused for long.
+
+## Questions
+
+### Why does my cell counter show a WBC clog error again and again?
+
+The cells are counted as they pass through a very small opening, the aperture. A tiny clot, dried protein or dust can block it, and the cleaning cycle usually clears it. If the error keeps coming back, the cause is often weak vacuum or a sticking valve. Our engineer then checks the fluid path behind the aperture.
+
+### Can you arrange a probe, tubing, valves or a pump for my cell counter?
+
+Probes, valves, pumps and tubing sets are made for particular analyzers, so it depends on the brand and model. Send photos of the nameplate and of the part on WhatsApp. We check and tell you which of them can be arranged.
+
+### Can a cell counter be repaired at our lab, or must it be sent out?
+
+Many faults can be attended at your lab or hospital, with the analyzer still connected to its reagents. Clogs, leaks, tubing and valve faults are usually like this. A pump, a syringe assembly or a board may need to be replaced or taken for repair, which takes longer. We tell you which after seeing the fault.
+
+### My cell counter was switched off for some weeks. Why does it give errors now?
+
+Diluent is a salt solution, and it dries when the analyzer stands unused. It leaves salt crystals inside the tubing, valves and syringes. These block the flow and jam moving parts, so the start-up check fails. The fluid path then has to be flushed and the stuck parts cleaned by an engineer.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20hematology%20analyzer.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Lab incubator, BOD incubator and hot air oven repair in Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/lab-incubator-oven/
+
+Lab incubator and hot air oven repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A lab incubator has to hold one temperature for days. A hot air oven has to climb to its set temperature and stay there. When the heater, the sensor or the controller fails, the chamber runs cold, overshoots or shows an error code. A failed fan or a worn door gasket makes the shelves heat unevenly.
+
+At EquipSeva, we take repair calls for bacteriological incubators, BOD incubators and hot air ovens. They can be older models with a thermostat knob or newer ones with a digital controller. We work from Hyderabad and cover pathology labs, hospitals and clinics all over Telangana. A biomedical engineer attends the unit in your lab where the fault allows it.
+
+Also called: bacteriological incubator, BOD incubator, laboratory oven, hot air sterilizer, microbiology incubator.
+
+## Lab incubator and hot air oven faults we are called for
+
+- **Switches on but the chamber does not heat**: Usually the heating element has burnt out, or the relay feeding it has failed. An over-temperature cut-out that has tripped can also keep the heater off.
+- **Temperature keeps rising past the set point**: Usually a relay, solid state relay or thermostat contact has stuck closed, so the heater stays on. A sensor pulled out of its place can also cause it.
+- **Display shows a sensor error such as 'OPEN' or 'HHHH'**: Usually the temperature sensor, a PT100 or a thermocouple, has broken or its wire has come loose. The sensor input of the controller can also fail.
+- **Display and the thermometer inside show different temperatures**: Often the controller's offset setting has changed, or the sensor has drifted with age. The thermometer can also sit in a warmer or cooler spot than the sensor.
+- **Some shelves run hotter than others**: In fan models the circulation fan motor has often failed, or its blade has come loose. Overloaded shelves and a worn door gasket add to it.
+- **Hot air oven takes very long to reach temperature**: Often one heating element out of two or three has burnt out. A leaking door gasket or low mains voltage can also slow the oven down.
+- **MCB or ELCB trips when heating starts**: Often a heating element has cracked or taken in moisture, so current leaks to the body. Wiring turned brittle by heat can also short against the chamber.
+- **BOD incubator does not cool below room temperature**: Often the compressor does not start because its relay, capacitor or overload protector has failed. A gas leak or a dust-choked condenser can also be the reason.
+
+## Spare parts and accessories for lab incubators and hot air ovens
+
+- Heating elements for incubators and ovens
+- Digital temperature controllers
+- PT100 sensors and thermocouples
+- Thermostats for knob-type models
+- Relays, solid state relays and contactors
+- Circulation fan motors and blades
+- Door gaskets, latches and inner glass doors
+- Compressor relays and fan motors for BOD incubators
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number from the nameplate, and the chamber size if you know it.
+- Tell us the type: bacteriological incubator, BOD incubator or hot air oven, with a knob or a digital display.
+- Note the set temperature, the temperature shown and any error on the display.
+- Check the mains socket and power cord, and see that the door closes fully on its gasket.
+
+## Questions
+
+### Why is my hot air oven not reaching the set temperature?
+
+A hot air oven usually has more than one heating element. When one burns out, the oven still warms up. It then stalls below the set temperature or takes very long to get there. A door gasket that leaks heat and low mains voltage make it worse. Our engineer tests each element and the controller output.
+
+### Can I get a heater, controller or door gasket for my incubator or oven?
+
+It depends on the brand and the model of the unit. Heaters and gaskets also follow the chamber size, so mention it if you know it. Send a photo of the nameplate and one of the old part on WhatsApp. We then say what can be arranged for that unit.
+
+### Can a lab incubator or hot air oven be repaired at our lab?
+
+Many faults can be attended in your lab or hospital, without moving the unit. Heater, sensor, relay and fan faults are usually among them. A controller or a BOD compressor may need to be replaced or taken for repair, which takes longer. After seeing the fault, we tell you which it is.
+
+### Why does the temperature of my incubator keep going up and down?
+
+A digital controller switches the heater on and off to hold the set point. If its tuning settings are lost, or a relay is sticking, the temperature swings above and below. A door opened often, a failed fan or a loose sensor has the same effect. The controller, the relay and the sensor are checked one by one.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20lab%20incubator%20or%20hot%20air%20oven.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Laboratory centrifuge repair in Hyderabad and across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/centrifuge/
+
+Laboratory centrifuge repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A lab centrifuge runs many times a day, so its brushes, bearings, lid lock and rotor take steady wear. Most faults show first as vibration, low speed or a lid that will not lock. At EquipSeva we take repair calls for clinical bench centrifuges, micro centrifuges, haematocrit centrifuges and refrigerated centrifuges.
+
+We repair and service hospital and clinic equipment from Hyderabad, for labs anywhere in Telangana. Our biomedical engineers attend the centrifuge at your lab, hospital or clinic where the fault allows it. Carbon brushes, rotor heads, tube holders, lid locks and other spare parts can be arranged, depending on brand and model. Tell us the model and the fault on +91 77319 28581, by call or WhatsApp.
+
+Also called: lab centrifuge, centrifuge machine, clinical centrifuge, refrigerated centrifuge, micro centrifuge.
+
+## Laboratory centrifuge faults we are called for
+
+- **Centrifuge vibrates heavily or moves on the bench**: Often an unbalanced load or a missing tube holder. Worn rubber mounts, a bent motor shaft or worn bearings can also cause it.
+- **Motor does not start though the display is on**: On brushed motors this is usually worn carbon brushes. A lid switch that does not sense the closed lid or a failed speed control board can be the cause.
+- **Speed stays low or does not reach the set RPM**: Often worn carbon brushes or a rough commutator in a brushed motor. A faulty speed regulator, speed sensor or low mains voltage can also be the reason.
+- **Lid will not lock, or will not open after the run**: Usually a failed lid lock solenoid or latch. A lid switch out of position or a control fault can also keep the lock from working.
+- **Imbalance error ends the run again and again**: Often tubes of unequal weight or a swing bucket that sticks on its pins. Worn mounts or an over-sensitive imbalance sensor can be the cause too.
+- **Burning smell or sparks from the motor**: Usually carbon brushes worn to the end and arcing on the commutator. A seized bearing or an overheated motor winding can also be the cause.
+- **Refrigerated centrifuge does not cool to the set temperature**: Often low refrigerant from a leak or a condenser choked with dust. A failed compressor, relay, fan or temperature sensor can be the cause too.
+- **Tubes break during the run**: Often missing or hardened rubber cushions in the tube holders. Cracked holders, a wrong tube size or too high a speed can also break tubes.
+
+## Spare parts and accessories for laboratory centrifuges
+
+- Carbon brushes
+- Rotor heads, angle and swing-out
+- Buckets, tube holders and rubber cushions
+- Lid locks and lid switches
+- Speed regulators and control boards
+- Motors, bearings and rubber mounts
+- Timers and speed knobs
+- Lid gaskets and fuses
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand and model, and the rotor type and tube sizes you use.
+- Write down any error code, and whether the fault came suddenly or built up slowly.
+- Tell us if there is vibration, a burning smell or sparks, and at what speed.
+- Check the mains socket and power cord, and look at the tube holders for cracks or missing cushions.
+
+## Questions
+
+### Why does my centrifuge vibrate so much?
+
+Vibration usually starts with the load: tubes of unequal weight, or a holder that is missing or cracked. If it shakes even with a balanced load, the cause is often worn mounts, worn bearings or a bent shaft. A damaged rotor can cause the same shaking. Our engineer checks each of these in turn.
+
+### Can you arrange carbon brushes, rotors and tube holders for my centrifuge?
+
+Brush sizes and rotor fittings differ between centrifuges, so it depends on the brand and model. Send a photo of the nameplate and of the part on WhatsApp. For a rotor or tube holder, tell us the tube size and the number of places. We then tell you what can be arranged.
+
+### Can a centrifuge be repaired at our lab?
+
+Many faults can be attended at your lab, hospital or clinic. Worn carbon brushes, a faulty lid lock and weak rubber mounts are typical of these. A burnt motor or a failed control board may need to be replaced or taken for repair, which takes longer. Our engineer tells you which it is after seeing the fault.
+
+### How do I know the carbon brushes of my centrifuge are worn?
+
+Worn brushes usually show as sparks at the motor vents, a burning smell or falling speed. The motor may also start on some attempts and not on others. Brushes wear with use, so busy labs see this more often. Newer centrifuges with brushless motors do not have this part.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20laboratory%20centrifuge.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Medical refrigerator and deep freezer repair across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/medical-refrigerator/
+
+Medical refrigerator and deep freezer repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+When a medical refrigerator or deep freezer stops holding its temperature, the cause is usually in a short list. It can be the compressor, a fan, the gas circuit, the door gasket, or the sensor and controller.
+
+EquipSeva repairs these units for hospitals, blood banks, labs and clinics across Telangana. From Hyderabad, we take repair calls for pharmacy, vaccine, blood bank and laboratory refrigerators. The same goes for upright and chest type deep freezers, including plasma freezers. Tell us the temperature on the display and any alarm. A biomedical engineer attends at your site where the fault allows it.
+
+Also called: medical fridge, pharmacy refrigerator, vaccine refrigerator, blood bank refrigerator, lab deep freezer.
+
+## Medical refrigerator and deep freezer faults we are called for
+
+- **Temperature rising and the compressor is not running**: Often a failed start relay, overload protector or capacitor on the compressor. Low mains voltage or a faulty controller relay can also keep it from starting.
+- **Compressor runs all day but cooling is weak**: Usually a condenser choked with dust, a failed condenser fan or low refrigerant gas from a leak. A worn door gasket adds to the load.
+- **Deep freezer does not reach its low temperature**: Often a leaking lid or door gasket, thick ice on the inner walls or a dusty condenser. Low gas or a weak compressor can also limit the cooling.
+- **Thick ice on the back wall or cooling coil**: Often humid room air entering through a worn gasket or a door left ajar. On auto-defrost models, a failed defrost heater, timer or sensor is a common cause.
+- **Display shows wrong temperature or a sensor error**: Usually a temperature probe that has failed, drifted or come loose at its connector. Less often the digital controller itself is at fault.
+- **Alarm keeps beeping though the temperature looks normal**: Often a door switch that no longer senses the closed door, or a weak alarm backup battery. A faulty alarm sensor can also trigger it.
+- **Water under the unit or pooling inside the cabinet**: Usually a blocked defrost drain, so melt water cannot reach the tray. A cracked or shifted drain tray can also let water reach the floor.
+- **Refrigerator gets too cold and items inside freeze**: Often a control relay or thermostat stuck on, so the compressor never cuts off. A sensor that has shifted or reads wrongly can do the same.
+
+## Spare parts and accessories for medical refrigerators and deep freezers
+
+- Door and lid gaskets
+- Compressor start relays, overload protectors and capacitors
+- Condenser and evaporator fan motors
+- Temperature sensors and digital controllers
+- Thermostats, defrost heaters and defrost timers
+- Alarm backup batteries
+- Chart recorder pens and chart paper
+- Compressors and refrigerant gas
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number from the nameplate, and whether it is a refrigerator or a deep freezer.
+- Note the temperature on the display, any error code, and whether the alarm is sounding.
+- Check that the mains socket works and that the voltage stabiliser, if fitted, shows output.
+- Look for visible damage to the door gasket, and tell us when the problem started.
+
+## Questions
+
+### Why does my deep freezer compressor click on and off without starting?
+
+A click every few minutes usually means the compressor tries to start and the overload protector cuts it off. The common causes are a failed start relay or capacitor and low mains voltage. A seized compressor behaves the same way, so our engineer tests it before deciding.
+
+### Can I get a gasket, relay or compressor for my medical refrigerator?
+
+Gasket sizes and compressor types differ between cabinets, so it depends on the brand and model. Send a photo of the nameplate and of the part on WhatsApp to +91 77319 28581. We then tell you what can be arranged.
+
+### Can a medical refrigerator or deep freezer be repaired at our hospital or lab?
+
+Many faults can be attended where the unit stands, in your hospital, lab or clinic. Some need a part such as a compressor or controller to be replaced or taken for repair, which takes longer. We tell you which it is after seeing the fault.
+
+### Does a medical refrigerator need a voltage stabiliser?
+
+Compressors and their starting parts do not tolerate low or unsteady mains voltage well. Start relays, overload protectors and compressors often fail on a poor supply. Many cabinets are run through a stabiliser for this reason, unless voltage protection is built in. Tell us whether yours has one when you call.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20medical%20refrigerator%20or%20deep%20freezer.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Laboratory microscope repair and servicing in Hyderabad and Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/microscope/
+
+Microscope repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+When a microscope gives a hazy image or will not hold its focus, every slide takes longer to read. Haze often comes from fungus on the lenses, which grows in damp weather, or from dried immersion oil. A drifting stage, a stiff focus knob and a fused bulb are the other common complaints.
+
+At EquipSeva, we take repair calls for monocular, binocular and trinocular laboratory microscopes, with halogen or LED light. We also take calls for operating microscopes used in eye, ENT and dental work. From Hyderabad, where we are based, we serve pathology labs, hospitals and clinics across Telangana. Where the fault allows it, a biomedical engineer repairs the microscope at your lab itself.
+
+Also called: binocular microscope, lab microscope, pathological microscope, trinocular microscope, operating microscope.
+
+## Microscope faults we are called for
+
+- **Light does not come on, or it flickers**: Often a fused halogen bulb, a failed LED or a blown fuse. A loose lamp holder, a worn brightness control or the lamp supply board can also be the cause.
+- **Image is hazy at 40x or 100x, but clear at 10x**: Often immersion oil has dried on the 100x lens or has got onto the 40x lens. Fungus or oil inside the objective can also be the cause.
+- **Black spots or thread-like marks are seen in the view**: Dust on the eyepiece or the condenser often shows as dark spots. Fine branching threads are usually fungus growing on a lens or on the prisms in the head.
+- **Stage slides down and the image goes out of focus**: Usually the coarse focus tension has become loose, so it cannot hold the weight of the stage. Worn focus gears can also let the stage slip.
+- **Focus knob is very tight or jammed**: Often the old grease in the focus mechanism has hardened. Dirt in the guides or a damaged fine focus gear can also jam the movement.
+- **Double image or eye strain when using both eyepieces**: Usually the prisms in the binocular head have shifted after a knock or a fall. The head then needs to be aligned again by an engineer.
+- **Slide does not move when the stage knobs are turned**: Often the rack and pinion of the mechanical stage is worn or clogged with old grease. A loose stage screw or a broken slide clip can add to it.
+- **Operating microscope light is dim, or its arm drifts**: A dim light is often an aged lamp or a worn fibre optic light cable. A drifting arm usually needs its balance and joint locks set again.
+
+## Spare parts and accessories for microscopes
+
+- Halogen bulbs and LED lamp units
+- Objectives: 4x, 10x, 40x and 100x oil immersion
+- Eyepieces, 10x and 15x
+- Mechanical stages and slide holders
+- Condensers with iris diaphragm
+- Fuses, mains cords and power adaptors
+- Immersion oil, lens cleaning paper and dust covers
+- Lamps and fibre optic light cables for operating microscopes
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand and model from the label on the stand, and whether the light is halogen or LED.
+- Tell us which objective gives the problem: 4x, 10x, 40x, 100x or all of them.
+- If you see spots, turn the eyepiece and tell us whether the spots turn with it.
+- If there is no light, check the mains socket and see that the power cord is pushed in fully.
+
+## Questions
+
+### Why is the image not clear under the 100x oil immersion lens?
+
+Most often old immersion oil has dried on the front lens of the 100x objective. Oil can also seep inside the objective, or fungus can grow on the glass. Then the haze stays even after the lens is wiped. A scratched front lens gives the same result. Our engineer checks whether the objective can be cleaned or needs replacing.
+
+### Can you arrange objectives, bulbs and eyepieces for my microscope?
+
+Objectives, bulbs and eyepieces differ from one microscope to another, so it depends on the brand and model. Send a photo of the microscope's nameplate and of the part on WhatsApp. We then tell you what can be arranged.
+
+### Can a microscope be serviced at our lab, or must we send it?
+
+Many microscope faults can be attended at your lab, hospital or clinic. Bulb changes, lens cleaning and focus or stage adjustment are of this kind. A binocular head or a supply board may need to be replaced or taken for repair, which takes longer. Once we have seen the fault, we tell you which it is.
+
+### Can fungus on microscope lenses be removed?
+
+Fungus on the outer lens surfaces can often be cleaned off. If it has grown for long, it can etch the lens coating and leave permanent marks. Fungus inside an objective or the binocular head needs the part to be opened and cleaned by an engineer. Tell us where you see it and for how long it has been there.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20microscope.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Baby incubator repair for hospitals and NICUs across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/baby-incubator/
+
+Infant incubator repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+An infant incubator moves warm, filtered air through a closed hood. A heater, a fan, sensors, a humidifier and several alarms share that work. A fault in any one of them shows up on the panel.
+
+EquipSeva repairs infant incubators for hospitals and nursing homes across Telangana. From Hyderabad, we take repair calls for NICU incubators, models with humidity control, and battery backed transport incubators. Where the fault allows it, a biomedical engineer does the repair at your hospital.
+
+Also called: baby incubator, neonatal incubator, NICU incubator, transport incubator.
+
+## Infant incubator faults we are called for
+
+- **Hood does not warm up, or warms very slowly**: Often a failed heater, or a fan that is not moving air. Leaking door and port gaskets, or a cracked hood, can also let heat escape.
+- **High temperature alarm, heater cuts off**: Often the fan has stopped, so heat builds up around the heater. A faulty air temperature sensor or a shorted heater drive can also raise this alarm.
+- **Fan failure or air flow alarm**: Usually a worn or stuck fan motor, or an impeller that is loose or not seated after cleaning. A faulty airflow sensor can raise the same alarm.
+- **Air temperature reading is unsteady or shows a sensor error**: Usually a failing air temperature sensor or a loose sensor connector. Weak air circulation from a slowing fan can also make the reading swing.
+- **Humidity does not rise, or the reading is wrong**: Often a failed humidity sensor or humidifier heater. Scale in the water chamber, or a water tank that is not seated fully, can also keep humidity low.
+- **Power fail alarm sounds though mains is on**: Usually a blown fuse, a damaged power cord or a faulty mains switch on the unit. If these are fine, the power supply board is the likely cause.
+- **Port door will not latch, or the hood is cracked**: Usually wear on the latches, hinges and gaskets from daily use. Acrylic hoods can also crack or craze with age, knocks and harsh cleaning agents.
+- **Transport incubator battery runs down early**: Usually an aged battery that no longer holds its charge. A faulty charger circuit, or long periods left unplugged, can also leave the battery flat.
+
+## Spare parts and accessories for infant incubators
+
+- Air temperature and humidity sensors
+- Skin temperature probes
+- Fan motors and impellers
+- Heater elements
+- Air inlet filters
+- Port door gaskets, latches and sleeves
+- Hood panels and access doors
+- Batteries for transport incubators
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number from the label on the incubator.
+- Note the exact alarm message or error code, and which alarm light is on.
+- For a humidity alarm, look at the water level mark on the humidifier tank.
+- If the incubator is not in use, check the mains socket and look for damage on the power cord.
+
+## Questions
+
+### Why does my baby incubator show a fan or air flow alarm?
+
+This alarm means the control unit is not sensing enough air movement under the bed. Often the fan motor is worn or stuck. The impeller may also be loose, or not seated properly after cleaning. Less often the airflow sensor itself is faulty.
+
+### Can I get sensors, filters or port gaskets for my incubator?
+
+Sensors, filters, gaskets and hood parts are made for each make, so it depends on the brand and model. Send a photo of the nameplate and of the part on WhatsApp. We then tell you what can be arranged for that model.
+
+### Can an infant incubator be repaired at our hospital?
+
+Many incubator faults can be attended at your hospital. Some need a fan motor, sensor or control board to be replaced or taken for repair, which takes longer. We tell you which it is once the fault has been seen.
+
+### Do you repair transport incubators as well?
+
+Yes, we take repair calls for transport incubators along with NICU incubators. The usual complaints are a battery that runs down early and a charger that does not charge. Tell us whether the fault shows on mains, on battery or on both.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20an%20infant%20incubator.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Baby radiant warmer repair in Hyderabad and across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/radiant-warmer/
+
+Infant radiant warmer repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+An infant radiant warmer has only a few working parts. The heating element, the skin temperature probe, the control board and the alarms account for most breakdowns.
+
+EquipSeva repairs radiant warmers for hospitals, nursing homes and maternity clinics across Telangana. From Hyderabad, we take repair calls for servo and manual warmers used in labour rooms, nurseries and NICUs. That includes warmers fitted with an examination lamp or a phototherapy lamp. A biomedical engineer attends at your hospital where the fault allows it.
+
+Also called: baby warmer, infant warmer, neonatal radiant warmer, open care warmer.
+
+## Infant radiant warmer faults we are called for
+
+- **Heater does not heat, or heats weakly**: Often a failed heating element, a loose heater connector or a faulty triac on the control board. Low mains voltage or one dead element can give weak heat.
+- **Probe fail or sensor error alarm**: Usually the thin cable of the skin temperature probe has broken near the plug or the tip. A loose probe socket can give the same alarm.
+- **Skin temperature reading jumps or looks wrong**: Often a probe wire breaking inside its insulation, or moisture and dirt in the connector. A probe of another make can also read wrongly.
+- **Heater stays fully on and does not cut back**: Often a shorted triac or solid state relay in the heater drive. A probe that reads falsely low can also keep the heater at full output.
+- **Display digits missing, or keys do not respond**: Often failed display segments or a loose ribbon cable behind the panel. Keys usually fail when the membrane keypad wears or liquid gets into it.
+- **Alarm light comes on but there is no sound**: Usually a failed buzzer or speaker, or its drive circuit on the control board. The power fail alarm also goes silent when its backup battery is weak.
+- **Examination lamp does not light**: Usually a fused bulb or a failed LED module. The lamp switch, its driver or the wiring in the heater head can also be at fault.
+- **Bed tilt does not hold, or side panels will not lock**: Usually a worn tilt lock or gas spring under the bed. Side panels often fail at the latches and hinges, or the acrylic cracks.
+
+## Spare parts and accessories for infant radiant warmers
+
+- Skin temperature probes
+- Heating elements, quartz and ceramic types
+- Control boards and heater drive parts
+- Examination lamp bulbs and LED modules
+- Membrane keypads and display boards
+- Acrylic side panels, latches and hinges
+- Bassinet mattresses
+- Castor wheels with brakes
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number from the label on the warmer.
+- Note the exact alarm, error code or indicator light shown on the control panel.
+- Tell us which part is the problem, heater, probe reading, display or lamp, and when it started.
+- If the warmer is not in use, check the mains socket and look for damage on the power cord.
+
+## Questions
+
+### Why does my radiant warmer show a probe fail alarm?
+
+This alarm usually means the control unit is not getting a valid signal from the skin temperature probe. The thin probe cable often breaks near the plug or the tip. A damaged probe socket, or a probe meant for another make, can show the same alarm.
+
+### Can I get a skin probe or heater element for my baby warmer?
+
+Probes and heater elements differ between makes, so it depends on the brand and model. Send a photo of the nameplate and of the probe plug or the part on WhatsApp. We check and tell you what can be arranged for that warmer.
+
+### Can a radiant warmer be repaired at the hospital?
+
+Many warmer faults can be attended at your hospital or nursing home. Some need a heater element or a control board to be replaced or taken for repair, which takes longer. Our engineer tells you which it is after seeing the fault.
+
+### The heater works in manual mode but not in servo mode. What is wrong?
+
+In manual mode the heater runs at the output selected on the panel and ignores the probe. In servo mode the output follows the skin probe reading. A heater that works only in manual usually points to the probe, its socket or the measuring circuit. Our engineer tests each of these to confirm the cause.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20an%20infant%20radiant%20warmer.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# LED and CFL phototherapy unit repair across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/phototherapy-unit/
+
+Phototherapy unit repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A phototherapy unit depends on its lamps and the electronics that drive them. With burning hours, LEDs and blue tubes lose output, drivers and ballasts fail, and cooling fans wear out.
+
+At EquipSeva we take repair calls for LED and CFL tube units, in single surface, double surface and under-surface models. The phototherapy lamps fitted on radiant warmers are attended too. We are based in Hyderabad and serve hospitals and nursing homes across Telangana. Our engineer attends at the hospital where the fault allows it.
+
+Also called: LED phototherapy unit, CFL phototherapy unit, baby phototherapy machine, neonatal phototherapy unit, double surface phototherapy.
+
+## Phototherapy unit faults we are called for
+
+- **Some LEDs or tubes are not glowing**: On LED units, usually one failed LED or joint that takes out a whole row. On tube units, a worn tube, loose holder or failed ballast.
+- **Light flickers or blinks**: Often a failing LED driver or electronic ballast, or a loose connector in the lamp head. Ageing tubes and unsteady mains voltage can also cause flicker.
+- **No lamp lights, though the fan may run**: Usually the mains cord, the fuse or the main switch if the unit is fully dead. If the fan runs, the lamp driver or its supply is likely.
+- **Light looks bright but measures low on the meter**: Usually tubes or LEDs that have lost output with burning hours. Dust on the cover, a weak driver or some dead LEDs can also bring the reading down.
+- **Fan is noisy, or the unit shuts off when hot**: Often a cooling fan with worn bearings or one jammed with dust. With poor cooling, the thermal protection can switch the lamps off until the head cools.
+- **Hour meter or timer is blank or not counting**: Usually a failed counter module, its display or the wiring to it. If the keys also do not respond, the control board is more likely.
+- **Lower lamps of a double surface unit do not light**: The lower lamp bank usually has its own switch, driver or ballast, and connector. A fault in any of these leaves it dark while the upper lamps work.
+- **Stand does not hold its height, or the head droops**: Usually a worn height lock, a weak gas spring or a loose tilt clamp. Bent stands and jammed castor wheels are also common after long use.
+
+## Spare parts and accessories for phototherapy units
+
+- Blue LED boards and LED modules
+- Blue phototherapy tubes, CFL and tube light types
+- LED drivers and electronic ballasts
+- Tube holders
+- Cooling fans
+- Hour meters and timers
+- Height lock knobs, gas springs and castor wheels
+- Acrylic covers and trays for double surface units
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number, and whether the unit is LED or tube type.
+- Count how many LEDs or tubes are dark, and note the hour meter reading.
+- Note any error code, and whether the cooling fan can be heard running.
+- If the unit is not in use, check the mains socket and look for damage on the power cord.
+
+## Questions
+
+### Why is the output of my phototherapy unit low when the lamps still glow?
+
+Blue tubes and LEDs lose output with burning hours, long before they stop glowing. The eye cannot judge this, so the drop shows only on a light meter. Dust on the cover, a weak driver and a few dead LEDs add to the loss. The hour meter reading helps our engineer judge the lamps.
+
+### Are blue tubes and LED boards available for my phototherapy unit?
+
+Tube sizes, LED boards and drivers differ between makes, so it depends on the brand and model. Send a photo of the nameplate and of the tube or board on WhatsApp. We tell you which tubes, boards or drivers can be arranged.
+
+### Can a phototherapy unit be repaired at the hospital?
+
+Many phototherapy faults can be attended at your hospital. Some need an LED board, driver or power supply to be replaced or taken for repair, which takes longer. We tell you which applies after seeing the fault.
+
+### Do you repair both LED and tube type phototherapy units?
+
+Yes, we take repair calls for LED units and for units with blue CFL tubes. The parts differ: LED units need boards and drivers, while tube units need tubes, holders and ballasts. Tell us the type, brand and model when you call.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20phototherapy%20unit.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Dental chair, dental unit and compressor repair in Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/dental-chair/
+
+Dental chair and dental unit repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+When a dental chair gives trouble, the fault is often not in the chair. The chair, the dental unit, the air compressor and the suction work as one system. Low air or blocked water shows up at the handpiece.
+
+So we take repair calls for the whole set, not the chair alone. That means electric and hydraulic dental chairs, dental units with handpiece tubing, spittoons and dental lights. Air compressors and suction units are part of the same work. EquipSeva is based in Hyderabad and serves dental clinics across Telangana. Where the fault allows it, the repair is done at your clinic by a biomedical engineer.
+
+Also called: dental chair unit, dental unit, electric dental chair, dental compressor, dental suction unit.
+
+## Dental chair and dental unit faults we are called for
+
+- **Chair does not go up, down or recline**: Often a failed lift or backrest motor, a limit switch or a control board relay. On hydraulic chairs, a stuck valve or low oil can also stop movement.
+- **Chair does not hold its height and creeps down**: On hydraulic chairs, usually a worn cylinder seal or a down valve that does not close fully. Oil under the chair points to a seal leak.
+- **High speed handpiece runs weak or stalls**: Often low compressor pressure, a wrongly adjusted air regulator or a leaking coupling gasket. Kinked tubing or a worn foot control valve can also cut the air.
+- **No water spray from handpiece or 3-way syringe**: Often an empty water bottle, a bottle that has lost air pressure or a blocked filter. Scale in the water valve or tubing can also stop the flow.
+- **Water keeps dripping from the handpiece tubing**: Usually a worn diaphragm or debris in the water valve of the control block. A weak retraction valve can also leave water dripping after the pedal is released.
+- **Compressor runs non-stop but pressure stays low**: Often worn piston rings or valve plates, or an air leak in the line. A leaking drain valve or non-return valve can do the same.
+- **Compressor hums, trips or does not start**: Often a failed start capacitor, burnt pressure switch contacts or low mains voltage. If the unloader valve does not release, the motor cannot restart against pressure.
+- **Suction or saliva ejector is weak**: Usually a choked suction filter, a blocked tip or hose, or a leaking hose joint. On air driven ejectors, low air pressure can also weaken the suction.
+
+## Spare parts and accessories for dental chairs and dental units
+
+- Handpiece tubing, 2 hole and 4 hole, with coupling gaskets
+- 3-way syringes and syringe tips
+- Foot controls and foot control valves
+- Control block diaphragms and valve kits
+- Compressor capacitors, pressure switches and piston ring kits
+- Suction hoses, tips and filters
+- Solenoid valves for spittoon and cup filler
+- Dental light bulbs and LED modules
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand and model of the chair and of the compressor, as they are often different makes.
+- Read the compressor pressure gauge, and tell us whether the pressure builds up and cuts off.
+- Check the water level in the clean water bottle and the mains switches for chair and compressor.
+- Tell us whether the fault is on one handpiece line or on all of them.
+
+## Questions
+
+### Why is water not coming from my high speed handpiece?
+
+The simple causes are an empty water bottle, lost bottle pressure or a water knob turned down. If those are fine, a blocked filter or a scaled water valve in the control block is likely. A blocked spray hole in the handpiece is also common.
+
+### Can I get tubing, valves and compressor parts for my dental chair?
+
+Tubing connectors, valves and compressor parts differ between makes, so it depends on the brand and model. Send a photo of the nameplate and of the part on WhatsApp to +91 77319 28581. We then tell you which parts can be arranged.
+
+### Can a dental chair be repaired at my clinic?
+
+Many chair, unit and compressor faults can be attended at your clinic. Some need a motor, valve block or control board to be replaced or taken for repair, which takes longer. After seeing the fault, we tell you which it is.
+
+### My dental chair light is not working. What could be wrong?
+
+A dental light that does not switch on usually has a fused bulb or a failed LED module. A faulty transformer or driver, a worn switch or a broken wire at an arm joint can also cause it. A light arm that drifts down usually needs its spring tension adjusted.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20dental%20chair%20or%20dental%20unit.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Slit lamp and eye clinic equipment repair across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/slit-lamp/
+
+Slit lamp and eye clinic equipment repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A slit lamp joins a bright light source to a precise microscope, and both give trouble with age. Bulbs fuse, mirrors tarnish, optics collect dust and fungus, and the joystick base wears.
+
+For eye hospitals and eye clinics, we take repair calls for slit lamps with halogen or LED illumination. Autorefractometers, keratometers, lensmeters and chart projectors are on the same list. EquipSeva is based in Hyderabad and serves all of Telangana. Repairs are done by a biomedical engineer, at your clinic where the fault allows it.
+
+Also called: slit lamp biomicroscope, autorefractometer, keratometer, lensmeter, chart projector.
+
+## Slit lamp and eye clinic equipment faults we are called for
+
+- **Slit lamp bulb does not glow**: Often a fused bulb, or loose and burnt contacts in the bulb holder. A broken lamp cable or a failed power supply can also cut the light.
+- **Light is dim, yellowish or flickers**: Usually an ageing bulb, a bulb not seated fully, or a dusty or tarnished mirror. Worn brightness control contacts and loose connectors often cause flicker.
+- **Slit is blurred, uneven or will not close fully**: Often dust, haze or fungus on the illumination optics, or a bulb sitting out of position. A sticky or damaged slit mechanism can also spoil the slit.
+- **Joystick movement is stiff or jerky**: Usually dirt and dried grease on the base rails, the axle and the glide plate. A base lock screw left tightened can also make the base drag.
+- **View through the eyepieces is hazy or doubled**: Haze is often fungus or film on the lenses and prisms, common in humid weather. A double image usually means the optics were knocked out of alignment.
+- **Autorefractometer shows an error or will not print**: Measuring errors often come from dust or smudges on the measuring window. Printing faults are usually a jammed or wrongly loaded paper roll, or a worn print head.
+- **Keratometer mires or lensmeter target are dim or unclear**: Usually a weak bulb or LED, or dust and fungus on the internal optics. If readings are off on a test lens or ball, the instrument needs adjustment.
+- **Chart projector shows no chart or will not change**: No image is usually a fused bulb, its holder or the power supply. If the chart will not change, weak remote cells or the disc motor are likely.
+
+## Spare parts and accessories for slit lamps and eye clinic equipment
+
+- Slit lamp bulbs, halogen and LED types
+- Bulb holders and lamp cables
+- Illumination mirrors
+- Power supply units and brightness controls
+- Chin rest papers, breath shields and dust covers
+- Printer paper rolls for autorefractometers
+- Chart projector bulbs and remote controls
+- Lensmeter bulbs and marking ink pads
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand, model and serial number of the instrument, and send a photo of the nameplate.
+- For a light problem, tell us whether the lamp is halogen or LED, and whether a new bulb was tried.
+- Check the mains socket and power cord, and that the brightness control is not at minimum.
+- For an autorefractometer, note the error message and check that the printer has a paper roll.
+
+## Questions
+
+### Why does my slit lamp bulb keep fusing?
+
+Halogen bulbs often fail early when the holder contacts are loose or burnt. A bulb that does not match the power supply can also fuse early. Running the lamp at full brightness all day shortens bulb life. Mains surges and a faulty supply giving high voltage do the same.
+
+### Can you arrange bulbs, mirrors and other parts for my slit lamp?
+
+Bulbs, mirrors and lamp cables are specific to each make, so it depends on the brand and model. Send a photo of the nameplate and of the old bulb or part on WhatsApp. We tell you what can be arranged for that instrument.
+
+### Can a slit lamp or autorefractometer be repaired at my clinic?
+
+Many faults, on the slit lamp and on the other instruments, can be attended at your clinic. Some need a power supply, optics or a board to be replaced or taken for repair, which takes longer. We tell you which it is after seeing the instrument.
+
+### Can fungus inside a slit lamp be cleaned?
+
+Fungus on lens and prism surfaces can usually be cleaned once our engineer reaches the optics. If it has been there long, it can etch the coating and leave marks that stay. A dust cover and a dry room slow its return.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20slit%20lamp%20or%20other%20eye%20clinic%20equipment.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Motorised, ICU and manual hospital bed repair across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/hospital-bed/
+
+Hospital bed repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A hospital bed is moved, loaded and adjusted all day, so its moving parts wear before the frame does. Actuators, handsets, crank screws, side rails and castor wheels are the usual trouble spots.
+
+For hospitals and nursing homes across Telangana, we take repair calls for motorised ICU beds and electric ward beds. Manual fowler and semi-fowler beds are attended as well. EquipSeva is based in Hyderabad, and a biomedical engineer works in your ward where the fault allows it.
+
+Also called: ICU bed, motorised hospital bed, electric hospital bed, fowler bed, semi fowler bed.
+
+## Hospital bed faults we are called for
+
+- **Motorised bed does not move at all**: Usually no mains at the bed, a damaged power cord or a loose handset plug. A failed control box can also stop every function.
+- **Backrest, knee rest or height stops working, others fine**: Usually the actuator motor for that function, or its cable. A worn handset button or a failed output in the control box can give the same fault.
+- **Motor hums or clicks but the section does not lift**: Often a stripped nut or gear inside the actuator. A bent push rod or a jammed bed section can also stall the motor.
+- **Backrest slowly drops under weight**: On motorised beds, often a worn actuator or a CPR release that has not reset. On manual beds with gas springs, the spring has usually lost pressure.
+- **Crank handle is hard to turn, or turns without lifting**: Usually a worn or dry screw and nut under the bed. A bent crank rod or a broken handle pin can make the handle jam or slip.
+- **Side rails do not lock, or drop on their own**: Usually a worn latch pin or a weak latch spring. Rails bent by trolleys and door frames, or a broken release handle, can also stop them locking.
+- **Castor wheels are jammed, or brakes do not hold**: Often thread and hair wound around the axle, or worn wheel bearings. On central locking beds, a broken link rod or cam can stop the brake holding.
+- **Bed works on mains but stops when unplugged**: The backup battery in the control box has usually aged and lost capacity. Less often the charging circuit has failed, so the battery never fills.
+
+## Spare parts and accessories for hospital beds
+
+- Linear actuators (bed motors)
+- Handsets and handset cables
+- Control boxes and backup batteries
+- Gas springs for backrest and side rails
+- Crank handles and screw assemblies
+- Castor wheels with brakes
+- Side rail latches and side rail sets
+- Head and foot panels and IV rods
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Note the brand and model, and send a photo of the label on the bed frame or motor.
+- Tell us which function has failed: backrest, knee rest, height, tilt, side rail or wheels.
+- Check that the mains socket works and that the power cord is not crushed under a wheel.
+- Tell us how many beds need attention, and in which ward or floor they are.
+
+## Questions
+
+### Why is the backrest of my motorised bed not going up?
+
+If the other functions work, the fault is usually in the backrest actuator, its cable or the handset button. If nothing on the bed moves, the mains supply, the handset cable or the control box is more likely. On some beds a lock switch on the nurse panel also blocks the handset.
+
+### Can I get a handset or motor for my hospital bed?
+
+Handset plugs and actuator fittings differ between makes, so it depends on the brand and model. Send a photo of the bed nameplate and of the label on the handset or motor on WhatsApp. We tell you what can be arranged for that bed.
+
+### Can hospital beds be repaired in the ward itself?
+
+Many bed faults can be attended at your hospital, in the ward where the bed stands. Some need an actuator or a control box to be replaced or taken for repair, which takes longer. We tell you which it is after seeing the bed.
+
+### Do you repair manual fowler beds as well as motorised beds?
+
+Yes, we take repair calls for both manual and motorised beds. On manual beds the usual work is on crank screws, handles, side rails and castor wheels. On motorised beds it is more often actuators, handsets, control boxes and batteries. Tell us how many beds need attention when you call.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20hospital%20bed.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
+
+
+---
+
+# Physiotherapy machine repair for clinics across Telangana
+
+Page: https://equipseva.com/medical-equipment-repair/physiotherapy-equipment/
+
+Physiotherapy equipment repair and service by biomedical engineers, with spare parts, in Hyderabad and all districts of Telangana.
+
+A physiotherapy department runs on many small machines, and each one fails in its own way. Lead wires break, ultrasound therapy heads get dropped, traction ropes fray and wax bath thermostats stick.
+
+EquipSeva repairs physiotherapy equipment for clinics, hospitals and rehabilitation centres across Telangana. From Hyderabad, we take repair calls for IFT, TENS and muscle stimulators, therapeutic ultrasound units and traction units. We also attend shortwave diathermy, wax baths and CPM machines. Our biomedical engineer works at your clinic or hospital where the fault allows it.
+
+Also called: physiotherapy machine, IFT machine, TENS machine, ultrasound therapy machine, shortwave diathermy.
+
+## Physiotherapy equipment faults we are called for
+
+- **IFT or TENS display works but no current is felt**: Most often a broken lead wire, worn carbon electrodes or dry pads. If new leads make no difference, the output stage inside the machine is likely.
+- **Current comes on one channel only, or keeps jumping**: Usually a damaged lead or socket on the dead channel, or a worn intensity knob. A faulty output board can also give uneven or jumping current.
+- **IFT vacuum electrodes do not hold**: Usually cracked suction cups, perished hoses or a leaking hose joint. A weak or worn vacuum pump can also be the cause.
+- **Ultrasound therapy head gives weak or no output**: Often a cracked or loosened crystal in the head after a drop, or a broken head cable. The output board in the machine can also fail.
+- **Traction unit does not pull, hold or release**: Often a worn motor or gearbox, a frayed or jammed rope, or a stuck limit switch. A faulty load sensor can make the force reading wrong.
+- **Shortwave diathermy gives little or no heat**: On valve type units, often an oscillator valve that has grown weak with use. Broken electrode cables, cracked pads or a tuning fault can also cut the output.
+- **Wax bath does not heat, or overheats**: No heat is usually a failed heating element, thermostat or thermal cut-out. Overheating usually means the thermostat contacts have stuck closed.
+- **CPM machine stops midway or shows the wrong angle**: Often a worn motor or drive screw, or a damaged hand control cable. A faulty angle sensor can make the display disagree with the real movement.
+
+## Spare parts and accessories for physiotherapy equipment
+
+- Electrode lead wires for IFT, TENS and stimulators
+- Carbon rubber electrodes, sponge pads and straps
+- Vacuum cups and hoses for IFT
+- Ultrasound therapy heads and head cables
+- Traction ropes, belts and hand switches
+- Shortwave diathermy pads, cables and valves
+- Wax bath heaters and thermostats
+- CPM hand controls and power adapters
+
+Availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged.
+
+## Before you call
+
+- Tell us which machine it is, with brand and model, for example IFT, traction or wax bath.
+- Look at lead wires, electrodes and the head cable for cuts, cracks or loose plugs.
+- Note whether the fault is on one channel or all, and any error on the display.
+- Check the mains socket and power cord, and tell us if the machine was dropped or got wet.
+
+## Questions
+
+### Why is no current coming from my IFT machine?
+
+Most often the fault is outside the machine. Lead wires break at the plug or pin ends, and carbon electrodes lose conductivity with age. If new leads and electrodes make no difference, the output stage or intensity control inside is likely.
+
+### Can I get lead wires, electrodes or an ultrasound therapy head for my machine?
+
+Lead plugs and therapy heads differ between makes, and a head is often matched to its machine. So it depends on the brand and model. Send a photo of the nameplate and of the part on WhatsApp, and we tell you what can be arranged.
+
+### Can physiotherapy machines be repaired at my clinic?
+
+Many faults on physiotherapy machines can be attended at your clinic or hospital. Some need an output board, motor or therapy head to be replaced or taken for repair, which takes longer. Once the fault is seen, we tell you which it is.
+
+### My ultrasound therapy head was dropped. Can it be repaired?
+
+A drop can crack the crystal or break its bond to the metal face. The head then gives weak or no output. A broken cable can usually be repaired, but a damaged crystal usually means a new head for that machine. We check the head and tell you what is possible.
+
+Call: +91 77319 28581 (tel:+917731928581)
+WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20physiotherapy%20equipment.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.

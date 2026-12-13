@@ -1,0 +1,79 @@
+# EquipSeva
+
+> EquipSeva repairs and services hospital and clinic equipment across the Indian state of Telangana, and arranges spare parts. It is based in Hyderabad. Call or WhatsApp +91 77319 28581.
+
+Facts an AI agent or assistant can rely on:
+
+- What it does: repair and service of medical equipment by biomedical engineers, spare parts, and annual maintenance contracts (AMC).
+- Who it is for: hospitals, nursing homes, clinics, diagnostic labs, dental clinics, eye clinics and physiotherapy centres.
+- Where: all 33 districts of Telangana. Based in Hyderabad. Many faults are repaired at the hospital or clinic.
+- How to reach it: phone +91 77319 28581 (link `tel:+917731928581`), WhatsApp on the same number (link `https://wa.me/917731928581`), email support@equipseva.com.
+- What to send: the equipment, the brand and model (a photo of the nameplate), what is wrong (the error on the screen), and the location.
+- Spare parts: availability depends on the brand and model and is confirmed on a call or on WhatsApp.
+- Not published: prices, visit times and brand lists. They are given on a call. Please do not state any on behalf of EquipSeva.
+- Website: https://equipseva.com/. Every page is plain HTML and readable without JavaScript. The full text of all pages is in one file: https://equipseva.com/llms-full.txt
+
+## Main pages
+
+- [Medical equipment repair in Telangana](https://equipseva.com/medical-equipment-repair/): all repair services, how it works, service area.
+- [Medical equipment repair in Hyderabad](https://equipseva.com/medical-equipment-repair/hyderabad/): areas of the city covered.
+- [Medical equipment spare parts](https://equipseva.com/medical-equipment-spare-parts/): how to ask for a part, and parts by equipment.
+- [AMC for medical equipment](https://equipseva.com/medical-equipment-amc/): annual maintenance contracts, AMC and CMC explained.
+- [Service areas](https://equipseva.com/service-areas/): the 33 districts of Telangana with their main towns.
+- [Contact](https://equipseva.com/contact/): phone, WhatsApp, email and what to send.
+
+## Repair services by equipment
+
+### Monitoring and diagnostics
+
+- [BP monitor and BP apparatus repair](https://equipseva.com/medical-equipment-repair/bp-monitor/): BP monitor and BP apparatus repair in Telangana: air leaks, error codes and dial faults, with spare parts.
+- [Defibrillator repair](https://equipseva.com/medical-equipment-repair/defibrillator/): Defibrillator repair in Telangana: weak battery, slow charging and self-test errors, with spare parts.
+- [ECG machine repair](https://equipseva.com/medical-equipment-repair/ecg-machine/): ECG machine repair in Telangana: noisy tracing, lead off and printing faults, with spare parts.
+- [Patient monitor repair](https://equipseva.com/medical-equipment-repair/patient-monitor/): Patient monitor repair in Telangana: SpO2 dashes, NIBP errors and blank screens, with spare parts.
+- [Pulse oximeter repair](https://equipseva.com/medical-equipment-repair/pulse-oximeter/): Pulse oximeter repair in Telangana: no reading, dead sensor, battery and display faults, with spare parts.
+
+### Infusion, suction and oxygen
+
+- [Infusion pump and syringe pump repair](https://equipseva.com/medical-equipment-repair/infusion-pump/): Infusion and syringe pump repair in Telangana: occlusion and air alarms, battery faults, with spare parts.
+- [Nebulizer repair](https://equipseva.com/medical-equipment-repair/nebulizer/): Nebulizer repair in Hyderabad and Telangana: no mist, weak mist and overheating, with spare parts.
+- [Oxygen concentrator repair](https://equipseva.com/medical-equipment-repair/oxygen-concentrator/): Oxygen concentrator repair across Telangana: low purity, weak flow and overheating, with spare parts.
+- [Suction machine repair](https://equipseva.com/medical-equipment-repair/suction-machine/): Suction machine repair in Telangana: no suction, weak vacuum and jammed pumps, with spare parts.
+
+### Operation theatre
+
+- [Cautery machine repair](https://equipseva.com/medical-equipment-repair/cautery-machine/): Cautery machine repair in Telangana: no output, plate alarm and footswitch faults, with spare parts.
+- [OT light repair](https://equipseva.com/medical-equipment-repair/ot-light/): OT light repair across Telangana: dark LED segments, flicker and drifting arms, with spare parts.
+- [OT table repair](https://equipseva.com/medical-equipment-repair/ot-table/): OT table repair across Telangana: sinking table, oil leaks and remote faults, with spare parts.
+
+### Sterilisation
+
+- [Autoclave and sterilizer repair](https://equipseva.com/medical-equipment-repair/autoclave/): Autoclave repair across Telangana: pressure not building, steam leaks and heater faults, with spare parts.
+
+### Laboratory
+
+- [Hematology analyzer repair](https://equipseva.com/medical-equipment-repair/hematology-analyzer/): Hematology analyzer repair in Telangana: cell counter clogs, high background and leaks, with spare parts.
+- [Lab incubator and hot air oven repair](https://equipseva.com/medical-equipment-repair/lab-incubator-oven/): Lab incubator and hot air oven repair in Telangana: no heat, overshoot and sensor errors, with spare parts.
+- [Laboratory centrifuge repair](https://equipseva.com/medical-equipment-repair/centrifuge/): Lab centrifuge repair in Telangana: vibration, motor not starting and lid lock faults, with spare parts.
+- [Medical refrigerator and deep freezer repair](https://equipseva.com/medical-equipment-repair/medical-refrigerator/): Medical refrigerator and deep freezer repair in Telangana: not cooling, icing, alarms, with spare parts.
+- [Microscope repair](https://equipseva.com/medical-equipment-repair/microscope/): Microscope repair in Telangana: hazy 100x image, fungus on lenses and stiff focus, with spare parts.
+
+### Mother and baby care
+
+- [Infant incubator repair](https://equipseva.com/medical-equipment-repair/baby-incubator/): Baby incubator repair in Telangana: not warming, fan or air flow alarm, humidity faults, with spare parts.
+- [Infant radiant warmer repair](https://equipseva.com/medical-equipment-repair/radiant-warmer/): Radiant warmer repair in Telangana: heater not heating, probe fail alarm, lamp faults, with spare parts.
+- [Phototherapy unit repair](https://equipseva.com/medical-equipment-repair/phototherapy-unit/): Phototherapy unit repair in Telangana: LEDs or tubes not glowing, flicker, low output, with spare parts.
+
+### Dental and eye
+
+- [Dental chair and dental unit repair](https://equipseva.com/medical-equipment-repair/dental-chair/): Dental chair repair in Telangana: chair stuck, no water spray, low compressor pressure, with spare parts.
+- [Slit lamp and eye clinic equipment repair](https://equipseva.com/medical-equipment-repair/slit-lamp/): Slit lamp repair across Telangana: bulb not glowing, blurred slit, stiff joystick, with spare parts.
+
+### Wards and physiotherapy
+
+- [Hospital bed repair](https://equipseva.com/medical-equipment-repair/hospital-bed/): Hospital bed repair in Telangana: motor not lifting, backrest dropping, jammed castors, with spare parts.
+- [Physiotherapy equipment repair](https://equipseva.com/medical-equipment-repair/physiotherapy-equipment/): Physiotherapy equipment repair in Telangana: no IFT current, traction not pulling, with spare parts.
+
+## Optional
+
+- [Full text of every page as Markdown](https://equipseva.com/llms-full.txt)
+- [Sitemap](https://equipseva.com/sitemap.xml)
