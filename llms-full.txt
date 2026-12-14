@@ -1137,7 +1137,7 @@ Availability depends on the brand and the model. We confirm on a call or on What
 
 - Note the brand, model and serial number from the label, and the software version if shown.
 - Write down the exact alarm message and the error code, as they appear on the screen.
-- Tell us when the fault began, and whether it shows at start-up or after some hours of running.
+- Tell us when the fault began, and whether it showed at start-up or after some hours of running.
 - Tell us whether the ventilator takes power from a wall socket, a UPS or a stabiliser.
 
 ## Questions
@@ -1156,7 +1156,7 @@ Many ventilator faults can be attended at your hospital, such as flow sensor, ox
 
 ### Why does my ventilator show an oxygen cell or O2 sensor error?
 
-Many ventilators measure oxygen with a small chemical cell. The cell is used up slowly, even when the ventilator stands idle, and then reads low or fails its check. A used-up cell is usually the cause of this error. Less often, the cell cable or the gas mixer is at fault.
+Many ventilators measure oxygen with a small chemical cell. The cell is used up slowly, even when the ventilator stands idle, and then reads low or fails its check. A used-up cell is replaced with a new one. The same error with a new cell usually points to the cell cable or the gas mixer.
 
 Call: +91 77319 28581 (tel:+917731928581)
 WhatsApp: https://wa.me/917731928581?text=Hi%20EquipSeva%2C%20I%20need%20repair%20for%20a%20ventilator.%20Brand%20and%20model%3A%20.%20Problem%3A%20.%20Location%3A%20.
