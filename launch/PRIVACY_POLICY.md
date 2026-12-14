@@ -27,8 +27,6 @@ EquipSeva is the data fiduciary under the DPDP Act for the personal data we proc
 - Email: grievance@equipseva.com
 - Address: EquipSeva, Hyderabad, Telangana, India
 
-> **Founder note:** if you operate from a different city or want a different officer, edit this block before publishing. Email aliases are configured via ImprovMX and forward to ganesh1431.dhanavath@gmail.com.
-
 We will respond to grievances within 30 days as required by DPDP §13.
 
 ---

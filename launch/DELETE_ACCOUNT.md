@@ -22,7 +22,7 @@ Your account becomes immediately inaccessible. A confirmation email is sent to y
 
 ## How to delete your account without the app
 
-If you can no longer sign in or have already uninstalled the app, email us at **ganesh1431.dhanavath@gmail.com** from the email address registered on your EquipSeva account. Subject line: `Account deletion request — EquipSeva`. Include your registered phone number for verification.
+If you can no longer sign in or have already uninstalled the app, email us at **support@equipseva.com** from the email address registered on your EquipSeva account. Subject line: `Account deletion request — EquipSeva`. Include your registered phone number for verification.
 
 We action the request within **7 working days** and send a confirmation email once complete.
 
@@ -53,6 +53,6 @@ These records do **not** contain your full name, contact details, or any documen
 
 ## Contact
 
-For any questions about your data or this process, email **ganesh1431.dhanavath@gmail.com**.
+For any questions about your data or this process, email **support@equipseva.com**.
 
 Last updated: 29 May 2026.
