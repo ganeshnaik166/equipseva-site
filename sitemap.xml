@@ -65,6 +65,41 @@ layout: null
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://equipseva.com/medical-equipment-repair/c-arm/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/ct-scanner/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/ultrasound-machine/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/x-ray-machine/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/bipap-cpap/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/dialysis-machine/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/ventilator/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://equipseva.com/medical-equipment-repair/infusion-pump/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
@@ -85,7 +120,17 @@ layout: null
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://equipseva.com/medical-equipment-repair/anesthesia-machine/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://equipseva.com/medical-equipment-repair/cautery-machine/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/endoscopy-equipment/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
@@ -110,6 +155,26 @@ layout: null
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://equipseva.com/medical-equipment-repair/blood-bank-equipment/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/coagulation-analyzer/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/elisa-reader/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/electrolyte-analyzer/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://equipseva.com/medical-equipment-repair/hematology-analyzer/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
@@ -125,12 +190,22 @@ layout: null
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://equipseva.com/medical-equipment-repair/laminar-air-flow/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://equipseva.com/medical-equipment-repair/medical-refrigerator/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equipseva.com/medical-equipment-repair/microscope/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/fetal-monitor/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
@@ -151,6 +226,21 @@ layout: null
   </url>
   <url>
     <loc>https://equipseva.com/medical-equipment-repair/dental-chair/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/ent-equipment/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/operating-microscope/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equipseva.com/medical-equipment-repair/phaco-machine/</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
