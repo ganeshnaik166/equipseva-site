@@ -8,144 +8,94 @@ redirect_from:
   - /launch/TERMS_OF_SERVICE.html
 ---
 
-# Terms of Service — EquipSeva
+# Terms of Service: EquipSeva
 
-**Effective:** 2026-04-25
-**Last updated:** 2026-04-25
+**Effective:** 2026-12-14
+**Last updated:** 2026-12-14
 
-These Terms govern your use of the EquipSeva mobile application ("App") operated by EquipSeva ("we", "us"). By creating an account or using the App you agree to these Terms. If you do not agree, do not use the App.
+These Terms have two parts:
 
-These Terms incorporate by reference our [Privacy Policy](./PRIVACY_POLICY.md) and [Refund Policy](./REFUND_POLICY.md).
+- **Part A** applies when you use our website, equipseva.com, or ask us for a repair, a service visit, a spare part or an annual maintenance contract (AMC) by phone, WhatsApp or email.
+- **Part B** is about the former EquipSeva Android app, which is no longer available.
 
----
-
-## 1. Eligibility
-
-- You must be at least 18 years old.
-- You must be resident in India and able to enter into a legally binding contract under Indian law.
-- If you are signing up on behalf of a hospital, clinic, supplier, manufacturer, or logistics provider, you confirm you are authorised to bind that entity.
+Our [Privacy Policy](/privacy/) and [Refund and Cancellation Policy](/refunds/) form part of these Terms.
 
 ---
 
-## 2. The Service in plain language
+## Part A: Website, repair, spare parts and AMC services
 
-EquipSeva is a marketplace and coordination layer. We:
-- Let hospitals discover spare parts and request repair services.
-- Let biomedical engineers offer services and bid on jobs.
-- Let suppliers list parts and respond to RFQs.
-- Provide chat, payments via Razorpay, and order tracking.
+### 1. Who we are
 
-**We are not the seller of any spare part.** We are not the engineer providing any repair service. We facilitate the connection. The contract for the goods or service is between the buyer and the seller / engineer.
+EquipSeva ("we", "us", "our") repairs and services hospital and clinic equipment across Telangana, and arranges spare parts and AMCs. Repairs are done by biomedical engineers, at the hospital or clinic where the fault allows it.
 
----
+### 2. Who can use our services
 
-## 3. Your account
+Our services are for hospitals, clinics, nursing homes, laboratories and other healthcare businesses. If you ask us for a service on behalf of one of them, you confirm that you are allowed to do so.
 
-- One person, one account. Sharing accounts is prohibited.
-- You are responsible for keeping your password secure. Notify us immediately of unauthorised access.
-- You must give true, current, and complete information at sign-up. False information is a ground for suspension and legal action.
+### 3. How a job works
 
----
+1. You call or send a WhatsApp message to +91 77319 28581 with the equipment, the brand, the model, what is wrong and where the machine is.
+2. We tell you whether we can take the job and what happens next. Before the engineer sets out, we tell you about any visit or diagnosis charge. Before we start a repair or order a part, we tell you the cost and wait for your go-ahead.
+3. Our engineer works on the machine at your hospital or clinic where the fault allows it. If a machine, a board or a part has to be taken away for repair, we take it only with your agreement and give you a written receipt that lists it. Transport is agreed for each job. While it is with us, we take reasonable care of it.
 
-## 4. KYC and verification
+### 4. Spare parts
 
-Engineers and suppliers must complete KYC (government photo ID + selfie + professional certifications). You may not transact at scale until KYC is verified. Submitting forged or stolen documents will result in permanent ban and a report to law enforcement.
+Spare part availability depends on the brand and the model. We confirm on a call or on WhatsApp what can be arranged. Before a part is fitted, we tell you whether it is new, refurbished or compatible (made by a company other than the original maker). Whether an ordered part can be cancelled or returned is covered in the [Refund and Cancellation Policy](/refunds/).
 
----
+### 5. AMC and CMC
 
-## 5. Acceptable use
+An annual maintenance contract (AMC) usually covers scheduled preventive maintenance visits and breakdown calls for the machines named in the contract. Spare parts are usually charged separately. A comprehensive maintenance contract (CMC) usually also covers the spare parts that the contract lists. Each AMC or CMC has its own written contract, which sets out the machines covered, the visits, what is included and the charges. If the contract and these Terms differ, the contract applies.
 
-You agree NOT to:
-- List counterfeit, used-as-new, or refurbished-as-new equipment.
-- List equipment that requires regulatory approval (CDSCO, AERB, etc.) without holding it.
-- Post abusive, harassing, defamatory, obscene, or hateful chat content.
-- Send spam, unsolicited bulk messages, or scrape other users' contact details.
-- Bypass payments by taking the conversation off-platform with intent to evade fees.
-- Reverse-engineer, decompile, or distribute modified versions of the App.
-- Use the App to transmit malware or phishing links.
-- Impersonate any person or entity.
+### 6. What we need from you
 
-We provide in-App **report** and **block** controls. Repeated abuse leads to account suspension, content removal, and where applicable, referral to police.
+- Give us correct information about the machine and the fault.
+- Tell us if the machine is still under its supplier's warranty, or under a service contract with someone else.
+- Give our engineer safe access to the machine, power and space to work, and tell us about any hazard at the site.
+- Take the machine out of use on patients before our engineer starts work. Your hospital or clinic decides when the machine goes back into use, and remains responsible for patient care.
+- Back up and remove patient information stored on the machine where you can, as our [Privacy Policy](/privacy/) explains.
+- Hold the licences, registrations and approvals that you need to own and use your equipment.
 
----
+### 7. Payment
 
-## 6. Payments
+Payment terms are written on the quotation or the invoice for each job: when payment is due, for example on completion or as an advance for a part that has to be ordered, and how to pay, for example by bank transfer or UPI. AMC and CMC payments follow the contract. Our charges carry GST, and we issue a GST tax invoice.
 
-- Payments are processed by Razorpay. You agree to Razorpay's terms when you check out.
-- We do not store your card, UPI, or net-banking credentials.
-- Buyers pay through the App. Funds release to engineers / suppliers per the order or job milestones.
-- Sellers / engineers are responsible for their own GST registration and tax filings; we issue platform invoices for our fees only.
+### 8. Cancellations and refunds
 
----
+See the [Refund and Cancellation Policy](/refunds/).
 
-## 7. Refunds, cancellations, disputes
+### 9. Warranty on our work
 
-See the [Refund Policy](./REFUND_POLICY.md).
+Any warranty on our work, or on a part we supply, is written on the invoice for that job, with its period and what it covers. If the invoice does not give a warranty, we give none beyond what the law requires. A part made by another company also carries any warranty that its maker gives.
 
-For disputes, raise a ticket through Profile → Help. We attempt mediation within 5 business days. If unresolved, either party may approach the appropriate consumer forum / civil court.
+### 10. Limits of our responsibility
 
----
+To the extent the law allows, our total liability for any claim about a service or a part is limited to the amount you paid us for that service or part. We are not liable for indirect losses, such as loss of income while a machine is out of use, or for faults caused by misuse, power problems or work done by others.
 
-## 8. Content you post
+### 11. Information on this website
 
-You retain ownership of the listings, photos, chat messages, and other content you post ("Your Content"). You grant us a non-exclusive, royalty-free, worldwide licence to host, display, and process Your Content for the purpose of running the App.
+The fault descriptions and likely causes on this website are general information. They are not a diagnosis of your machine and not instructions to repair it yourself. Please do not open a machine or try a repair because of something you read here.
 
-We may remove Your Content if it violates these Terms or applicable law.
+The EquipSeva name, logo and website design belong to EquipSeva. Search engines, AI assistants and AI model crawlers are welcome to read and use the text of this website, as our robots.txt file says.
 
----
+### 12. Governing law and courts
 
-## 9. Our content
+These Terms are governed by the laws of India. Any dispute will be subject to the exclusive jurisdiction of the courts at Miryalaguda, Nalgonda district, Telangana, India.
 
-The App, brand, logos, designs, and code are owned by EquipSeva. Nothing here transfers any IP rights to you. Reverse-engineering or redistribution is prohibited.
+### 13. Changes to these Terms
 
----
+We may update these Terms. We will post the new version on this page with a new "Last updated" date. The version in force on the day you ask us for a service applies to that service. For important changes, we post the new version at least 7 days before it takes effect.
 
-## 10. Suspension and termination
+### 14. Contact
 
-We may suspend or terminate your account if you breach these Terms, the law, or pose a security or fraud risk. We will give reasonable notice unless immediate action is needed for safety, legal, or platform-integrity reasons.
-
-You may terminate your account at any time via Profile → Privacy → Delete my account.
+- Phone and WhatsApp: +91 77319 28581
+- Email: support@equipseva.com
+- Grievance Officer: see the [Privacy Policy](/privacy/), section 1
+- Postal: EquipSeva, Miryalaguda, Nalgonda district, Telangana 508207, India
 
 ---
 
-## 11. Disclaimers
+## Part B: The former EquipSeva Android app
 
-The App is provided "as is" and "as available". We do not warrant that:
-- Listings are accurate, that engineers are qualified, or that goods will meet your needs.
-- The App will be uninterrupted, bug-free, or secure against every threat.
+The EquipSeva Android app (`com.equipseva.app`) is not available on Google Play and is no longer supported. For accounts in the app, the earlier app version stays in force until 21 December 2026, 7 days after this version was posted, because it promised at least 7 days' notice before a material change. From that date, this note replaces it.
 
-You are responsible for your own due diligence on counterparties.
-
----
-
-## 12. Limitation of liability
-
-To the maximum extent permitted by Indian law, our aggregate liability to you for all claims arising from or related to the App is limited to the platform fees we have collected from you in the 12 months preceding the claim, or ₹10,000, whichever is lower.
-
-We are not liable for indirect, incidental, special, consequential, or punitive damages, or for loss of profits, goodwill, or data.
-
----
-
-## 13. Indemnity
-
-You agree to indemnify us against claims, losses, and expenses (including reasonable legal fees) arising from your breach of these Terms, your content, or your use of the App in violation of law.
-
----
-
-## 14. Governing law and jurisdiction
-
-These Terms are governed by the laws of India. Any dispute will be subject to the exclusive jurisdiction of the courts at Hyderabad, Telangana, India.
-
----
-
-## 15. Changes to these Terms
-
-We will notify you in-App at least 7 days before material changes. Continued use after the effective date is acceptance.
-
----
-
-## 16. Contact
-
-- General: support@equipseva.com
-- Grievance Officer: see Privacy Policy §1
-- Postal: EquipSeva, Hyderabad, Telangana, India
+To delete an app account and its data, see the [Delete account](/delete-account/) page.

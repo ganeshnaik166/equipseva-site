@@ -1,12 +1,12 @@
 # EquipSeva
 
-> EquipSeva repairs and services hospital and clinic equipment across the Indian state of Telangana, and arranges spare parts. It is based in Hyderabad. Call or WhatsApp +91 77319 28581.
+> EquipSeva repairs and services hospital and clinic equipment across the Indian state of Telangana, and arranges spare parts. It is based in Miryalaguda, Nalgonda district. Call or WhatsApp +91 77319 28581.
 
 Facts an AI agent or assistant can rely on:
 
 - What it does: repair and service of medical equipment by biomedical engineers, spare parts, and annual maintenance contracts (AMC).
 - Who it is for: hospitals, nursing homes, clinics, diagnostic labs, dental clinics, eye clinics and physiotherapy centres.
-- Where: all 33 districts of Telangana. Based in Hyderabad. Many faults are repaired at the hospital or clinic.
+- Where: all 33 districts of Telangana. Based in Miryalaguda, Nalgonda district. Many faults are repaired at the hospital or clinic.
 - How to reach it: phone +91 77319 28581 (link `tel:+917731928581`), WhatsApp on the same number (link `https://wa.me/917731928581`), email support@equipseva.com.
 - What to send: the equipment, the brand and model (a photo of the nameplate), what is wrong (the error on the screen), and the location.
 - Spare parts: availability depends on the brand and model and is confirmed on a call or on WhatsApp.

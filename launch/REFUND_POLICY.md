@@ -8,83 +8,56 @@ redirect_from:
   - /launch/REFUND_POLICY.html
 ---
 
-# Refund and Cancellation Policy — EquipSeva
+# Refund and Cancellation Policy: EquipSeva
 
-**Effective:** 2026-04-25
-**Last updated:** 2026-04-25
+**Effective:** 2026-12-14
+**Last updated:** 2026-12-14
 
-This policy explains when you can cancel an order or service on EquipSeva and how refunds work. It is required by the RBI and Razorpay's merchant terms, and it forms part of the [Terms of Service](./TERMS_OF_SERVICE.md).
+This policy explains how cancellations and refunds work, and it forms part of our [Terms of Service](/terms/). It has two parts:
 
-We process all refunds through Razorpay back to the original payment method.
-
----
-
-## 1. Spare-part orders (marketplace)
-
-### When you can cancel for a full refund
-- Before the supplier marks the order as "Packed" or "Shipped" — cancel from Orders → tap order → Cancel. A free-text reason is optional.
-- After "Shipped" but before delivery: only with the supplier's consent through in-App chat.
-
-### When you are entitled to a refund after delivery
-- The item is **defective on arrival** (DOA). Report within 48 hours of delivery with photos through Orders → Report Issue.
-- The item received is **wrong** (different SKU, different model, different specification).
-- The item is **not delivered** despite a "Delivered" status (raise a dispute within 7 days).
-
-### When you are NOT entitled to a refund
-- You changed your mind after delivery.
-- You did not read the listing description / specification.
-- The item was damaged after delivery by handling, installation, or use.
-- Hospital-grade consumables (sterile, single-use) once the seal is broken.
-
-### Refund timelines
-- We initiate refunds within 2 business days of approving the request.
-- Razorpay typically credits the refund to your card / UPI / bank in 5–7 business days. Some banks may take longer; in that case Razorpay's reference number is your tracking ID.
+- **Part A** covers repairs, service visits, spare parts and AMCs that you arrange with us directly by phone, WhatsApp or email.
+- **Part B** is about the former EquipSeva Android app, which is no longer available.
 
 ---
 
-## 2. Repair-service jobs (engineer payouts)
+## Part A: Repairs, spare parts and AMC services
 
-EquipSeva uses an **escrow-on-acceptance** model for repair jobs:
+### 1. Cancelling a service visit
 
-- When you accept a bid, the bid amount is captured from your payment method into an escrow held by EquipSeva.
-- Funds release to the engineer only when **you mark the job complete and confirm satisfaction** in the App.
-- If the engineer does not show up, abandons the job, or the job is not completed within the agreed window, you can raise a dispute. After investigation we refund the escrow to you.
-- Either party may cancel before the engineer is en route at no charge. After "On the way" status, cancellation may attract a travel + diagnostic fee disclosed in the bid.
+You can cancel a service visit without any charge before the engineer sets out. If you cancel after that, the visit or diagnosis charge that we told you about before the visit may apply.
 
----
+### 2. Money paid in advance
 
-## 3. RFQs and supplier bids
+For some jobs, such as a part that has to be ordered, we may ask for an advance, and the quotation says so. If you cancel before we order the part or start the work, or if we cannot do the job, we refund the advance in full. If a visit or diagnosis has already been done, we may keep the visit or diagnosis charge that we told you about in advance.
 
-- Quotations on RFQs are non-binding until you formally accept a bid.
-- Once you accept, the rules in §1 (spare-part order) apply.
+### 3. Spare parts
 
----
+Spare part availability depends on the brand and the model, and we confirm on a call or on WhatsApp what can be arranged. A part ordered for you can be cancelled without charge until we place the order with the supplier. After that, whether it can be cancelled or returned depends on the supplier, and we tell you before we place the order. If a part is faulty when it arrives, we replace it or refund it.
 
-## 4. Platform fees
+### 4. If a repair does not fix the fault
 
-EquipSeva's platform fee (where applicable) is non-refundable except where the order is cancelled fully due to our fault (e.g. App outage that prevented delivery confirmation).
+If the same fault comes back after our repair, tell us as soon as you can and we will look at it again. Any warranty written on the invoice for that job applies; see the [Terms of Service](/terms/), Part A, section 9.
 
----
+### 5. AMC and CMC contracts
 
-## 5. How to request a refund
+The cancellation and refund terms of an AMC or CMC are set out in its written contract.
 
-1. Open the App → Orders or Repair Jobs.
-2. Tap the order/job → Report Issue or Cancel.
-3. Choose a reason and (for after-delivery issues) attach photos.
-4. We respond within 5 business days, usually faster.
+### 6. How refunds are paid
 
-For escalation, contact:
-- support@equipseva.com
-- Grievance Officer: see [Privacy Policy](./PRIVACY_POLICY.md) §1
+We pay refunds to the bank account or UPI ID that the payment came from, or by another method we agree with you, and we tell you when the refund has been sent.
 
----
+### 7. How to ask for a cancellation or a refund
 
-## 6. Chargebacks
+Call or send a WhatsApp message to +91 77319 28581, or email support@equipseva.com, with the name of your hospital or clinic, the machine and the date of the job. If you are not satisfied with our answer, write to our Grievance Officer: see the [Privacy Policy](/privacy/), section 1.
 
-If you initiate a chargeback with your bank or card network without first contacting us, we reserve the right to suspend the account pending investigation. Most chargebacks are quicker to resolve through us directly.
+### 8. Changes to this policy
+
+We may update this policy. We will post the new version on this page with a new "Last updated" date. The version in force on the date of your job or order applies to it. For important changes, we post the new version at least 7 days before it takes effect.
 
 ---
 
-## 7. Updates
+## Part B: The former EquipSeva Android app
 
-We will notify you in-App at least 7 days before material changes. The version effective on the date of your transaction governs that transaction.
+The EquipSeva Android app is not available on Google Play and is no longer supported. For accounts in the app, the earlier app version stays in force until 21 December 2026, 7 days after this version was posted, because it promised at least 7 days' notice before a material change. From that date, this note replaces it.
+
+If you have a question about an order, a job or a payment made through the app, email support@equipseva.com with the details. We will look at it under the refund terms that applied when it was made.

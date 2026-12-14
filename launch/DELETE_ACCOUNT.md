@@ -7,11 +7,11 @@ permalink: /delete-account/
 
 This page explains how to request deletion of your **EquipSeva** account and what happens to your data.
 
-EquipSeva is published by Ganesh Dhanavath. The Android app is distributed via Google Play as `com.equipseva.app`.
+The EquipSeva Android app (`com.equipseva.app`), published by Ganesh Dhanavath, is not available on Google Play. If you had an account in the app, you can still ask us to delete the account and its data.
 
-## How to delete your account in the app
+## If the app is still on your phone
 
-You can delete your account directly from inside the EquipSeva Android app at any time:
+If the app is still installed and you can sign in, you can delete your account inside it:
 
 1. Open the **EquipSeva** app and sign in.
 2. Go to **Profile** (bottom navigation, right tab).
@@ -22,7 +22,7 @@ Your account becomes immediately inaccessible. A confirmation email is sent to y
 
 ## How to delete your account without the app
 
-If you can no longer sign in or have already uninstalled the app, email us at **support@equipseva.com** from the email address registered on your EquipSeva account. Subject line: `Account deletion request — EquipSeva`. Include your registered phone number for verification.
+If the app is no longer on your phone, or you cannot sign in, email us at **support@equipseva.com** from the email address registered on your EquipSeva account. Subject line: `Account deletion request — EquipSeva`. Include your registered phone number for verification.
 
 We action the request within **7 working days** and send a confirmation email once complete.
 
@@ -55,4 +55,4 @@ These records do **not** contain your full name, contact details, or any documen
 
 For any questions about your data or this process, email **support@equipseva.com**.
 
-Last updated: 29 May 2026.
+Last updated: 14 December 2026.
