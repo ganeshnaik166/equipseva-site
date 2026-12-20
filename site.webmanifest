@@ -3,8 +3,8 @@
  "short_name": "EquipSeva",
  "start_url": "/",
  "display": "browser",
- "background_color": "#0b0d0c",
- "theme_color": "#0b0d0c",
+ "background_color": "#FBF8F1",
+ "theme_color": "#FBF8F1",
  "icons": [
   {
    "src": "/icon-192.png",
