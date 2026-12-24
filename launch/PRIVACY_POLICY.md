@@ -39,7 +39,7 @@ We will respond to grievances within 30 days.
 #### When you visit equipseva.com
 
 - The website does not use cookies, analytics, advertising or tracking scripts. Apart from the password reset page of the former Android app, it has no forms that collect your details.
-- The website is hosted on GitHub Pages and delivered through Cloudflare. Like any website, these providers process technical data such as your IP address, your browser type and the pages you request, to deliver the pages and to protect the site from attacks. Cloudflare may show us summary statistics, such as the number of visits.
+- The website is hosted and delivered by Cloudflare. Like any website host, Cloudflare processes technical data such as your IP address, your browser type and the pages you request, to deliver the pages and to protect the site from attacks. Cloudflare may show us summary statistics, such as the number of visits.
 - The call and WhatsApp buttons open your phone or WhatsApp. We receive nothing until you call us or send a message.
 
 #### When you call us, send a WhatsApp message or email us
@@ -90,7 +90,7 @@ We share personal data only as needed for the purposes in section 3:
 
 - **The engineer who attends the job**, so that they can reach you and find the machine.
 - **Parts suppliers**, when we check or arrange a spare part. We share the machine details they need, such as the brand, the model, the serial number and photos of the part.
-- **Service providers that we use to run the business**: phone and messaging services (including WhatsApp), email services, file storage, website hosting (GitHub Pages) and website delivery and security (Cloudflare). Each of them handles the data under its own terms and privacy policy.
+- **Service providers that we use to run the business**: phone and messaging services (including WhatsApp), email services, file storage, and website hosting, delivery and security (Cloudflare). Each of them handles the data under its own terms and privacy policy.
 - **Google**, if you find us through Google Search or Google Maps, or contact us through our Google Business Profile. Google handles that data under its own privacy policy. Reviews that you post on Google are public.
 - **Government authorities, courts or the police**, when the law requires it, for example on a valid legal order under Indian law.
 
