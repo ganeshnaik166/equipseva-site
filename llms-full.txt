@@ -1,9 +1,11 @@
 EquipSeva: the full text of equipseva.com
+EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 One page after the other, as Markdown. Short overview: https://equipseva.com/llms.txt
 
 Hospital Equipment Management Software | EquipSeva Desk
 Address: https://equipseva.com/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 [Picture: A painted hospital autoclave standing in a meadow at sunset]
 
@@ -308,13 +310,152 @@ Yes. While your hospital uses EquipSeva Desk, the owner can take out everything 
 
 ## See Desk on a sample hospital.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+
+----------------------------------------
+
+Medical Equipment Repair in Telangana | EquipSeva
+Address: https://equipseva.com/medical-equipment-repair/
+Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
+
+# Medical equipment repair in Telangana.
+
+EquipSeva repairs and services hospital and clinic equipment, and takes repair calls from every district of Telangana. We are based in Miryalaguda, Nalgonda district. Tell us the machine, the brand, the model and what is wrong.
+
+## How a repair goes
+
+### 1. Tell us the machine
+
+Call or WhatsApp with the machine, the brand, the model and what is wrong. A photo of the nameplate and of the error on the screen helps. Keep patient names and patient images out of the photo.
+
+### 2. We tell you what it needs
+
+We talk the fault through with you and say whether a spare part is likely to be needed.
+
+### 3. A biomedical engineer attends
+
+Many faults are repaired at your hospital or clinic. Some need a new part, or a part must be taken away for repair. This takes longer.
+
+## Which machines do we repair?
+
+Is your machine not in the list? Call or WhatsApp and tell us what it is. If we can take it up, we will say so. If we cannot, we will say that too.
+
+### Monitoring and diagnostics
+
+- BP monitor and BP apparatus (sphygmomanometer)
+- Defibrillator (AED)
+- ECG machine (ECG recorder)
+- Patient monitor (multipara monitor)
+- Pulse oximeter (SpO2 monitor)
+
+### Imaging
+
+- Ultrasound machine (sonography, colour doppler)
+
+### Critical care
+
+- BiPAP and CPAP machine
+- Dialysis machine (haemodialysis)
+- Ventilator (ICU and transport)
+
+### Infusion, suction and oxygen
+
+- Infusion pump and syringe pump
+- Nebulizer
+- Oxygen concentrator
+- Suction machine
+
+### Operation theatre
+
+- Anaesthesia machine (anaesthesia workstation)
+- Cautery machine (electrosurgical unit, diathermy)
+- Endoscopy and laparoscopy equipment
+- OT light
+- OT table
+
+### Sterilisation
+
+- Autoclave and sterilizer (vertical and horizontal)
+
+### Laboratory
+
+- Biochemistry analyzer (semi auto and fully auto)
+- Blood bank equipment
+- Coagulation analyzer (PT INR)
+- ELISA reader and washer
+- Electrolyte analyzer
+- Hematology analyzer (cell counter)
+- Lab incubator and hot air oven
+- Centrifuge
+- Laminar air flow and biosafety cabinet
+- Medical refrigerator and deep freezer
+- Microscope
+
+### Mother and baby care
+
+- Fetal monitor and fetal doppler (CTG machine)
+- Infant incubator
+- Radiant warmer (baby warmer)
+- Phototherapy unit
+
+### Dental, eye and ENT
+
+- Dental chair and dental unit
+- ENT workstation and audiometer
+- Operating microscope
+- Phaco machine
+- Slit lamp and eye clinic equipment
+
+### Wards and physiotherapy
+
+- Hospital bed (ICU and electric beds)
+- Physiotherapy equipment (IFT and TENS machine)
+
+### Spare parts
+
+Sensors, cables, batteries, lamps, gaskets, boards and other parts for hospital machines. Availability depends on the brand and the model.
+
+### AMC
+
+An annual maintenance contract puts your machines on a service schedule, with someone to call when one breaks down.
+
+### Where we work
+
+We are based in Miryalaguda, Nalgonda district, and take repair calls from all 33 districts of Telangana, Hyderabad too. For places far from Miryalaguda, call first so that the visit can be planned.
+
+## Short answers before you call
+
+### Do you come to our hospital, or do we send the machine?
+
+Many faults are repaired at your hospital or clinic. After we have seen the fault, we tell you if a part must be taken away for repair.
+
+### How much does a repair cost?
+
+It depends on the fault and on the parts it needs. Call or WhatsApp with the machine, the brand, the model and the problem, and we will tell you what the repair is likely to need.
+
+### Can you arrange spare parts?
+
+Yes, for many machines. Availability depends on the brand and the model. Send a photo of the nameplate and of the part on WhatsApp and we will tell you what can be arranged.
+
+### Can you also keep the records of our machines?
+
+That is what our software does. [EquipSeva Desk](https://equipseva.com/) keeps one record for every machine in a hospital: papers, service and calibration dates, contracts and breakdowns.
+
+## Machine down? Tell us what it is.
+
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
 ----------------------------------------
 
 Hospital Equipment Register Software | EquipSeva Desk
 Address: https://equipseva.com/hospital-equipment-register/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # One register for every machine in your hospital.
 
@@ -430,13 +571,16 @@ Its first service. (Service, calibration and contract dates)
 
 ## Start with the list you have.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
 ----------------------------------------
 
 Medical Equipment Maintenance Software | EquipSeva Desk
 Address: https://equipseva.com/service-calibration-amc-reminders/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Every service, calibration and contract date, before it passes.
 
@@ -573,13 +717,16 @@ One morning it stops. (QR labels and breakdowns)
 
 ## Put your next dates in one place.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
 ----------------------------------------
 
 QR Code Labels for Hospital Equipment | EquipSeva Desk
 Address: https://equipseva.com/qr-labels-breakdown-reports/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # The ward scans the label. The breakdown is on record.
 
@@ -714,13 +861,16 @@ Somebody asks for its history. (The equipment file for your NABH assessment)
 
 ## Put a label on the first machine.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
 ----------------------------------------
 
 NABH Equipment File from Your Records | EquipSeva Desk
 Address: https://equipseva.com/nabh-equipment-file/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # The equipment file for your NABH assessment, from your own records.
 
@@ -810,13 +960,16 @@ The day it leaves. Its record stays. (Who sees your records, and how you take th
 
 ## See the six reports on a call.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
 ----------------------------------------
 
 Who Sees Your Equipment Records | EquipSeva Desk
 Address: https://equipseva.com/your-records/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Your records stay yours.
 
@@ -906,13 +1059,16 @@ Back to the day it arrives. (The equipment register)
 
 ## Ask us on a call who can see what.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
 ----------------------------------------
 
 How a Hospital Starts with EquipSeva Desk
 Address: https://equipseva.com/how-you-start/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # How your hospital starts with Desk.
 
@@ -1023,13 +1179,16 @@ Before you stop, the owner can take out everything, without asking us: records, 
 
 Tell us your hospital’s name, the number of beds and about how many machines you have.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
 ----------------------------------------
 
 Book a Demo of EquipSeva Desk | Contact EquipSeva
 Address: https://equipseva.com/contact/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # See Desk on a video call, or at your hospital.
 
@@ -1069,13 +1228,16 @@ For a repair in Telangana, see [medical equipment repair](https://equipseva.com/
 
 ## Tell us your hospital and your beds.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
 ----------------------------------------
 
 Free Hospital Equipment Formats in Excel and PDF | EquipSeva
 Address: https://equipseva.com/guides/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Guides and blank formats for your own registers.
 
@@ -1113,13 +1275,16 @@ How often to service each machine, and a blank yearly plan in Excel and PDF.
 
 EquipSeva Desk holds the register, the dates, the breakdowns and the reports together.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
 ----------------------------------------
 
 NABH Equipment Checklist: Entry-Level and 6th Edition
 Address: https://equipseva.com/guides/nabh-medical-equipment/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # What does NABH ask about medical equipment?
 
@@ -1248,13 +1413,16 @@ How often to service each machine, and a blank yearly plan in Excel and PDF.
 
 ## Make the file from your own records.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
 ----------------------------------------
 
 Equipment History Card: Format and Filled Sample
 Address: https://equipseva.com/guides/equipment-history-card/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Equipment history card: format and filled sample.
 
@@ -1380,13 +1548,16 @@ How often to service each machine, and a blank yearly plan in Excel and PDF.
 
 ## Enter it once. Print the card any time.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
 ----------------------------------------
 
 Hospital Breakdown Register: Format and Downtime
 Address: https://equipseva.com/guides/breakdown-register-downtime/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Breakdown register: the columns, and how to count downtime.
 
@@ -1572,13 +1743,16 @@ How often to service each machine, and a blank yearly plan in Excel and PDF.
 
 ## Let the scan record the time of the report.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
 ----------------------------------------
 
 Medical Equipment PM Schedule: How Often, With Format
 Address: https://equipseva.com/guides/medical-equipment-pm-schedule/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Medical equipment PM schedule: how often to service each machine.
 
@@ -1744,137 +1918,6 @@ The columns, how to count the hours, and a blank format in Excel and PDF.
 
 ## Put the next dates in one calendar.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
-
-----------------------------------------
-
-Medical Equipment Repair in Telangana | EquipSeva
-Address: https://equipseva.com/medical-equipment-repair/
-Updated: 2026-12-24
-
-# Medical equipment repair in Telangana.
-
-EquipSeva repairs and services hospital and clinic equipment, and takes repair calls from every district of Telangana. We are based in Miryalaguda, Nalgonda district. Tell us the machine, the brand, the model and what is wrong.
-
-## How a repair goes
-
-### 1. Tell us the machine
-
-Call or WhatsApp with the machine, the brand, the model and what is wrong. A photo of the nameplate and of the error on the screen helps. Keep patient names and patient images out of the photo.
-
-### 2. We tell you what it needs
-
-We talk the fault through with you and say whether a spare part is likely to be needed.
-
-### 3. A biomedical engineer attends
-
-Many faults are repaired at your hospital or clinic. Some need a new part, or a part must be taken away for repair. This takes longer.
-
-## Which machines do we repair?
-
-Is your machine not in the list? Call or WhatsApp and tell us what it is. If we can take it up, we will say so. If we cannot, we will say that too.
-
-### Monitoring and diagnostics
-
-- BP monitor and BP apparatus (sphygmomanometer)
-- Defibrillator (AED)
-- ECG machine (ECG recorder)
-- Patient monitor (multipara monitor)
-- Pulse oximeter (SpO2 monitor)
-
-### Imaging
-
-- Ultrasound machine (sonography, colour doppler)
-
-### Critical care
-
-- BiPAP and CPAP machine
-- Dialysis machine (haemodialysis)
-- Ventilator (ICU and transport)
-
-### Infusion, suction and oxygen
-
-- Infusion pump and syringe pump
-- Nebulizer
-- Oxygen concentrator
-- Suction machine
-
-### Operation theatre
-
-- Anaesthesia machine (anaesthesia workstation)
-- Cautery machine (electrosurgical unit, diathermy)
-- Endoscopy and laparoscopy equipment
-- OT light
-- OT table
-
-### Sterilisation
-
-- Autoclave and sterilizer (vertical and horizontal)
-
-### Laboratory
-
-- Biochemistry analyzer (semi auto and fully auto)
-- Blood bank equipment
-- Coagulation analyzer (PT INR)
-- ELISA reader and washer
-- Electrolyte analyzer
-- Hematology analyzer (cell counter)
-- Lab incubator and hot air oven
-- Centrifuge
-- Laminar air flow and biosafety cabinet
-- Medical refrigerator and deep freezer
-- Microscope
-
-### Mother and baby care
-
-- Fetal monitor and fetal doppler (CTG machine)
-- Infant incubator
-- Radiant warmer (baby warmer)
-- Phototherapy unit
-
-### Dental, eye and ENT
-
-- Dental chair and dental unit
-- ENT workstation and audiometer
-- Operating microscope
-- Phaco machine
-- Slit lamp and eye clinic equipment
-
-### Wards and physiotherapy
-
-- Hospital bed (ICU and electric beds)
-- Physiotherapy equipment (IFT and TENS machine)
-
-### Spare parts
-
-Sensors, cables, batteries, lamps, gaskets, boards and other parts for hospital machines. Availability depends on the brand and the model.
-
-### AMC
-
-An annual maintenance contract puts your machines on a service schedule, with someone to call when one breaks down.
-
-### Where we work
-
-We are based in Miryalaguda, Nalgonda district, and take repair calls from all 33 districts of Telangana, Hyderabad too. For places far from Miryalaguda, call first so that the visit can be planned.
-
-## Short answers before you call
-
-### Do you come to our hospital, or do we send the machine?
-
-Many faults are repaired at your hospital or clinic. After we have seen the fault, we tell you if a part must be taken away for repair.
-
-### How much does a repair cost?
-
-It depends on the fault and on the parts it needs. Call or WhatsApp with the machine, the brand, the model and the problem, and we will tell you what the repair is likely to need.
-
-### Can you arrange spare parts?
-
-Yes, for many machines. Availability depends on the brand and the model. Send a photo of the nameplate and of the part on WhatsApp and we will tell you what can be arranged.
-
-### Can you also keep the records of our machines?
-
-That is what our software does. [EquipSeva Desk](https://equipseva.com/) keeps one record for every machine in a hospital: papers, service and calibration dates, contracts and breakdowns.
-
-## Machine down? Tell us what it is.
-
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

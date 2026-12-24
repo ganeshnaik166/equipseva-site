@@ -1,0 +1,9 @@
+{
+  "protocol_version": "1.0",
+  "organization": {
+    "name": "EquipSeva",
+    "domain": "equipseva.com",
+    "logo_uri": "https://equipseva.com/icon-512.png"
+  },
+  "web": {}
+}

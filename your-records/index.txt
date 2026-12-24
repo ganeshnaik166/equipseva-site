@@ -1,6 +1,7 @@
 Who Sees Your Equipment Records | EquipSeva Desk
 Address: https://equipseva.com/your-records/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Your records stay yours.
 
@@ -90,4 +91,6 @@ Back to the day it arrives. (The equipment register)
 
 ## Ask us on a call who can see what.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

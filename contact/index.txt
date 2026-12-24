@@ -1,6 +1,7 @@
 Book a Demo of EquipSeva Desk | Contact EquipSeva
 Address: https://equipseva.com/contact/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # See Desk on a video call, or at your hospital.
 
@@ -40,4 +41,6 @@ For a repair in Telangana, see [medical equipment repair](https://equipseva.com/
 
 ## Tell us your hospital and your beds.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

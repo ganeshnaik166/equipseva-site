@@ -1,6 +1,7 @@
 QR Code Labels for Hospital Equipment | EquipSeva Desk
 Address: https://equipseva.com/qr-labels-breakdown-reports/
 Updated: 2026-12-24
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # The ward scans the label. The breakdown is on record.
 
@@ -135,4 +136,6 @@ Somebody asks for its history. (The equipment file for your NABH assessment)
 
 ## Put a label on the first machine.
 
-Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
