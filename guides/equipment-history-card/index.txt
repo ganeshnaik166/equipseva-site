@@ -1,0 +1,129 @@
+Equipment History Card: Format and Filled Sample
+Address: https://equipseva.com/guides/equipment-history-card/
+Updated: 2026-12-24
+
+# Equipment history card: format and filled sample.
+
+An equipment history card is the story of one machine. Its details, warranty and contract are at the top. Below them is every service, calibration and breakdown, one line each, by date.
+
+The formats are free, and we do not ask for your name or number. Checked against public guidelines on 23 December 2026.
+
+## Take the blank format
+
+One A4 card for one machine. The front has the details and the first lines, the back has more lines. Is the card full? Print the back again as sheet 2.
+
+[Picture: The front of a blank equipment history card: the details of the machine on top, a table for its events below]
+
+- [Blank format in Excel (Excel file, 14 KB)](https://equipseva.com/files/equipment-history-card-format.xlsx)
+- [Blank format to print (PDF, A4 landscape, 56 KB)](https://equipseva.com/files/equipment-history-card-format.pdf)
+- [Filled sample (PDF, A4 landscape, 63 KB)](https://equipseva.com/files/equipment-history-card-sample.pdf)
+
+## What to write on the top of the card
+
+| Part | Write this | Why |
+| --- | --- | --- |
+| The machine | Name, asset number, make, model, serial number, department and room | One serial number, one card. Never use an asset number again for another machine |
+| Critical, yes or no | Yes, if patients suffer when it stops. See NABH’s minimum list | It goes first when it breaks down, and its downtime is followed |
+| The purchase | Date bought, supplier with phone, order or invoice number, installed on, tested by whom | Later readings are compared with the first ones. The price is better kept in the office |
+| Who must come | Warranty end, the company on the AMC or CMC, contract number, dates and service phone | Nobody should pay for a repair that is free |
+| How often | Service every, calibration every | Without this, nobody can say that a machine is late |
+| For the ward | Standby machine, date of the user training, where the manual is kept | The ward knows at once what to use |
+| The licence | X-ray, CT and ultrasound: number and end date | The legal papers belong to the machine |
+| The end | Out of use on, reason, disposal date and number | It closes the card |
+
+## What to write for each event
+
+One letter in the column “Type” tells what kind of line it is.
+
+| Type | Write this |
+| --- | --- |
+| S, service | Date, what was checked and done, parts changed, who did it, number of the signed report, next due |
+| C, calibration | Date, within limits or not, who did it, certificate number, next due. Out of limits? Then also what you did about it |
+| B, breakdown | Day of the report and day of the ward’s confirmation, the fault and its cause, what was done, the test after the repair, parts, cost, hours down |
+| E, electrical safety test | Date, result and who did it |
+| N, safety notice or recall | Date and what you did |
+| M, moved | Date and the new department |
+| K, new contract | Company, contract number, from and to. Do not wipe out the old one |
+
+Leave out names and numbers of patients. The card is about the machine.
+
+## A filled sample
+
+A made-up monitor in a made-up hospital. One month, four lines: two breakdowns, one service and one calibration.
+
+Patient monitor, asset number ICU-MON-04, ICU, critical. Sample data
+
+| Date | Type | What was found and done | Parts, cost | Hours down | Done by | Next due |
+| --- | --- | --- | --- | --- | --- | --- |
+| 12 to 13 March 2026 | B | Black screen. Power board changed | Board, in the CMC | 26.0 | Company, SR-1182 |  |
+| 18 March 2026 | S | Cleaned. Battery and alarms checked | None |  | Company, SR-1190 | September 2026 |
+| 18 March 2026 | C | All readings within limits | None |  | Laboratory, CAL-457 | March 2027 |
+| 24 to 25 March 2026 | B | No ECG trace. Cable changed | ECG cable, Rs 2,400 | 17.5 | Own staff, IH-066 |  |
+
+The dates and the price are made up. They are no advice on how often to service a monitor. [Open the whole card as PDF](https://equipseva.com/files/equipment-history-card-sample.pdf).
+
+## Card, register or logbook: what is the difference?
+
+| Paper | What it holds |
+| --- | --- |
+| Equipment register | All machines, one line for each machine |
+| Breakdown register or logbook | All events of a hospital or a department, in the order in which they happen |
+| Equipment history card | All events of one machine |
+
+The guideline of the National Health Systems Resource Centre (NHSRC) for public hospitals shows a logbook with these columns: date of service or calibration, the engineer’s remarks, date and time of the breakdown, repaired on, total breakdown time, and the sign of the head of department. The history card holds the same entries, sorted by machine.
+
+## Who fills in the card?
+
+The ward reports the fault. The biomedical in-charge writes the line from the signed service report. The card stays in the hospital, even when the company changes. [See how the ward’s report becomes a line in the breakdown register](https://equipseva.com/guides/breakdown-register-downtime/).
+
+## Mistakes that make a card useless
+
+- Only “repaired” or “OK”. It says that somebody came. It does not say what was wrong.
+- The company’s report never reaches the card. Then the history is not complete.
+- The breakdown is in the register, but not on the card. Then the card hides that the machine failed.
+- One card for three machines of the same model. The history of each one is lost.
+- The card is only with the company, or on one person’s phone. When they leave, the card is lost.
+- No rule for a late visit. Does the next one count from the planned month, or from the day of the visit? Decide once, and write it down.
+
+## Does NABH ask for a history card?
+
+We found no history card among NABH’s free samples, and the equipment elements that we read do not use the word. They ask for a list of machines, planned maintenance, calibration and logs. A history card shows all of these for one machine. [What NABH asks, element by element](https://equipseva.com/guides/nabh-medical-equipment/).
+
+There is an Indian model: the health ministry’s guideline for the maintenance of biomedical equipment has a history sheet with the machine’s details on top and its maintenance record below.
+
+## How EquipSeva Desk makes the card
+
+You enter each visit, calibration and breakdown once. Desk keeps them on the page of the machine and makes the history card from them, as PDF, Excel or Word.
+
+A visit is marked “Engineer-verified” only when your team attaches the signed service report, or when your own engineer signs the visit in Desk. Everything else says “Entered by the hospital”.
+
+[One record for every machine](https://equipseva.com/hospital-equipment-register/)
+
+[Picture: First page of a sample equipment history card made by EquipSeva Desk]
+
+Sample data
+
+## Sources
+
+- [NHSRC, Guidelines on Equipment Maintenance, Calibration and Testing (PDF)](https://nhsrcindia.org/sites/default/files/2026-07/Guidelines%20on%20Equipment%20Maintenance%2C%20Calibration%20and%20Testing%20(1).pdf): logbook on the printed page 30. Written for public hospitals
+- [Ministry of Health, Biomedical Equipment Management and Maintenance Program, revised guideline (PDF)](https://nhm.gov.in/New_Updates_2018/NHM_Components/Health_System_Stregthening/BEMMP/Biomedical_Equipment_Revised_Guidelines.pdf): history sheet on the printed page 16. Written for public hospitals
+- [WHO, Inventory and maintenance management information system for medical devices, 2025](https://iris.who.int/handle/10665/381579)
+- [WHO, Introduction to medical equipment inventory management, 2011](https://iris.who.int/handle/10665/44561)
+
+## More guides
+
+### What NABH asks about medical equipment
+
+Entry-Level and full accreditation in plain words, element by element.
+
+### Breakdown register and downtime
+
+The columns, how to count the hours, and a blank format in Excel and PDF.
+
+### Medical equipment PM schedule
+
+How often to service each machine, and a blank yearly plan in Excel and PDF.
+
+## Enter it once. Print the card any time.
+
+Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

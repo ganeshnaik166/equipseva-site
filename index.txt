@@ -1,0 +1,308 @@
+Hospital Equipment Management Software | EquipSeva Desk
+Address: https://equipseva.com/
+Updated: 2026-12-24
+
+[Picture: A painted hospital autoclave standing in a meadow at sunset]
+
+# Hospital equipment management software: From the day a machine arrives to the day it leaves.
+
+EquipSeva Desk gives private hospitals and nursing homes in India one record for every machine: papers, service dates, contracts, breakdowns and the reports for their NABH file.
+
+2026
+
+## The day it arrives.
+
+Bill, serial number, warranty and photos go into one record. A label with a QR code goes on the machine.
+
+2027
+
+## Its first service.
+
+Desk reminds you 60, 30 and 7 days before the date. The engineer comes, and the signed report goes into the record.
+
+2029
+
+## The warranty ends.
+
+Desk shows which machines have no warranty and no contract, and what ends in the next 60 days.
+
+2032
+
+## One morning it stops.
+
+The CSSD staff scan the label and report the fault. Desk shows which company must come, and counts the hours until the ward confirms that it works again.
+
+2035
+
+## Somebody asks for its history.
+
+Its history card is ready: services, calibrations, repairs and contracts, in PDF, Excel or Word.
+
+2041
+
+## The day it leaves.
+
+Its repairs and its downtime helped you decide to replace it. The machine goes. Its record stays.
+
+Autoclave CSSD, first floor (Its record, sample data)
+
+1. 2026 Bought. Bill, serial number and warranty filed.
+2. 2027 First service. Signed report attached.
+3. 2029 Warranty over. CMC started.
+4. 2032 Broke down. Works again after 26 hours.
+5. 2035 History card: services, calibrations and repairs.
+6. 2041 Condemned. Record kept.
+
+Sample data
+
+## All your machines on one screen.
+
+See which machines work, which are out of service and what is due next. The ward sends its report from a phone.
+
+[Picture: The overview of EquipSeva Desk for a sample hospital: how many machines work, what is out of service and what is due]
+
+Sample data: a made-up hospital.
+
+[Picture: The overview of EquipSeva Desk on a phone: 81 machines of a sample hospital, 76 working, 3 with issues and 2 out of service]
+
+Sample data: a made-up hospital.
+
+[Picture: The page that opens on a phone after a scan: the autoclave, and a short form that says what is wrong]
+
+## Every machine in your hospital has a life like this.
+
+From the ventilator in the ICU to the slit lamp in the eye OPD, each machine has its own record: what covers it, what is due and what was done.
+
+### Autoclave
+
+CSSD
+
+Under CMC. Next service in 12 days.
+
+### Multi-para monitor
+
+ICU, bed 4
+
+AMC till May 2027.
+
+### Microscope
+
+Pathology lab
+
+Warranty ends in 48 days.
+
+### Dental chair
+
+Dental clinic
+
+Reported today. Given to the AMC company.
+
+### Centrifuge
+
+24-hour lab
+
+Calibration due in 7 days.
+
+### Slit lamp
+
+Eye OPD
+
+No warranty and no contract.
+
+Sample data
+
+## One record, four ways to use it
+
+By machine
+
+### One record for every machine
+
+Details, photos, papers, warranty, contract, dates and breakdowns are in one place. Find any machine by its name, code or serial number.
+
+### Bring your Excel register
+
+Match your columns once and check the preview before anything is saved. If it is wrong, remove the new machines within seven days.
+
+[The equipment register](https://equipseva.com/hospital-equipment-register/)
+
+[Picture: The register of a sample hospital in EquipSeva Desk: each machine with its status, its cover and its next dates]
+
+Sample data
+
+By date
+
+### All dates in one calendar
+
+Service (PM), calibration, AMC and CMC contracts, licences and warranties. Desk reminds you 60, 30 and 7 days before, and on the day.
+
+### One vendor visit, one entry
+
+Mark service done for up to 200 machines in one go, then attach the report that the engineer signed.
+
+[Service, calibration and contract dates](https://equipseva.com/service-calibration-amc-reminders/)
+
+[Picture: The calendar of EquipSeva Desk with sample data: what is due in the next 7 days and in the next 30 days]
+
+Sample data
+
+By breakdown
+
+### A label on every machine
+
+Anyone in the ward scans it, writes what is wrong and sends it. No account and nothing to install.
+
+### Every breakdown, followed to the end
+
+Each step has its time. Desk shows the company on the machine’s warranty or contract, and counts the hours until the ward confirms that it works again.
+
+[QR labels and breakdowns](https://equipseva.com/qr-labels-breakdown-reports/)
+
+[Picture: A sample breakdown of an autoclave in EquipSeva Desk: five steps with their times, 26 hours from the report until the ward confirmed]
+
+Sample data
+
+For your NABH assessment
+
+### The equipment file from the same records
+
+Six reports in PDF and Excel. Your coordinator checks and signs. EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
+
+### Daily checks for critical machines
+
+Short lists, once a day or each shift, on a phone or on paper.
+
+[The NABH equipment file](https://equipseva.com/nabh-equipment-file/)
+
+[Picture: First page of a sample equipment register made by EquipSeva Desk]
+
+[Picture: First page of a sample equipment history card made by EquipSeva Desk]
+
+Sample data
+
+## What each person gets
+
+### Administrator
+
+Sees contracts, licences and renewal dates in one place, and which machines have no warranty and no contract.
+
+### Biomedical in-charge
+
+Sees what is due, what is broken and who must come.
+
+### Quality coordinator
+
+Checks ten machines on the floor, signs the register and takes the files: all in PDF and Excel, three also in Word.
+
+### Owner
+
+Gets one short brief a month by email: work done, what is overdue, open breakdowns and the hours machines were down.
+
+## Your records stay yours
+
+[Who sees what, and how you take everything out](https://equipseva.com/your-records/)
+
+- Records of machines, not of patients.
+- The owner decides who can edit, who can only read, and who sees prices.
+- For every change your team makes, Desk shows who made it and when.
+- The owner can take out everything, without asking us: records, photos, papers and reports.
+- People join by invitation only. When EquipSeva gets access to your hospital in Desk to help you, every owner is told by email, and our changes carry a mark.
+
+## How you start
+
+A hospital starts with a call, not with a sign-up form. [What we need from you](https://equipseva.com/how-you-start/)
+
+First call
+
+### We show you Desk
+
+A short call, with a sample hospital on the screen.
+
+Then
+
+### You share your lists
+
+Excel, bills, contracts and photos of the nameplates.
+
+Then
+
+### We set up your hospital
+
+Your machines and papers go in, and the labels are ready to print.
+
+From that day
+
+### Your team works in Desk
+
+Wards report faults, the in-charge plans service, and Desk reminds you.
+
+## Guides for your own registers
+
+Free to read and to print, even if you never use our software.
+
+### What NABH asks about medical equipment
+
+Entry-Level and full accreditation in plain words, element by element.
+
+### Equipment history card
+
+What to write, a filled sample, and a blank format in Excel and PDF.
+
+### Breakdown register and downtime
+
+The columns, how to count the hours, and a blank format in Excel and PDF.
+
+### Medical equipment PM schedule
+
+How often to service each machine, and a blank yearly plan in Excel and PDF.
+
+## Questions
+
+Something else? Call or WhatsApp +91 77319 28581.
+
+### What is EquipSeva Desk?
+
+EquipSeva Desk is medical equipment management software for private hospitals and nursing homes in India. It opens in a browser, on a computer or a phone. A hospital keeps one record for every machine: photos, papers, contracts, service (PM) and calibration dates, and breakdowns.
+
+### What does it cost?
+
+EquipSeva Desk is priced by the number of beds. Tell us the beds and we send you a quote.
+
+### We already have an Excel register. Do we start again?
+
+No. EquipSeva Desk reads the machine list from your Excel file, with your own codes and columns. You check it before it is saved, and you can remove the machines it added within seven days. Contracts and papers do not come in with the Excel; we add them during the setup. Old visits can be added later, each with its real date.
+
+### Must the ward staff learn new software?
+
+No. To report a fault they scan the label on the machine with a phone, write what is wrong and send it. No account and nothing to install. The report waits in the equipment team’s list. EquipSeva Desk does not call anybody, so for an urgent fault the ward must still phone. Daily checks need an account.
+
+### How do the reminders come?
+
+Inside EquipSeva Desk 60, 30 and 7 days before a date, on the day, and then every week while the work or the renewal is overdue. The owner and the people who can edit get them. When a date is near, an email comes too, at most one reminder email a day. Desk does not send WhatsApp or SMS messages.
+
+### Does it work without internet?
+
+Pages need a connection, and so does a report from the ward. If the network drops while your team saves a visit, a breakdown or a service of many machines, the entry waits on that phone for up to seven days. Open EquipSeva Desk with a connection to send it. Files, bills and the engineer’s sign-off are not kept on the phone; add them when you are connected again.
+
+### Is it in Telugu or Hindi?
+
+The screens are in English. Names, departments and notes can be written in Telugu or Hindi, and they print correctly in the PDFs.
+
+### Do you store patient data?
+
+EquipSeva Desk has no field for patient data. It keeps records of machines, and the names, roles and contact details of your staff and your service companies. The report form itself asks people not to write anything about a patient.
+
+### Can our NABH consultant or an assessor see the records?
+
+Yes, read-only. The owner can let your NABH consultant read the equipment records in EquipSeva Desk until a date the owner picks, up to six months ahead. The consultant never sees prices. For an assessor, you can send a link to the equipment register, the PM and calibration status and the quality indicators. The link works for 24 hours, 7 days or 30 days, and it leaves out people’s names and prices.
+
+### Will the file get us NABH accreditation or Entry-Level certification?
+
+No software can promise that. EquipSeva Desk makes six equipment reports for your file from your own records, and your coordinator checks and signs. Your SOPs and your yearly PM plan are still your own work. EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
+
+### Can we take our records out if we stop?
+
+Yes. While your hospital uses EquipSeva Desk, the owner can take out everything at any time, without asking us: the machines in Excel, every kind of record as a table, the photos and papers in folders by machine, and the reports. Take a copy every few months and keep it. Then you have your records, whatever happens to us.
+
+## See Desk on a sample hospital.
+
+Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

@@ -1,0 +1,41 @@
+Free Hospital Equipment Formats in Excel and PDF | EquipSeva
+Address: https://equipseva.com/guides/
+Updated: 2026-12-24
+
+# Guides and blank formats for your own registers.
+
+Written for biomedical in-charges and quality coordinators of private hospitals in India. Free to read, to print and to change, even if you never use our software.
+
+## [What NABH asks about medical equipment](https://equipseva.com/guides/nabh-medical-equipment/)
+
+Entry-Level and full accreditation in plain words, element by element.
+
+## [Equipment history card](https://equipseva.com/guides/equipment-history-card/)
+
+What to write, a filled sample, and a blank format in Excel and PDF.
+
+- [Excel](https://equipseva.com/files/equipment-history-card-format.xlsx)
+- [PDF](https://equipseva.com/files/equipment-history-card-format.pdf)
+- [Filled sample](https://equipseva.com/files/equipment-history-card-sample.pdf)
+
+## [Breakdown register and downtime](https://equipseva.com/guides/breakdown-register-downtime/)
+
+The columns, how to count the hours, and a blank format in Excel and PDF.
+
+- [Excel](https://equipseva.com/files/breakdown-register-format.xlsx)
+- [PDF](https://equipseva.com/files/breakdown-register-format.pdf)
+- [Filled sample](https://equipseva.com/files/breakdown-register-sample.pdf)
+
+## [Medical equipment PM schedule](https://equipseva.com/guides/medical-equipment-pm-schedule/)
+
+How often to service each machine, and a blank yearly plan in Excel and PDF.
+
+- [Excel](https://equipseva.com/files/medical-equipment-pm-schedule-format.xlsx)
+- [PDF](https://equipseva.com/files/medical-equipment-pm-schedule-format.pdf)
+- [Filled sample](https://equipseva.com/files/medical-equipment-pm-schedule-sample.pdf)
+
+## Or keep it all in one place.
+
+EquipSeva Desk holds the register, the dates, the breakdowns and the reports together.
+
+Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

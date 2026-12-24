@@ -1,0 +1,138 @@
+QR Code Labels for Hospital Equipment | EquipSeva Desk
+Address: https://equipseva.com/qr-labels-breakdown-reports/
+Updated: 2026-12-24
+
+# The ward scans the label. The breakdown is on record.
+
+Each machine gets a label with a QR code. Anyone in the ward scans it with a phone, writes what is wrong and sends it. No account and nothing to install.
+
+- 1 scan opens the page of that one machine
+- 5 steps from the report until the ward confirms
+- 24 hours of each day are counted, Sundays too
+- 24 or 14 labels on one A4 sheet
+
+## One breakdown, step by step
+
+An autoclave in the CSSD of a sample hospital. Desk keeps the time of each step, and who reported or recorded it.
+
+12 March, 09:10
+
+### Reported
+
+The CSSD scans the label: “The door does not lock after the cycle.”
+
+12 March, 09:25
+
+### Allotted
+
+To the company on the machine’s CMC.
+
+12 March, 11:40
+
+### In progress
+
+The engineer starts to work.
+
+13 March, 10:45
+
+### Completed
+
+What was done is written down.
+
+13 March, 11:10
+
+### Confirmed working
+
+The CSSD says that it works, and the in-charge records it. It was down for 26 hours.
+
+Sample data
+
+## What happens when a nurse scans the label?
+
+A page opens for that one machine, with its name and its status on record. Below it is a short form: what is wrong, and the ward or the role of the person.
+
+The form says: “Do not write patient names, numbers or anything about a patient.”
+
+If somebody has already reported the machine, the page says so, with the time.
+
+[Open the sample page of a ward phone](https://equipseva.com/try/)
+
+[Picture: The page after a scan on a phone: a sample autoclave, its status and a short form for the problem]
+
+Sample data
+
+Demo Hospital (sample)
+
+[Autoclave DH-CSSD-AUT-001 CSSD](https://equipseva.com/try/)
+
+A sample label. Scan it with your phone, or press it.
+
+## A label for every machine
+
+Each label shows the hospital, the machine, its asset code and its department beside the QR code, so people can read it too.
+
+Print 24 or 14 labels on an ordinary A4 label sheet, or use a label printer.
+
+Lost a label? Press “Replace label”: the new one works and the old one stops.
+
+[Picture: A sheet of QR code labels for sample machines, made by EquipSeva Desk]
+
+Sample labels. Scan any of them with a phone: a sample page opens.
+
+## What does the in-charge see?
+
+One list. Each breakdown has its step: reported, allotted, in progress, completed or confirmed working.
+
+A phone call, a WhatsApp message or a line in the paper register can be written into the same list. If the work had to wait, for example for a part, you can write the reason there too.
+
+[Picture: A sample breakdown of an autoclave in EquipSeva Desk: five steps with their times, 26 hours from the report until the ward confirmed]
+
+Sample data
+
+## Who must come?
+
+Desk shows the company on the machine’s warranty, AMC or CMC, with a ready-written message. You send it from your own phone.
+
+The on-call list, in Desk or printed, shows who in your hospital answers now.
+
+[Picture: A message about a sample breakdown in EquipSeva Desk, ready to send to the company that covers the machine]
+
+Sample data
+
+## How is downtime counted?
+
+From the report until the ward confirms that the machine works again. Every hour counts, nights and Sundays too. If a standby machine was used, Desk shows it beside the hours and does not subtract it.
+
+[How to count downtime, with an example](https://equipseva.com/guides/breakdown-register-downtime/)
+
+## If it is urgent, call.
+
+The report waits in the equipment team’s list. Desk does not call anybody. For an urgent fault the ward must still phone.
+
+## Questions about labels
+
+### What does the QR code open?
+
+A page for that one machine: the name of the hospital, the machine, its status on record, any problem already reported, and a short form. It does not show the register, the papers or any price.
+
+### Which label sizes can we print?
+
+24 labels of 70 x 37 mm or 14 labels of 99 x 38 mm on an A4 sheet, or labels of 50 x 25 mm from a label printer.
+
+### Does the phone in the ward need internet?
+
+Yes. A report from the ward needs a connection. Without one, phone the equipment team; they can write the report in later.
+
+### Is a QR code enough, or do we need RFID?
+
+A QR label works only when somebody scans it. To find moving machines hour by hour, a hospital needs another kind of system.
+
+### Can the ward report on WhatsApp?
+
+The label page can open your hospital’s own WhatsApp with the machine’s name already written. A person sends that message, and somebody in your team writes it into EquipSeva Desk.
+
+Somebody asks for its history. (The equipment file for your NABH assessment)
+
+## Put a label on the first machine.
+
+Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

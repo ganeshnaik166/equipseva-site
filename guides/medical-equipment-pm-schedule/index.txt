@@ -1,0 +1,169 @@
+Medical Equipment PM Schedule: How Often, With Format
+Address: https://equipseva.com/guides/medical-equipment-pm-schedule/
+Updated: 2026-12-24
+
+# Medical equipment PM schedule: how often to service each machine.
+
+Follow the maker’s manual first. As a public reference, a guideline of the National Health Systems Resource Centre (NHSRC) prints two or four visits a year for each machine: four for a ventilator, two for a syringe pump. It was written for public hospitals.
+
+PM means preventive maintenance, also called PPM or planned service. Checked against public guidelines on 23 December 2026.
+
+## How many PM visits a year?
+
+These numbers are from the NHSRC guideline, from the table for equipment of public health facilities. The guideline puts the maker’s advice first. So read this table as a starting point, and not as a rule for your hospital.
+
+Visits a year in the NHSRC table. Its heading names maintenance and calibration together
+
+| Machine | Visits a year | Line in the table |
+| --- | --- | --- |
+| ICU, wards and emergency |
+| Ventilator | 4 | 33 |
+| Multi-para monitor | 4 | 22 |
+| Infusion pump | 4 | 20 |
+| Syringe pump | 2 | 104 |
+| Defibrillator | 2 | 50 |
+| ECG machine | 2 | 116 |
+| BiPAP and CPAP | 2 | 114 |
+| Oxygen concentrator | 2 | 90 |
+| Suction machine, electric | 2 | 102 |
+| Dialysis machine | 4 | 11 |
+| Operation theatre and CSSD |
+| Anaesthesia workstation | 2 | 112 |
+| OT table | 2 | 88 |
+| OT light | 2 | 86 |
+| Surgical diathermy, bipolar | 4 | 27 |
+| Electric cautery | 2 | 117 |
+| Autoclave | 4 | 2 |
+| Flash autoclave | 2 | 57 |
+| Imaging |
+| X-ray, fixed | 4 | 34 |
+| X-ray, mobile, 100 mA | 2 | 36 |
+| Dental X-ray | 2 | 115 |
+| CT scanner, 64 slices | 4 | 7 |
+| C-arm | 4 | 6 |
+| Ultrasound | 4 | 31 |
+| Laboratory |
+| Biochemistry analyser, fully automated | 4 | 17 |
+| Haematology analyser | 4 | 18 |
+| Electrolyte analyser | 4 | 13 |
+| Blood gas analyser | 4 | 1 |
+| Centrifuge | 2 | 46 |
+| Microscope | 2 | 74 |
+| Newborn care, dental and eye |
+| Radiant warmer | 4 | 25 |
+| Phototherapy unit | 4 | 23 |
+| Dental chair | 4 | 10 |
+| Slit lamp | 2 | 98 |
+
+The table has 117 lines. For some machines there is none, for example MRI, laparoscope, ETO and plasma steriliser, biosafety cabinet and laboratory refrigerator. For these, use the maker’s manual.
+
+## Why does the maker’s manual come first?
+
+Because even official tables differ. For a ventilator, the NHSRC guideline prints four visits a year. The maintenance policy that the Employees’ State Insurance Corporation (ESIC) made in 2012 for its own hospitals prints two. For a dental X-ray it is the other way round: two and four.
+
+The manual knows your model. If the maker says nothing, the PM form of the national programme for public hospitals uses two visits a year.
+
+Do you want to do less than the maker says? The World Health Organization (WHO) says: do this only when your team knows the machine well, and write it in the machine’s record.
+
+## Take the blank PM plan
+
+One line for each machine, twelve months, one letter for each visit: P for planned, D for done, L for late. The Excel file has a second sheet for the tracker.
+
+[Picture: A filled yearly PM plan of a made-up hospital: eight machines, twelve months, planned and done visits]
+
+- [Blank plan and tracker in Excel (Excel file, 33 KB)](https://equipseva.com/files/medical-equipment-pm-schedule-format.xlsx)
+- [Blank plan and tracker to print (PDF, A4 landscape, 68 KB)](https://equipseva.com/files/medical-equipment-pm-schedule-format.pdf)
+- [Filled sample (PDF, A4 landscape, 128 KB)](https://equipseva.com/files/medical-equipment-pm-schedule-sample.pdf)
+
+## What should a yearly PM plan contain?
+
+| Column | Why it is there |
+| --- | --- |
+| Machine, asset number, department | The engineer must find it, and the ward must free it |
+| Critical, yes or no | These go first when time is short |
+| Visits a year | Without it, nobody can say that a service is late |
+| Where this number comes from: manual, contract or guideline | It answers the first question of a careful reader: why four? |
+| Twelve months, with the planned ones marked | This is the plan |
+| Who does it: own staff or a company | Somebody must be called in time |
+| End of the warranty, AMC or CMC | A visit planned after the end of the contract will not come |
+| Calibration due | One stop of the machine for both jobs. Keep it as its own date |
+
+## Why a plan is not enough: the PM tracker
+
+The plan says what should happen. The tracker says what happened. It has one line for each planned visit: planned month, date done, done by, number of the signed report, result, the reason if it was not done, and the next due month.
+
+Three rules keep it useful.
+
+- Decide how to go on after a late visit. With four visits a year, a May visit done on 4 June is followed by one in August if you count from the plan, or in September if you count from the visit. WHO’s sample policy counts from the plan. Choose one rule and write it on the plan.
+- Write down why a visit was not done. On a patient, part missing, not found: each needs a different answer.
+- A fault that is found during service becomes a breakdown. Open a line for it in the [breakdown register](https://equipseva.com/guides/breakdown-register-downtime/).
+
+PM done in % = visits done, divided by visits planned, times 100.
+
+In our sample, 13 visits were planned until 30 June. 12 were done by then: 92.3 %. 11 were done in the planned month: 84.6 %. Say which of the two you show.
+
+## PM and calibration: what is the difference?
+
+PM is care at planned times: cleaning, checking and changing worn parts, so that the machine fails less often. Calibration compares what the machine shows or gives with a known standard, so that you can trust the number.
+
+The heading of the NHSRC table names both, with one number of visits. It does not say which visit includes calibration. So keep two dates for each machine that measures or gives a dose.
+
+## What does the AMC or CMC say?
+
+In an AMC you pay for the service, and spare parts are usually billed on top. A CMC usually includes some or all parts. Read the list of parts in your own contract, because the name alone does not decide it.
+
+Look also for the number of PM visits a year. If the contract promises two and your plan says four, somebody has to do the other two.
+
+## What does NABH ask about planned maintenance?
+
+In Entry-Level, 2nd edition, it is inside FMS.2.b, a Core element: a written plan, service on time, a tracker, and inspection and calibration at set times. In full accreditation it is FMS.5.c for more than 50 beds and FMS.3.c for up to 50 beds, both Core.
+
+In the parts that we read, NABH does not print how many visits each machine needs. Your plan has to say it, and why. We found no blank PM tracker among NABH’s free samples. [What NABH asks, element by element](https://equipseva.com/guides/nabh-medical-equipment/).
+
+## Mistakes that make a PM plan useless
+
+- A copied table, and nobody opened the manual.
+- All visits in one month. Spread them over the year, department by department.
+- Machines that are not in use are left out. The guideline asks for service of all machines, in use or not.
+- Nobody asks the ward for a free day. The engineer comes, and the machine is on a patient.
+- “PM done” is read as “calibrated”. They are two jobs with two papers.
+- “Serviced, OK” and nothing else. It shows a visit, not the work.
+
+## What EquipSeva Desk does with your plan
+
+You set how often each machine needs service. Desk counts the next date from the day of the last visit, shows all dates in one calendar and reminds you 60, 30 and 7 days before.
+
+One vendor visit for many machines is one entry. The yearly plan on paper stays your own work.
+
+[Service, calibration and contract dates](https://equipseva.com/service-calibration-amc-reminders/)
+
+[Picture: The calendar of EquipSeva Desk with sample data: what is due in the next 7 days and in the next 30 days]
+
+Sample data
+
+## Sources
+
+- [NHSRC, Guidelines on Equipment Maintenance, Calibration and Testing (PDF)](https://nhsrcindia.org/sites/default/files/2026-07/Guidelines%20on%20Equipment%20Maintenance%2C%20Calibration%20and%20Testing%20(1).pdf): the table is Annexure A, printed pages 17 to 19. Written for public hospitals
+- [Ministry of Health, technical guidance for the maintenance programme (PDF)](https://nhsrcindia.org/sites/default/files/2021-05/BEMMP%20_0.pdf): PM form on the printed page 38. Written for public hospitals
+- [WHO, Medical equipment maintenance programme overview, 2011](https://iris.who.int/handle/10665/44587): changing an interval, late service, share done
+- [ESIC, Medical Equipment Maintenance Policy, 2012 (PDF)](https://qps.nhsrcindia.org/sites/default/files/2022-01/Medical%20Equipment%20Maintenance%20Policy-ESIC%202012.pdf): table on the printed pages 9 to 12. Written for ESIC hospitals
+
+EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
+
+## More guides
+
+### What NABH asks about medical equipment
+
+Entry-Level and full accreditation in plain words, element by element.
+
+### Equipment history card
+
+What to write, a filled sample, and a blank format in Excel and PDF.
+
+### Breakdown register and downtime
+
+The columns, how to count the hours, and a blank format in Excel and PDF.
+
+## Put the next dates in one calendar.
+
+Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

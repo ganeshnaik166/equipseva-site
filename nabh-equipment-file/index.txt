@@ -1,0 +1,93 @@
+NABH Equipment File from Your Records | EquipSeva Desk
+Address: https://equipseva.com/nabh-equipment-file/
+Updated: 2026-12-24
+
+# The equipment file for your NABH assessment, from your own records.
+
+EquipSeva Desk makes six equipment reports for your NABH file from the records you keep in it, for Entry-Level certification or full accreditation. EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
+
+- 6 reports each in PDF and in Excel
+- 3 of them in Word too
+- 10 machines checked on the floor before you sign
+- 24 h to 30 days how long a link for an assessor works
+
+## Six reports from the same records
+
+In NABH’s books, medical equipment is in the chapter on facility management and safety (FMS). These reports show your records for it.
+
+| Report | What is in it | Files |
+| --- | --- | --- |
+| Equipment register | Every machine with its details, status, cover and dates | PDF, Excel, Word |
+| PM and calibration status | What was done, what is due and what is overdue, by department | PDF, Excel |
+| Equipment history cards | One card for each machine: visits, calibrations, breakdowns, contract and changes | PDF, Excel, Word |
+| Breakdown and downtime | Every breakdown in a period, with the hours down | PDF, Excel |
+| Contracts and cover | Warranty, AMC and CMC, machines without cover, and cover that ends soon | PDF, Excel |
+| Quality indicators | Service on time, calibration on time, downtime of critical machines and repeat breakdowns | PDF, Excel, Word |
+
+[What NABH asks about medical equipment, element by element](https://equipseva.com/guides/nabh-medical-equipment/)
+
+## Check ten, then sign
+
+Desk proposes ten machines, the critical ones first. Your coordinator can swap any of them, checks them on the floor and signs. The administrator accepts.
+
+Every report carries its own number, its version and the date of the last update.
+
+[Picture: The check of ten sample machines before the register is signed, in EquipSeva Desk]
+
+Sample data
+
+## Show it to an assessor or a consultant
+
+An assessor can get a link to three files: the register, the PM and calibration status and the quality indicators. It works for 24 hours, 7 days or 30 days, and you can stop it at any time. A passcode can be added. The files are a copy from the day you make the link, without people’s names or prices.
+
+Your NABH consultant can read the equipment records in Desk until a date the owner picks, up to six months ahead. The consultant never sees prices.
+
+[Picture: The page that an outside reader of a sample hospital sees in EquipSeva Desk: read-only, with the day the link ends]
+
+Sample data
+
+## Daily checks, training and the on-call list
+
+Short check lists for critical machines, once a day or each shift, on a phone or on paper.
+
+The training register shows who was trained on which type of machine, when and by whom. The on-call list shows who answers now.
+
+[Picture: The daily checks of critical machines in a sample hospital, in EquipSeva Desk]
+
+Sample data
+
+## What must the hospital still prepare?
+
+- Your SOPs and written rules, for example for replacing and disposing of a machine and for recall notices.
+- Your yearly PM plan. Here is a [blank PM plan](https://equipseva.com/guides/medical-equipment-pm-schedule/), free to use.
+- Your plans for power, water, lifts and fire safety, with the records of fire drills and water tests.
+
+Desk does not hold these. No software can do this part for you.
+
+## Questions about NABH
+
+### Is EquipSeva Desk certified or approved by NABH?
+
+No. EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
+
+### Will the file get us NABH accreditation or Entry-Level certification?
+
+No software can promise that. NABH looks at the whole hospital, not only at the machines. EquipSeva Desk makes six equipment reports for your file from your own records, and your coordinator checks and signs. Your SOPs, your written rules and your yearly PM plan are still your own work.
+
+### Is an electronic complaint log accepted?
+
+For NABH Entry-Level, 2nd edition, yes. NABH’s guidebook says that the complaint log may be on paper or electronic.
+
+### Which equipment records do NABH’s books ask about?
+
+The list of machines, planned maintenance, calibration, critical machines and their downtime, the complaint log and the training of the people who use the machines. EquipSeva Desk keeps records for all of these. Our [NABH guide](https://equipseva.com/guides/nabh-medical-equipment/) shows which book asks for what.
+
+### Can we enter visits from before we started with Desk?
+
+Yes. Enter each visit with its real date and attach the signed report. The history card then shows it.
+
+The day it leaves. Its record stays. (Who sees your records, and how you take them out)
+
+## See the six reports on a call.
+
+Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

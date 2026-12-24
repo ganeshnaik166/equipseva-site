@@ -10,7 +10,7 @@ redirect_from:
 # Privacy Policy: EquipSeva
 
 **Effective:** 2026-12-14
-**Last updated:** 2026-12-14
+**Last updated:** 2026-12-24
 
 EquipSeva ("we", "us", "our") repairs and services hospital and clinic equipment across Telangana, and arranges spare parts and annual maintenance contracts (AMC). This policy explains what personal data we collect, why we collect it, who we share it with, how long we keep it, and the rights you have under the Digital Personal Data Protection Act, 2023 ("DPDP Act").
 
@@ -40,7 +40,6 @@ We will respond to grievances within 30 days.
 
 - The website does not use cookies, analytics, advertising or tracking scripts. Apart from the password reset page of the former Android app, it has no forms that collect your details.
 - The website is hosted on GitHub Pages and delivered through Cloudflare. Like any website, these providers process technical data such as your IP address, your browser type and the pages you request, to deliver the pages and to protect the site from attacks. Cloudflare may show us summary statistics, such as the number of visits.
-- The home page loads a font from Google Fonts, so when you open the home page your browser sends your IP address and browser details to Google.
 - The call and WhatsApp buttons open your phone or WhatsApp. We receive nothing until you call us or send a message.
 
 #### When you call us, send a WhatsApp message or email us

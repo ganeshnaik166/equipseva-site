@@ -1,8 +1,7 @@
 title: EquipSeva
-description: Medical equipment repair, service and spare parts across Telangana. Call or WhatsApp +91 77319 28581.
+description: Equipment management software for private hospitals and nursing homes in India.
 url: "https://equipseva.com"
-theme: jekyll-theme-minimal
-remote_theme: pages-themes/minimal@v0.2.0
+theme: null
 plugins:
   - jekyll-remote-theme
   - jekyll-relative-links
@@ -39,3 +38,23 @@ defaults:
       path: ""
     values:
       layout: default
+  - scope:
+      path: "launch/PRIVACY_POLICY.md"
+    values:
+      description: "What personal data our website and our repair service collect, why, who gets it, how long we keep it, and how to have it corrected or erased."
+  - scope:
+      path: "launch/TERMS_OF_SERVICE.md"
+    values:
+      description: "The terms for equipseva.com, and for repair, spare parts and AMC from EquipSeva."
+  - scope:
+      path: "launch/REFUND_POLICY.md"
+    values:
+      description: "How cancellations and refunds work for repair, spare parts and AMC, and how to ask for one."
+  - scope:
+      path: "launch/OPEN_SOURCE_LICENSES.md"
+    values:
+      description: "The open source software in the former EquipSeva phone app, with its licences."
+  - scope:
+      path: "launch/DELETE_ACCOUNT.md"
+    values:
+      description: "How to delete an account of the former EquipSeva phone app, and what is erased."

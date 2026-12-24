@@ -1,0 +1,93 @@
+Who Sees Your Equipment Records | EquipSeva Desk
+Address: https://equipseva.com/your-records/
+Updated: 2026-12-24
+
+# Your records stay yours.
+
+Machines leave the hospital. Their records should not. In EquipSeva Desk the owner decides who sees what, every change has a name and a time, and the owner can take everything out without asking us.
+
+- 3 roles owner, editor and viewer
+- 0 fields for the name or the number of a patient
+- 15 minutes how long a sign-in link works
+- 48 hours an export waits for you to download it
+
+## Who can do what?
+
+People join by invitation only. The owner picks a role for each person.
+
+| Person | What this person can do | Sees prices |
+| --- | --- | --- |
+| Owner, for example the owner-doctor or the administrator | Everything: invites people, decides who sees prices, accepts the register and takes all records out | Yes |
+| Editor | Adds and changes machines, visits, contracts, breakdowns and papers. Can send the link for an outside reader, unless the owner keeps this to owners | Only if the owner allows it |
+| Viewer | Reads every machine, makes reports and can download the register. Can record daily checks if the owner allows it, and changes nothing else | Only if the owner allows it |
+| Ward staff without an account | Scans a label, sees the name and the status of that one machine, and reports a problem | No |
+| Outside reader, such as an assessor | Opens up to three reports with a link that ends after 24 hours, 7 days or 30 days | No |
+| NABH consultant | Reads the equipment records until a date the owner picks | No |
+
+Bills, contracts and service reports often show prices. Only a person who sees prices can open them.
+
+## Who changed what, and when?
+
+Every change that your team makes has a name and a time. The page of the machine shows who changed what. The owner can read the full list, with old and new values.
+
+Your team can withdraw a wrong visit, calibration, breakdown, contract or licence, with a reason. It leaves the lists and the reports, and it stays on record.
+
+[Picture: The list of changes in EquipSeva Desk with sample data: who did what, and when]
+
+Sample data
+
+## Can we take our records with us?
+
+Yes. The owner asks for an export in Desk and downloads it: records, photos, papers and reports. You do not have to ask us, and you do not have to give a reason.
+
+Owners, editors and viewers can also download the register in Excel or CSV.
+
+[Picture: The page of EquipSeva Desk where the owner takes out all records of a sample hospital]
+
+Sample data
+
+## How do people sign in?
+
+With a link in an email. The link works for 15 minutes. There is no password to remember, to share or to lose.
+
+On a shared ward phone, signing out removes what Desk kept on that phone, even entries that were not sent yet.
+
+[Picture: The people of a sample hospital in EquipSeva Desk with their roles, and who sees prices]
+
+Sample data
+
+### Records of machines, not of patients
+
+Desk has no field for the name or the number of a patient. The form for the ward asks people not to write anything about patients.
+
+### When EquipSeva helps you
+
+Every owner is told by email when our team gets access to your hospital in Desk. When our team signs in as usual later, Desk sends no email, but our changes carry a mark. The person who runs our database and its copies can also reach the data directly. Desk sends no notice about that.
+
+### When a machine leaves
+
+Mark it as condemned. It leaves the daily lists. Its history, its papers and its history card stay.
+
+## Questions about your records
+
+### Where are our records kept?
+
+The database and the files of EquipSeva Desk are in a data centre in Mumbai.
+
+### How can we test the export before we sign?
+
+Ask us in the demo to take the register of the sample hospital out in Excel, and to show you the page where the owner takes out everything.
+
+### Can one person see only one department?
+
+No. A person who can read sees every machine of the hospital. Prices are separate: the owner decides who sees them.
+
+### Can a wrong entry be hidden?
+
+A visit, calibration, breakdown, contract or licence: no. It is withdrawn with a reason and stays on record. A photo or a paper that is removed is deleted. The list of changes shows who removed it.
+
+Back to the day it arrives. (The equipment register)
+
+## Ask us on a call who can see what.
+
+Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

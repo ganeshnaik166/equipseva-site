@@ -1,0 +1,119 @@
+Hospital Equipment Register Software | EquipSeva Desk
+Address: https://equipseva.com/hospital-equipment-register/
+Updated: 2026-12-24
+
+# One register for every machine in your hospital.
+
+A hospital equipment register lists every machine with its make, model, serial number, place, status and dates. In EquipSeva Desk each machine has its own record, so its photos, papers and history stay with it.
+
+- 2,000 machines from one Excel file
+- 7 days to remove a wrong import
+- 2 to 200 machines of one model in one entry
+- 6 photos for each machine, for example its nameplate
+
+## What should a hospital equipment register contain?
+
+Start with the machine’s name, asset code, make, model and serial number. Add its department, its status, the install date, the end of the warranty or the contract, and the last and next dates for service and calibration.
+
+Only the name is needed to save a machine. Fill in the rest as you find it.
+
+Some hospitals call this list the asset register. Keep all your biomedical equipment in it, from the ventilator to the syringe pump.
+
+[Picture: The top of a sample autoclave’s record in EquipSeva Desk: asset code, name, make, model and status]
+
+Sample data
+
+### What it is
+
+Name, type, make, model, serial number, your hospital’s own asset code, and up to six photos.
+
+### Where it stands
+
+Department and place, critical or not, and its status: working, working with issues, out of service or condemned.
+
+### What covers it
+
+Install date, bill and warranty, and the AMC or CMC with the company that must come.
+
+### What was done, what is due
+
+Service (PM), calibrations, breakdowns and papers, with the next dates.
+
+## Start from your Excel
+
+1. Choose your file. An .xlsx or CSV file with up to 2,000 machines, with your own codes.
+2. Match your columns once. Your column names can stay as they are.
+3. Check the preview. Desk shows you what it cannot read and keeps it in the notes. A price that it cannot read stays empty.
+4. Save. If it is wrong, remove the new machines within seven days.
+
+The Excel brings in the machines, with their last and next service and calibration dates. Old visits, contracts, papers and the company of each warranty are added in Desk after that. Save an old .xls file as .xlsx first.
+
+[Picture: The preview of an Excel import in EquipSeva Desk with a sample list: what is new and what will change, before anything is saved]
+
+Sample data
+
+## Twenty of the same pump?
+
+Add them in one entry, 2 to 200 at a time. Each pump gets its own record. Fill in the serial numbers after that.
+
+For common machines, pick one from the built-in list and check what it fills in.
+
+[Picture: Adding many machines of one model in EquipSeva Desk with sample data]
+
+Sample data
+
+## The papers stay with the machine
+
+Certificates, service reports, bills and contracts are on the page of their machine. So is its history: services, calibrations and breakdowns, each with its date.
+
+Got a report by email? Forward it from the email address you sign in with, then attach it to the right machine.
+
+[See a filled equipment history card](https://equipseva.com/guides/equipment-history-card/)
+
+[Picture: The history of a sample autoclave in EquipSeva Desk: each service and calibration with its date and the person who recorded it]
+
+Sample data
+
+### Prices for the right people only
+
+Only the people the owner chooses see prices and can open bills, contracts and service reports.
+
+### Find any machine
+
+Search by its name, asset code, make, model or serial number.
+
+### Is the list right?
+
+Before you sign the register, Desk proposes ten machines. Find each one in the hospital and compare it with the list.
+
+### Take it out any time
+
+Download the register in Excel or CSV, in your own columns if you like.
+
+## Questions about the register
+
+### Do we have to type everything on day one?
+
+No. Only the name of the machine is needed to save it. Bring in your Excel, and fill in the rest as you find it.
+
+### Is EquipSeva Desk hospital asset management software, or a CMMS?
+
+It does the records part of both, for hospital equipment. EquipSeva Desk keeps the inventory of your medical equipment, with service (PM) and calibration dates, breakdowns, contracts and papers. It does not calculate depreciation and does not keep a stock of spare parts. CMMS means computerised maintenance management system.
+
+### Does it show where a machine is right now?
+
+The record shows the department and the place that you wrote down. EquipSeva Desk does not follow machines live.
+
+### Does it connect to our HIS or accounts software?
+
+No. EquipSeva Desk has no connection to other software. You can take your register out in Excel at any time.
+
+### We have two hospitals. Do we need two sign-ins?
+
+No. One sign-in opens all your hospitals. Each hospital keeps its own records and its own people.
+
+Its first service. (Service, calibration and contract dates)
+
+## Start with the list you have.
+
+Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

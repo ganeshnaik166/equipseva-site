@@ -1,0 +1,114 @@
+How a Hospital Starts with EquipSeva Desk
+Address: https://equipseva.com/how-you-start/
+Updated: 2026-12-24
+
+# How your hospital starts with Desk.
+
+There is no sign-up form. You call us and see Desk on a sample hospital first. If you want it for your hospital, we set it up from the lists you have.
+
+## Four steps
+
+From the first call until your team works in Desk.
+
+First call
+
+### We show you Desk
+
+You see a sample hospital with made-up machines. For this call you need no register and no data.
+
+Then
+
+### You share your lists
+
+Send what you have: Excel registers, bills, contracts and photos of nameplates.
+
+Then
+
+### We set up your hospital
+
+We bring in the machine list from your Excel, add the contracts and papers you send, and get the labels ready to print.
+
+From that day
+
+### Your team works in Desk
+
+The ward scans a label to report a fault. The in-charge plans the service. Reminders come before each date.
+
+## What we need from you
+
+Bring what you have. Nothing has to be perfect, and nothing about a patient is needed.
+
+- Your machine list, in Excel or on paper
+- The AMC and CMC contracts that run now, and the last service reports
+- The bills of machines that are under warranty
+- A photo of the nameplate, where the serial number is missing
+- The licences of X-ray, CT and ultrasound machines, with their end dates
+- The email address of each person who will work in Desk
+
+[How your Excel comes into Desk](https://equipseva.com/hospital-equipment-register/)
+
+[Picture: The preview of an Excel import in EquipSeva Desk with a sample list: what is new and what will change, before anything is saved]
+
+Sample data
+
+## Who does what in your hospital?
+
+Each person has a small part. The ward needs no account to report a fault.
+
+| Person | In the first days | After that |
+| --- | --- | --- |
+| Ward staff | Learn to scan the label | Report what is wrong, and tell the in-charge when the machine works again |
+| Biomedical in-charge | Check the list with us and put the labels on the machines | Keep service, calibration and breakdowns up to date |
+| Quality coordinator | Check ten machines on the floor and sign the register | Take the reports for the NABH file |
+| Administrator | Accept the register and give us the contracts | Watch renewals, and machines without a warranty or contract |
+| Owner | Invite the people and decide who sees prices | Read the monthly brief |
+
+## What does it cost?
+
+The price depends on the number of beds. Tell us how many you have, and we send you a quote.
+
+## What else do we have to buy?
+
+Label sheets for an ordinary printer, or a label printer. Your staff use the phones and computers that they have. They need a browser and a connection.
+
+## Which department first?
+
+Start with the machines you cannot do without: for example ventilators, monitors, the anaesthesia machine, X-ray and the laboratory. Then go department by department.
+
+## Five things to ask us in the demo
+
+Any software looks good in a presentation. Ask us to show these, in the sample hospital, while you watch.
+
+1. The full record of one machine: its papers, its contract and its history.
+2. A report from the ward, sent from a phone.
+3. One vendor visit written down for many machines at once.
+4. The list of machines without a warranty and without a contract.
+5. One report as PDF and as Excel, and the page where the owner takes everything out.
+
+## Questions about the start
+
+### How long does the setup take?
+
+That depends on your lists. We tell you after we have seen them. Only the name of a machine is needed to save it, so your team can start before every detail is filled in.
+
+### Must we stop our paper register?
+
+No. Keep it as long as you want. When everything is in Desk, your team decides whether to go on with the paper.
+
+### Can we start with one department?
+
+Yes. Begin with the ICU or the operation theatre, for example, and add the other departments later.
+
+### Do we have to install anything?
+
+No. EquipSeva Desk opens in a web browser on a computer or a phone. You can put it on the home screen of a phone.
+
+### What if we want to stop?
+
+Before you stop, the owner can take out everything, without asking us: records, photos, papers and reports. [How that works](https://equipseva.com/your-records/).
+
+## Start with one call.
+
+Tell us your hospital’s name, the number of beds and about how many machines you have.
+
+Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

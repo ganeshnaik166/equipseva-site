@@ -1,0 +1,189 @@
+Hospital Breakdown Register: Format and Downtime
+Address: https://equipseva.com/guides/breakdown-register-downtime/
+Updated: 2026-12-24
+
+# Breakdown register: the columns, and how to count downtime.
+
+Write down four times: when the ward reported the breakdown, when the job was given, when the work was done, and when the ward confirmed that the machine works. In NABH Entry-Level, downtime runs from the complaint until the ward confirms.
+
+The formats are free, and we do not ask for your name or number. Checked against public guidelines on 23 December 2026.
+
+## Four times make a breakdown register
+
+A made-up example: a monitor in the ICU goes black on 12 March 2026.
+
+12 March, 09:10
+
+### 1. Reported
+
+The ward says: “Screen goes black.” The downtime starts.
+
+12 March, 09:25
+
+### 2. Given
+
+Somebody gets the job, by name.
+
+13 March, 10:20
+
+### 3. Done
+
+The power board is changed.
+
+13 March, 11:10
+
+### 4. Confirmed
+
+The ward says that it works. The downtime ends.
+
+From 12 March, 09:10 to 13 March, 11:10 is 26 hours.
+
+If you stop at “done”, you get 25 hours and 10 minutes. The missing 50 minutes are the wait until the ward could check the machine.
+
+## Take the blank format
+
+The Excel file counts the hours for you. Write the date and the time of each step in one cell, with the 24-hour clock.
+
+[Picture: A blank breakdown register on one A4 sheet, with the four times and the hours down]
+
+- [Blank format in Excel (Excel file, 23 KB)](https://equipseva.com/files/breakdown-register-format.xlsx)
+- [Blank format to print (PDF, A4 landscape, 31 KB)](https://equipseva.com/files/breakdown-register-format.pdf)
+- [Filled sample (PDF, A4 landscape, 56 KB)](https://equipseva.com/files/breakdown-register-sample.pdf)
+
+## The columns, and why each one is there
+
+| Column | Why it is there |
+| --- | --- |
+| Number | It joins this line to the service report and to the history card |
+| Machine and asset number | “Monitor, ICU” is not enough when there are eight |
+| Ward or department | Who waits, and who confirms |
+| 1. Reported: date, time, by whom | The start of the downtime, and a person to ask |
+| Problem, in the ward’s words | The cause comes later, from the engineer |
+| Critical? Standby used? | Critical machines go first. The standby shows how patients were served |
+| 2. Given to: name, date, time | It shows where the time was lost: with us or with the company |
+| 3. Work done: date, time | The end of the engineer’s work, with the test after the repair |
+| What was done, parts, report number | It goes to the history card of the machine |
+| 4. Ward confirms: date, time, name, sign | The end of the downtime |
+| Hours down | Time 4 minus time 1 |
+
+A bigger hospital can add three more times: company called, engineer arrived, waiting for a part.
+
+No names and no numbers of patients. The register is about machines.
+
+## How do you calculate equipment downtime?
+
+Downtime = the time when the ward confirmed, minus the time when the ward reported.
+
+Nights, Sundays and holidays count, because patients need the machine then too. So does the wait for a part.
+
+The same monitor breaks down again on 24 March at 16:30 and works again on 25 March at 10:00. That is 17.5 hours. In March the monitor was down for 26 + 17.5 = 43.5 hours.
+
+## How do you calculate uptime?
+
+Uptime in % = (all hours in the period, minus the hours down), divided by all hours in the period, times 100.
+
+March has 31 days of 24 hours: 744 hours. 744 minus 43.5 is 700.5 hours. 700.5 divided by 744 is 94.15 %.
+
+The same month gives other figures when somebody counts in another way. So write under every figure how it was counted.
+
+The same two breakdowns in March, counted in four ways
+
+| Way of counting | The sum | Uptime |
+| --- | --- | --- |
+| All hours, breakdowns only. This is what we advise | 43.5 of 744 hours down | 94.15 % |
+| The same, with 3 hours of planned service counted as down | 46.5 of 744 hours down | 93.75 % |
+| Only Monday to Saturday, 9 to 17 | 11.5 of 208 hours down | 94.47 % |
+| Whole days on which the machine was down | 4 of 31 days | 87.1 % |
+
+## What counts, and what does not?
+
+**A standby machine was used**
+
+The broken machine is still down. Write the standby beside the hours. Do not subtract it.
+
+**Planned service**
+
+Keep it on the history card with its own hours, not in the breakdown register. A breakdown starts with a complaint. Planned service has none.
+
+**“Done”, but the ward says that it does not work**
+
+The line stays open. No new line and no new start.
+
+**The breakdown runs over the end of a month**
+
+Split it at midnight. From 30 March, 20:00 to 2 April, 08:00 is 60 hours: 28 in March and 32 in April.
+
+**The machine works in part**
+
+Decide once if this counts as down, and write the rule on the first page of the register.
+
+## What does NABH ask?
+
+Entry-Level, 2nd edition, FMS.2.b, a Core element: a complaint log on paper or electronic, with the time of the complaint, of giving the job and of finishing it. The department that uses the machine confirms. Downtime runs from the complaint until this confirmation.
+
+Full accreditation: follow the downtime of critical equipment from the report until it is put right. This is FMS.5.h in the 6th edition for more than 50 beds, and FMS.3.g in the SHCO standards for up to 50 beds.
+
+With all four times in one register you can answer both. The pages that we read name no limit in hours and no uptime in per cent.
+
+NABH has a free sample, “Complaint Register”. It has no column for the time when the job was given, and none for the time of the ward’s confirmation. If you use it for machines, add these two, the asset number and the hours down.
+
+[What NABH asks about medical equipment, element by element](https://equipseva.com/guides/nabh-medical-equipment/)
+
+## Other figures from the same register
+
+| Figure | How to count it |
+| --- | --- |
+| Response time | From the report until the repair starts |
+| Repair time | From the start until the end of the repair. The average is often called MTTR |
+| Working time between two breakdowns | Hours up divided by the number of breakdowns. The average is often called MTBF |
+| Repeat breakdowns | How often the same machine failed in a period |
+
+The first two need one more time in the register: when the repair started. Average repair time and average downtime are two different figures. Downtime also holds the waiting. Name the one that you show.
+
+## Mistakes that make a register useless
+
+- Only dates, no clock times. From 12 to 13 March can be one day or two. In our example it was 26 hours.
+- The engineer closes the job alone. The ward has to confirm, with the time.
+- Times filled in later from memory. Then every job starts at 10:00.
+- Critical machines are not marked. Nobody can show their downtime alone.
+- The cause is not written down. Nobody can prevent the next breakdown.
+
+## How EquipSeva Desk keeps the register
+
+The ward scans the label on the machine, and the first time is on record. Your team writes down the other steps, each with its time.
+
+Desk counts the hours from the report until the ward confirms, nights and Sundays too. You get the breakdown report in PDF and Excel.
+
+[QR labels and breakdowns](https://equipseva.com/qr-labels-breakdown-reports/)
+
+[Picture: A sample breakdown of an autoclave in EquipSeva Desk: five steps with their times, 26 hours from the report until the ward confirmed]
+
+Sample data
+
+## Sources
+
+- [NABH, Entry-Level guidebook, 2nd edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/11/18095913/Guidebook-to-NABH-Certification-Standards-for-Entry-Level-Hospital-2nd-Edition-1.pdf#page=138): complaint log and downtime on the printed page 127
+- [NABH, hospital standards, 6th edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/07/13111206/NABH-Hospital-Accreditation-Standard-6th-Edition-January-2025.pdf#page=156): FMS.5.h on the printed page 145
+- [NABH, sample Complaint Register (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/08/11175752/Complaint-Register.pdf)
+- [NHSRC, Guidelines on Equipment Maintenance, Calibration and Testing (PDF)](https://nhsrcindia.org/sites/default/files/2026-07/Guidelines%20on%20Equipment%20Maintenance%2C%20Calibration%20and%20Testing%20(1).pdf). Written for public hospitals
+- [WHO, Medical equipment maintenance programme overview, 2011](https://iris.who.int/handle/10665/44587): response time, repair time and time between failures
+
+EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
+
+## More guides
+
+### What NABH asks about medical equipment
+
+Entry-Level and full accreditation in plain words, element by element.
+
+### Equipment history card
+
+What to write, a filled sample, and a blank format in Excel and PDF.
+
+### Medical equipment PM schedule
+
+How often to service each machine, and a blank yearly plan in Excel and PDF.
+
+## Let the scan record the time of the report.
+
+Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

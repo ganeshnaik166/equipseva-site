@@ -1,0 +1,140 @@
+Medical Equipment Maintenance Software | EquipSeva Desk
+Address: https://equipseva.com/service-calibration-amc-reminders/
+Updated: 2026-12-24
+
+# Every service, calibration and contract date, before it passes.
+
+EquipSeva Desk is medical equipment maintenance software for hospitals. Service (PM), calibration, AMC, CMC, licence and warranty dates are in one calendar, with reminders before each date. Your own engineer or your vendor does the work.
+
+- 60, 30, 7 days before a date, a reminder in Desk
+- 200 machines in one entry after one vendor visit
+- 1 reminder email a day at most, when a date is near
+- The 1st of each month, a short brief for the owner
+
+## When does Desk remind you?
+
+Once a day, at about 8 in the morning. The owner and everyone who can edit see it in Desk.
+
+60 days before
+
+### In Desk
+
+The first reminder, with the machine and the date.
+
+30 days before
+
+### In Desk again
+
+For contracts, licences and warranties an email comes too.
+
+7 days before
+
+### In Desk and by email
+
+For every kind of date.
+
+On the day
+
+### It is due
+
+In Desk and by email.
+
+After the day
+
+### Every week
+
+As long as the work or the renewal is overdue. The first weekly reminder comes by email too.
+
+After a warranty has ended, no more reminders come. For a contract that nobody renewed, the reminders stop 180 days after its end. Desk does not send WhatsApp or SMS messages.
+
+## One calendar for every date
+
+Planned service, also called preventive maintenance (PM or PPM), has its own date for each machine. Calibration, contracts, licences and warranties have their own dates too.
+
+Your biomedical engineer sees in one place what is due and what is overdue.
+
+[Picture: The calendar of EquipSeva Desk with sample data: what is due in the next 7 days and in the next 30 days]
+
+Sample data
+
+## One vendor visit, one entry
+
+The vendor comes once, so you write it once. Mark service done for up to 200 machines in one go, then attach the report that the engineer signed. For this, write once in Desk how often each machine needs service.
+
+A visit is marked “Engineer-verified” only with that signed report, or when your own engineer signs the visit in Desk. Everything else says “Entered by the hospital”.
+
+Parts that were changed and the results of electrical safety tests stay with the visit.
+
+[Picture: Service done for many machines in one entry of EquipSeva Desk, with sample data]
+
+Sample data
+
+## Which machines have no warranty, AMC or CMC?
+
+Desk lists them. It also lists every warranty and contract that ends in the next 60 days.
+
+This is your AMC register: write each AMC or CMC once, with its dates and the machines it covers. A contract can have its own “Renew by” date, and the reminders come before that day.
+
+[Picture: Sample machines without a warranty and without a contract, listed in EquipSeva Desk]
+
+Sample data
+
+## Did the vendor come in time?
+
+Write down the hours that the contract promises: until the vendor answers, and until the machine works.
+
+You send the request yourself: by phone, WhatsApp or email. Note when you sent it and when the vendor answered. Desk shows the real hours beside the promise, nights and Sundays too.
+
+[Picture: The promised hours of a sample contract beside the real hours, in EquipSeva Desk]
+
+Sample data
+
+## Licences beside the machines
+
+The AERB licence of the X-ray and the CT, the PCPNDT registration of the ultrasound, the biomedical waste authorisation, fire NOC, lift licence and boiler certificate: each with a date to renew by.
+
+Desk keeps the number, the issuer and the dates. It does not apply for a licence and gives no legal advice.
+
+[Picture: Licences and registrations of a sample hospital with their dates to renew by, in EquipSeva Desk]
+
+Sample data
+
+## Calibration
+
+Date, laboratory, certificate, NABL number and next due date for each machine. If a calibration fails, the machine stays due until it passes.
+
+## How often does a machine need service?
+
+Desk does not decide that. It offers a starting point. You confirm it with the maker’s manual and your own engineer. [See the government’s public table](https://equipseva.com/guides/medical-equipment-pm-schedule/).
+
+## The owner’s brief
+
+On the 1st of each month the owner gets one short email: work done, what is overdue, open breakdowns and the hours machines were down.
+
+## Questions about dates
+
+### What is the difference between PM and calibration?
+
+Service (PM) is planned care, so that a machine fails less often. Calibration compares what the machine shows with a known standard. They are two dates, and EquipSeva Desk keeps both.
+
+### What is the difference between AMC and CMC?
+
+In an AMC you usually pay for spare parts separately. A CMC usually includes some or all parts. Read the list of parts in your own contract, because the name alone does not decide it.
+
+### When should we start to renew a contract?
+
+The government’s guideline for public hospitals says to start three months before the old contract ends. In EquipSeva Desk you can set a “Renew by” date for each contract, and the reminders come 60, 30 and 7 days before that date.
+
+### Must the calibration laboratory have NABL accreditation?
+
+The equipment parts of the NABH standards that we read ask for calibration at set times; they do not name NABL. NABL accreditation is voluntary for a laboratory and shows that its skill was checked. EquipSeva Desk has a field for the NABL number on the certificate.
+
+### Who gets the reminders?
+
+The owner and the people who can edit. They also get a weekly summary by email. People who can only read can switch it on.
+
+One morning it stops. (QR labels and breakdowns)
+
+## Put your next dates in one place.
+
+Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

@@ -1,0 +1,132 @@
+NABH Equipment Checklist: Entry-Level and 6th Edition
+Address: https://equipseva.com/guides/nabh-medical-equipment/
+Updated: 2026-12-24
+
+# What does NABH ask about medical equipment?
+
+In NABH Entry-Level certification, 2nd edition, most questions about medical equipment are in one Core element, FMS.2.b. In full accreditation they are in FMS.5.a to FMS.5.h for hospitals with more than 50 beds, and in FMS.3.a to FMS.3.g for hospitals with up to 50 beds.
+
+Checked in NABH’s own files on 23 December 2026. EquipSeva is independent and not part of NABH.
+
+## Which book is yours?
+
+NABH has two programmes for hospitals like yours, and three books. In each book, medical equipment is in the chapter on facility management and safety (FMS).
+
+| Your programme | The book | The part on equipment |
+| --- | --- | --- |
+| Entry-Level certification, up to 300 beds | Entry-Level standards, 2nd edition. For applications and renewals since 1 March 2026 | FMS.2.b, one Core element |
+| Full accreditation, more than 50 beds | Hospital standards, 6th edition. For new applications since 1 January 2025 | FMS.5.a to FMS.5.h, eight elements |
+| Full accreditation, up to 50 beds | SHCO standards, 3rd edition, of August 2022. SHCO means small healthcare organisation | FMS.3.a to FMS.3.g, seven elements |
+
+Always write the edition beside the number. FMS.5 is medical equipment in the 6th edition, but fire and other emergencies in the SHCO book.
+
+## The three books side by side
+
+The questions are in our own words. “The record that helps” is our advice. NABH prints no such list, and no record alone can answer for the whole hospital.
+
+| The question | Entry-Level, 2nd edition | More than 50 beds, 6th edition | Up to 50 beds, SHCO 3rd edition | The record that helps |
+| --- | --- | --- | --- | --- |
+| Have a list of all medical equipment | No element of its own. You need the list for all the rest | FMS.5.b, Commitment | FMS.3.b, Commitment | Equipment register |
+| Do planned maintenance, by a written plan | Inside FMS.2.b, Core | FMS.5.c, Core | FMS.3.c, Core | Your written plan, the yearly PM plan and the service reports |
+| Calibrate at set times | Inside FMS.2.b, Core. Laboratory also AAC.5.e, imaging also AAC.6.e, both Excellence | FMS.5.d, Commitment | FMS.3.d, Commitment. Laboratory also AAC.4.h, imaging also AAC.5.i, both Commitment | Calibration dates and certificates |
+| Name the critical machines | Inside FMS.2.b, Core | No element of its own | No element of its own | Register with the critical machines marked |
+| Keep a complaint log | Inside FMS.2.b, Core. On paper or electronic | FMS.5.b speaks of logs in general | FMS.3.b speaks of logs in general | Breakdown register with the ward’s confirmation |
+| Follow the downtime of critical machines | Inside FMS.2.b, Core. From the complaint until the ward confirms | FMS.5.h, Achievement. From the report until it is put right | FMS.3.g, Achievement. From the report until it is put right | Breakdown and downtime report |
+| Train the people who use the machines | Inside FMS.2.b, Core. For a new machine also HRM.2.c, Core | FMS.5.e, Commitment. For a new machine also HRM.4.c, Commitment | FMS.3.e, Commitment | Training register |
+| Replace and dispose by a written rule | No element of its own | FMS.5.f, Commitment | No element for equipment. FMS.2.f, Commitment, is about unused things in general | Your written rule and a condemnation form |
+| Watch for harm from devices, and act on recall notices | No element for equipment. PSQ.1.a, Core, is about patient safety incidents in general | FMS.5.g, Commitment | FMS.3.f, Achievement | Your written rule, and a note of what you did with each notice |
+| Keep the legal papers of imaging machines | AAC.6.a, Core | AAC.8.a, Core | AAC.5.a, Core | Licences and registrations with their end dates |
+
+## Which level counts for a new Entry-Level hospital?
+
+Entry-Level has three levels: Core, Commitment and Excellence. A hospital with up to 50 beds is assessed on the Core elements only in its first cycle. A hospital with 51 beds or more is assessed on Core and Commitment from the start.
+
+Planned maintenance, calibration, the complaint log and downtime are all inside FMS.2.b, and FMS.2.b is Core. So they count from the first day, for every size of hospital.
+
+## Which machines are critical?
+
+The Entry-Level guidebook gives a minimum list: ventilator, X-ray, MRI, cath lab, CT, anaesthesia machine, monitors, laboratory and ultrasound. The list is open. Add what your hospital cannot do without.
+
+The thought behind it: no other machine can take over, and care suffers when this one stops. The public books for full accreditation speak of critical equipment too, but name no machines.
+
+## What must the complaint log show?
+
+For Entry-Level, three times: when the complaint came, when the job was given to somebody, and when the work was done. Then the department that uses the machine confirms that the job is done.
+
+Downtime runs from the complaint until this confirmation. It does not end when the engineer leaves. Paper and electronic logs are both accepted.
+
+[How to keep a breakdown register, with a blank format](https://equipseva.com/guides/breakdown-register-downtime/)
+
+## What does software hold, and what stays your own work?
+
+The table uses the elements for full accreditation. EquipSeva Desk holds records. It does not write your rules for you.
+
+| Point | EquipSeva Desk holds | Still your own work |
+| --- | --- | --- |
+| Plan of equipment: FMS.5.a, FMS.3.a | Nothing | The plan |
+| List and logs: FMS.5.b, FMS.3.b | Equipment register and history cards | Keeping them up to date |
+| Maintenance: FMS.5.c, FMS.3.c | Service dates, visits and breakdowns | The written plan and the yearly PM plan |
+| Calibration: FMS.5.d, FMS.3.d | Dates, results and certificates | Choosing the laboratory |
+| Trained people: FMS.5.e, FMS.3.e | Training register | The training itself |
+| Replace and dispose: FMS.5.f | The status “condemned” and the full history | The written rule and the form |
+| Harm and recalls: FMS.5.g, FMS.3.f | Nothing | The written rule, and what you did with each notice |
+| Downtime: FMS.5.h, FMS.3.g | Breakdown and downtime report | What you change after a breakdown |
+
+[See the six equipment reports that Desk makes for your file](https://equipseva.com/nabh-equipment-file/)
+
+## Three things that confuse people
+
+- The numbers on NABH’s samples. Its free sample files for the equipment list and the maintenance plan carry the labels FMS.4.b and FMS.4.c, although they are filled with medical equipment. In the 6th edition, medical equipment is FMS.5.b and FMS.5.c.
+- NABH and NABL. NABH accredits hospitals. NABL accredits laboratories, including those that calibrate. The equipment elements that we read ask for calibration at set times and do not name NABL.
+- Lifts, generators and pumps. They are not medical equipment. In the 6th edition they have their own standard, FMS.4. In Entry-Level it is FMS.2.a. In the SHCO book, FMS.3 is for medical and support equipment together.
+
+## Questions
+
+### Is a hospital with 50 beds under the 6th edition?
+
+No. The 6th edition is for hospitals with more than 50 beds. For full accreditation with up to 50 beds, NABH has the SHCO standards, 3rd edition. Entry-Level certification has one book for small and larger hospitals.
+
+### Does NABH say how often a machine must be serviced?
+
+Not in the parts that we read. NABH asks for a written plan, service on time and a tracker. Your own plan has to say how often, and why. See our guide to the [PM schedule](https://equipseva.com/guides/medical-equipment-pm-schedule/).
+
+### Did the 6th edition bring new questions about medical equipment?
+
+No. NABH’s own list of changes says “no change” for FMS.5.a to FMS.5.h against the 5th edition.
+
+### Can the records be electronic?
+
+Yes, for Entry-Level. The guidebook says that forms and records may be on paper or electronic, and it says the same about the complaint log.
+
+### Do we need RFID?
+
+We found no such demand in the equipment elements that we read. They speak of a list, logs and dates.
+
+## Read it in NABH’s own files
+
+- [All standards, NABH’s own page](https://nabh.co/explore-nabh-standards/)
+- [Entry-Level guidebook, 2nd edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/11/18095913/Guidebook-to-NABH-Certification-Standards-for-Entry-Level-Hospital-2nd-Edition-1.pdf#page=137): FMS.2.b is on the printed pages 126 and 127
+- [Hospital standards, 6th edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/07/13111206/NABH-Hospital-Accreditation-Standard-6th-Edition-January-2025.pdf#page=155): FMS.5 is on the printed pages 144 and 145
+- [SHCO standards, 3rd edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/07/13110738/SHCO-Standards-3rd-Edition.pdf#page=124): FMS.3 is on the printed page 117
+- [Notice: Entry-Level, 2nd edition, from 1 March 2026 (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/02/14132011/Notification-Annexure-to-Implementation-Plan-of-2nd-Edition-NABH-Entry-Level-Certification-Program-Standards-for-Hospitals.pdf)
+- [NABH’s free samples for Entry-Level](https://nabh.co/e-mitra-step-by-step-guide-for-entry-level-certification/). NABH says that they are not compulsory
+
+We read the public books, not the paid guidebook to the 6th edition. If a number here and a number in NABH’s file differ, NABH’s file is right. EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
+
+## More guides
+
+### Equipment history card
+
+What to write, a filled sample, and a blank format in Excel and PDF.
+
+### Breakdown register and downtime
+
+The columns, how to count the hours, and a blank format in Excel and PDF.
+
+### Medical equipment PM schedule
+
+How often to service each machine, and a blank yearly plan in Excel and PDF.
+
+## Make the file from your own records.
+
+Contact EquipSeva: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
