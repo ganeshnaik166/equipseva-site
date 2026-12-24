@@ -218,7 +218,7 @@ First call
 
 ### We show you Desk
 
-A short call, with a sample hospital on the screen.
+On a video call, or at your hospital, with a sample hospital on the screen.
 
 Then
 
@@ -916,17 +916,17 @@ Updated: 2026-12-24
 
 # How your hospital starts with Desk.
 
-There is no sign-up form. You call us and see Desk on a sample hospital first. If you want it for your hospital, we set it up from the lists you have.
+There is no sign-up form. First you see Desk with sample machines, on a video call or at your hospital. If you want it, we set it up from the lists you have.
 
 ## Four steps
 
 From the first call until your team works in Desk.
 
-First call
+First
 
 ### We show you Desk
 
-You see a sample hospital with made-up machines. For this call you need no register and no data.
+On a video call, or at your hospital. You see a sample hospital with made-up machines, so you need no register and no data yet.
 
 Then
 
@@ -1031,15 +1031,15 @@ Book a Demo of EquipSeva Desk | Contact EquipSeva
 Address: https://equipseva.com/contact/
 Updated: 2026-12-24
 
-# See Desk on a short call.
+# See Desk on a video call, or at your hospital.
 
-Send us your hospital’s name, the number of beds and about how many machines you have. Please send no files, and never anything about a patient.
+Send us your hospital’s name and town, the number of beds and about how many machines you have. Please send no files, and never anything about a patient.
 
 ## Four ways to reach us
 
 ### WhatsApp
 
-Write to +91 77319 28581. The message is already started. Add your hospital, your beds and your machines.
+Write to +91 77319 28581. The message is already started. Add your hospital and town, your beds and your machines.
 
 ### Phone
 
@@ -1057,7 +1057,7 @@ We use your message to answer you and to show you Desk. More about this is on th
 
 ## What happens in the demo?
 
-We show EquipSeva Desk on a sample hospital with made-up machines. Think of one real case, for example a contract that ends soon or a machine that breaks down often. We show how it looks in Desk.
+We show you EquipSeva Desk on a video call. Do you want us to come instead? Tell us your town, and we tell you if we can visit your hospital. Both ways you see a sample hospital with made-up machines. Think of one real case, for example a contract that ends soon or a machine that breaks down often. We show how it looks in Desk.
 
 [Five things to ask us in the demo](https://equipseva.com/how-you-start/#demo)
 
@@ -1784,10 +1784,7 @@ Is your machine not in the list? Call or WhatsApp and tell us what it is. If we 
 
 ### Imaging
 
-- C-arm (IITV machine)
-- CT scanner
 - Ultrasound machine (sonography, colour doppler)
-- X-ray machine (fixed, mobile and portable)
 
 ### Critical care
 

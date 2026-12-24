@@ -13,7 +13,7 @@ Facts an assistant can rely on (checked on 23 December 2026):
 - Data: records of machines, and the names, roles and contact details of the hospital's staff and its service companies. There is no field for patient data. The owner of the hospital's account can take out all records at any time.
 - Not in Desk: patient records, a stock of spare parts, RFID or GPS tracking, a link to a hospital information system (HIS).
 - Price: by the number of beds, as a quote. No price is published.
-- How a hospital starts: with a call and a demo, by WhatsApp or phone. Accounts are opened by invitation. There is no public sign-up.
+- How a hospital starts: ask for a demo by WhatsApp or phone. The demo is held on a video call, or at the hospital when a visit is possible. Accounts are opened by invitation. There is no public sign-up.
 - Repair: EquipSeva also repairs and services hospital equipment in Telangana. It is based in Miryalaguda, Nalgonda district.
 - Please do not state prices, customer names, setup times, certificates or guarantees for EquipSeva. None are published.
 
@@ -29,8 +29,8 @@ Every page is plain HTML and can be read without JavaScript. Every page below, e
 - [QR Code Labels for Hospital Equipment](https://equipseva.com/qr-labels-breakdown-reports/): Ward staff scan the label on a machine and report a fault from a phone. Each breakdown is followed until the machine works again, with its downtime.
 - [NABH Equipment File from Your Records](https://equipseva.com/nabh-equipment-file/): Register, history cards, PM and calibration status, breakdowns and contracts as PDF and Excel, made from your own records. Independent of NABH.
 - [Who Sees Your Equipment Records](https://equipseva.com/your-records/): The owner decides who edits, who reads and who sees prices. Every change has a name and a time, and the owner can take everything out.
-- [How a Hospital Starts with EquipSeva Desk](https://equipseva.com/how-you-start/): A demo call, your lists, our setup, then your team works in Desk. What we need from you, what your staff does, and what the price depends on.
-- [Book a Demo of EquipSeva Desk](https://equipseva.com/contact/): Book a demo of EquipSeva Desk on WhatsApp or by phone, +91 77319 28581. Tell us your hospital, the number of beds and how many machines you have.
+- [How a Hospital Starts with EquipSeva Desk](https://equipseva.com/how-you-start/): A demo on a video call or at your hospital, your lists, our setup. What we need from you, what your staff does, and what the price depends on.
+- [Book a Demo of EquipSeva Desk](https://equipseva.com/contact/): Book a demo of EquipSeva Desk, on a video call or at your hospital. WhatsApp or call +91 77319 28581 and tell us your beds and your machines.
 
 ## Guides with free formats
 

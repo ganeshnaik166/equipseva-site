@@ -34,10 +34,7 @@ Is your machine not in the list? Call or WhatsApp and tell us what it is. If we 
 
 ### Imaging
 
-- C-arm (IITV machine)
-- CT scanner
 - Ultrasound machine (sonography, colour doppler)
-- X-ray machine (fixed, mobile and portable)
 
 ### Critical care
 
