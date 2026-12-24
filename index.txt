@@ -236,6 +236,12 @@ From that day
 
 Wards report faults, the in-charge plans service, and Desk reminds you.
 
+## We repair medical equipment.
+
+From the ICU and the operation theatre to the lab, the wards and the dental chair: repair, service, spare parts and AMC. We take repair calls from all 33 districts of Telangana, with or without our software.
+
+[See the machines we repair](https://equipseva.com/medical-equipment-repair/#machines)
+
 ## Guides for your own registers
 
 Free to read and to print, even if you never use our software.
