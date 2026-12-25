@@ -1,6 +1,6 @@
 NABH Equipment Checklist: Entry-Level and 6th Edition
 Address: https://equipseva.com/guides/nabh-medical-equipment/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # What does NABH ask about medical equipment?
@@ -78,7 +78,7 @@ The table uses the elements for full accreditation. EquipSeva Desk holds records
 ## Three things that confuse people
 
 - The numbers on NABH’s samples. Its free sample files for the equipment list and the maintenance plan carry the labels FMS.4.b and FMS.4.c, although they are filled with medical equipment. In the 6th edition, medical equipment is FMS.5.b and FMS.5.c.
-- NABH and NABL. NABH accredits hospitals. NABL accredits laboratories, including those that calibrate. The equipment elements that we read ask for calibration at set times and do not name NABL.
+- NABH and NABL. NABH accredits hospitals. NABL accredits laboratories, including those that calibrate. The equipment elements that we read ask for calibration at set times and do not name NABL. [How to read a calibration certificate](https://equipseva.com/guides/calibration-register/).
 - Lifts, generators and pumps. They are not medical equipment. In the 6th edition they have their own standard, FMS.4. In Entry-Level it is FMS.2.a. In the SHCO book, FMS.3 is for medical and support equipment together.
 
 ## Questions
@@ -116,17 +116,21 @@ We read the public books, not the paid guidebook to the 6th edition. If a number
 
 ## More guides
 
-### Equipment history card
+### Calibration register
 
-What to write, a filled sample, and a blank format in Excel and PDF.
+The columns, how to read a certificate, and a blank format in Excel and PDF.
+
+### Medical equipment PM schedule
+
+How often to service each machine, and a blank yearly plan in Excel and PDF.
 
 ### Breakdown register and downtime
 
 The columns, how to count the hours, and a blank format in Excel and PDF.
 
-### Medical equipment PM schedule
+### Equipment history card
 
-How often to service each machine, and a blank yearly plan in Excel and PDF.
+What to write, a filled sample, and a blank format in Excel and PDF.
 
 ## Make the file from your own records.
 

@@ -1,6 +1,6 @@
 Medical Equipment Maintenance Software | EquipSeva Desk
 Address: https://equipseva.com/service-calibration-amc-reminders/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Every service, calibration and contract date, before it passes.
@@ -75,6 +75,8 @@ Sample data
 Desk lists them. It also lists every warranty and contract that ends in the next 60 days.
 
 This is your AMC register: write each AMC or CMC once, with its dates and the machines it covers. A contract can have its own “Renew by” date, and the reminders come before that day.
+
+[AMC or CMC: the difference, and a free sheet to compare offers](https://equipseva.com/guides/amc-cmc-medical-equipment/)
 
 [Picture: Sample machines without a warranty and without a contract, listed in EquipSeva Desk]
 

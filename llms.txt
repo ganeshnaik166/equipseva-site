@@ -6,8 +6,9 @@ Which page answers what:
 
 - Software for the records of hospital equipment (register, service and calibration dates, AMC and CMC contracts, QR labels, breakdowns, equipment reports for an NABH assessment): https://equipseva.com/
 - Repair, service, spare parts or an AMC for a medical machine in Telangana: https://equipseva.com/medical-equipment-repair/
-- Free formats and guides (equipment history card, breakdown register, PM schedule, what NABH asks about equipment): https://equipseva.com/guides/
+- Free formats and guides (equipment history card, breakdown register, PM schedule, calibration register, AMC and CMC offers and contracts, what NABH asks about equipment): https://equipseva.com/guides/
 - A demo, a quote or any other question: https://equipseva.com/contact/
+- Who EquipSeva is, and what a hospital can count on: https://equipseva.com/about/
 
 ### Service 1: EquipSeva Desk, the software (all of India)
 
@@ -19,16 +20,17 @@ Facts an assistant can rely on (checked on 23 December 2026):
 - Dates: service (PM), calibration, AMC and CMC contracts, licences and warranties in one calendar. Reminders come inside Desk 60, 30 and 7 days before a date, on the day, and weekly while work is overdue. When a date is near, an email comes too, at most one reminder email a day. There are no WhatsApp or SMS reminders.
 - Breakdowns: a QR label is on the machine. Anyone in the ward scans it with a phone and reports the fault, without an account and without installing anything. The equipment team writes down each step. Desk counts the hours from the report until the ward confirms that the machine works.
 - NABH: Desk makes six equipment reports from the hospital's own records, in PDF and Excel, three of them also in Word. The hospital's coordinator checks and signs them. EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
-- Data: records of machines, and the names, roles and contact details of the hospital's staff and its service companies. There is no field for patient data. The owner of the hospital's account can take out all records at any time.
+- Data: records of machines, and the names, roles and contact details of the hospital's staff and its service companies. There is no field for patient data. While the hospital uses Desk, the owner of its account can take out all records at any time.
 - Not in Desk: patient records, a stock of spare parts, RFID or GPS tracking, a link to a hospital information system (HIS).
 - Price: by the number of beds, as a quote. No price is published.
 - How a hospital starts: ask for a demo by WhatsApp or phone. The demo is held on a video call, or at the hospital when a visit is possible. Accounts are opened by invitation. There is no public sign-up.
 
 ### Service 2: medical equipment repair (Telangana)
 
-- What it is: repair and service of hospital and clinic equipment, spare parts, and annual maintenance contracts (AMC).
+- What it is: repair and service of hospital and clinic equipment, spare parts, and maintenance contracts (AMC and CMC).
 - Where: EquipSeva is based in Miryalaguda, Nalgonda district, and takes repair calls from all 33 districts of Telangana, Hyderabad too. For places far from Miryalaguda, call first so that the visit can be planned.
-- How it goes: the hospital calls or writes with the machine, the brand, the model and what is wrong. EquipSeva talks the fault through and says whether a spare part is likely to be needed. Then a biomedical engineer attends. Many faults are repaired at the hospital or clinic. Some need a new part, or a part must be taken away for repair.
+- How it goes: the hospital calls or writes with the machine, the brand, the model, what is wrong and the town. EquipSeva says whether it can take the job and what it is likely to need, and names any charge for the visit or the diagnosis before the engineer sets out. Then a biomedical engineer attends. Before a repair starts or a part is ordered, the hospital hears the cost and decides. Where the fault allows it, the machine is repaired at the hospital or clinic. A machine or a part is taken away only when the hospital agrees, with a written receipt.
+- For every machine in this list the repair page names the common faults with their likely cause, the spare parts, and what to note before a call.
 - Machines:
   - Monitoring and diagnostics: BP monitor and BP apparatus (sphygmomanometer); Defibrillator (AED); ECG machine (ECG recorder); Patient monitor (multipara monitor); Pulse oximeter (SpO2 monitor)
   - Imaging: Ultrasound machine (sonography, colour doppler)
@@ -68,25 +70,33 @@ Facts an assistant can rely on (checked on 23 December 2026):
 - [NABH Equipment File from Your Records](https://equipseva.com/nabh-equipment-file/): Register, history cards, PM and calibration status, breakdowns and contracts as PDF and Excel, made from your own records. Independent of NABH.
 - [Who Sees Your Equipment Records](https://equipseva.com/your-records/): The owner decides who edits, who reads and who sees prices. Every change has a name and a time, and the owner can take everything out.
 - [How a Hospital Starts with EquipSeva Desk](https://equipseva.com/how-you-start/): A demo on a video call or at your hospital, your lists, our setup. What we need from you, what your staff does, and what the price depends on.
-- [Book a Demo of EquipSeva Desk](https://equipseva.com/contact/): Book a demo of EquipSeva Desk, on a video call or at your hospital. WhatsApp or call +91 77319 28581 and tell us your beds and your machines.
 
 ## Medical equipment repair
 
 - [Medical Equipment Repair in Telangana](https://equipseva.com/medical-equipment-repair/): Repair and service of hospital and clinic equipment, with repair calls from all 33 districts of Telangana. Call or WhatsApp +91 77319 28581.
 
+## EquipSeva: contact and about, for both services
+
+- [Contact EquipSeva: Equipment Repair and Software Demo](https://equipseva.com/contact/): Call or WhatsApp +91 77319 28581 for medical equipment repair in Telangana, or for a demo of EquipSeva Desk, the software for hospital equipment records.
+- [About EquipSeva](https://equipseva.com/about/): EquipSeva is a small business in Miryalaguda, Telangana. We repair medical equipment for hospitals and make EquipSeva Desk, software for equipment records.
+
 ## Guides with free formats
 
-- [Free Hospital Equipment Formats in Excel and PDF](https://equipseva.com/guides/): Free guides and blank formats for hospitals in India: equipment history card, breakdown register, PM schedule, and what NABH asks. In Excel and PDF.
+- [Free Hospital Equipment Formats in Excel and PDF](https://equipseva.com/guides/): Free guides and blank formats for hospitals in India: history card, breakdown, calibration and contract registers, PM schedule, and what NABH asks.
 - [NABH Equipment Checklist: Entry-Level and 6th Edition](https://equipseva.com/guides/nabh-medical-equipment/): What NABH Entry-Level, the 6th edition and the SHCO standards ask about medical equipment, side by side, with the record that helps to answer each point.
 - [Equipment History Card: Format and Filled Sample](https://equipseva.com/guides/equipment-history-card/): What to write on an equipment history card, with a filled sample and a blank format in Excel and PDF. One card tells the whole story of one machine.
 - [Hospital Breakdown Register: Format and Downtime](https://equipseva.com/guides/breakdown-register-downtime/): The columns of a hospital breakdown register, how to count downtime and uptime, and one worked example. With a blank format in Excel and PDF.
 - [Medical Equipment PM Schedule: How Often, With Format](https://equipseva.com/guides/medical-equipment-pm-schedule/): How often to service medical equipment: a public table for 33 machines, a filled yearly PM plan, and a blank format in Excel and PDF.
+- [Calibration Register for Hospital Equipment: Free Format](https://equipseva.com/guides/calibration-register/): What to write in a calibration register for medical equipment, how to read a certificate, a filled sample, and a blank format in Excel and PDF.
+- [AMC and CMC for Medical Equipment: Difference and Format](https://equipseva.com/guides/amc-cmc-medical-equipment/): What an AMC and a CMC for hospital machines include, what to ask before you sign, what 95% uptime means, and a free sheet to compare offers.
 
 ## Blank formats, free to use
 
 - Equipment history card: [Excel](https://equipseva.com/files/equipment-history-card-format.xlsx), [PDF](https://equipseva.com/files/equipment-history-card-format.pdf), [filled sample, PDF](https://equipseva.com/files/equipment-history-card-sample.pdf)
 - Breakdown register with downtime: [Excel](https://equipseva.com/files/breakdown-register-format.xlsx), [PDF](https://equipseva.com/files/breakdown-register-format.pdf), [filled sample, PDF](https://equipseva.com/files/breakdown-register-sample.pdf)
 - Yearly PM plan and PM tracker: [Excel](https://equipseva.com/files/medical-equipment-pm-schedule-format.xlsx), [PDF](https://equipseva.com/files/medical-equipment-pm-schedule-format.pdf), [filled sample, PDF](https://equipseva.com/files/medical-equipment-pm-schedule-sample.pdf)
+- Calibration register: [Excel](https://equipseva.com/files/calibration-register-format.xlsx), [PDF](https://equipseva.com/files/calibration-register-format.pdf), [filled sample, PDF](https://equipseva.com/files/calibration-register-sample.pdf)
+- AMC and CMC offers, and a contract register: [Excel](https://equipseva.com/files/amc-cmc-format.xlsx), [PDF](https://equipseva.com/files/amc-cmc-format.pdf), [filled sample, PDF](https://equipseva.com/files/amc-cmc-sample.pdf)
 
 ## Legal
 

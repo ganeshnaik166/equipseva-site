@@ -1,6 +1,6 @@
 Equipment History Card: Format and Filled Sample
 Address: https://equipseva.com/guides/equipment-history-card/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Equipment history card: format and filled sample.
@@ -113,13 +113,17 @@ Sample data
 
 ## More guides
 
-### What NABH asks about medical equipment
-
-Entry-Level and full accreditation in plain words, element by element.
-
 ### Breakdown register and downtime
 
 The columns, how to count the hours, and a blank format in Excel and PDF.
+
+### AMC and CMC for medical equipment
+
+The difference, what to ask, and a sheet to compare offers in Excel and PDF.
+
+### Calibration register
+
+The columns, how to read a certificate, and a blank format in Excel and PDF.
 
 ### Medical equipment PM schedule
 

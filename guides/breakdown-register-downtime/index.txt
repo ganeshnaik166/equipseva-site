@@ -1,6 +1,6 @@
 Hospital Breakdown Register: Format and Downtime
 Address: https://equipseva.com/guides/breakdown-register-downtime/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Breakdown register: the columns, and how to count downtime.
@@ -106,6 +106,10 @@ The broken machine is still down. Write the standby beside the hours. Do not sub
 
 Keep it on the history card with its own hours, not in the breakdown register. A breakdown starts with a complaint. Planned service has none.
 
+**A machine fails its calibration**
+
+Open a line. Time 1 is the moment when the fault was found. The line ends when the ward has the machine back, after a second calibration. See the [calibration register](https://equipseva.com/guides/calibration-register/).
+
 **“Done”, but the ward says that it does not work**
 
 The line stays open. No new line and no new start.
@@ -149,6 +153,8 @@ The first two need one more time in the register: when the repair started. Avera
 - Critical machines are not marked. Nobody can show their downtime alone.
 - The cause is not written down. Nobody can prevent the next breakdown.
 
+Is a machine down now, in Telangana? We repair medical equipment. The page [Which machines do we repair?](https://equipseva.com/medical-equipment-repair/#machines) names the common faults of each machine and what to note before you call.
+
 ## How EquipSeva Desk keeps the register
 
 The ward scans the label on the machine, and the first time is on record. Your team writes down the other steps, each with its time.
@@ -173,13 +179,17 @@ EquipSeva is independent and not part of NABH. NABH alone decides on certificati
 
 ## More guides
 
-### What NABH asks about medical equipment
-
-Entry-Level and full accreditation in plain words, element by element.
-
 ### Equipment history card
 
 What to write, a filled sample, and a blank format in Excel and PDF.
+
+### AMC and CMC for medical equipment
+
+The difference, what to ask, and a sheet to compare offers in Excel and PDF.
+
+### Calibration register
+
+The columns, how to read a certificate, and a blank format in Excel and PDF.
 
 ### Medical equipment PM schedule
 

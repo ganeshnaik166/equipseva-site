@@ -324,131 +324,971 @@ Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to suppor
 
 Medical Equipment Repair in Telangana | EquipSeva
 Address: https://equipseva.com/medical-equipment-repair/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Medical equipment repair in Telangana.
 
-EquipSeva repairs and services hospital and clinic equipment, and takes repair calls from every district of Telangana. We are based in Miryalaguda, Nalgonda district. Tell us the machine, the brand, the model and what is wrong.
+EquipSeva repairs and services hospital and clinic equipment, and takes repair calls from every district of Telangana. We are based in Miryalaguda, Nalgonda district.
 
 ## How a repair goes
 
 ### 1. Tell us the machine
 
-Call or WhatsApp with the machine, the brand, the model and what is wrong. A photo of the nameplate and of the error on the screen helps. Keep patient names and patient images out of the photo.
+Call or WhatsApp with the machine, the brand, the model, what is wrong and your town. A photo of the nameplate and of the error on the screen helps. Keep patient names and patient images out of the photo.
 
-### 2. We tell you what it needs
+### 2. We talk it through
 
-We talk the fault through with you and say whether a spare part is likely to be needed.
+We tell you what the machine is likely to need, and if a spare part may be needed. If there is a charge for the visit or the diagnosis, you know it before the engineer sets out.
 
-### 3. A biomedical engineer attends
+### 3. An engineer comes
 
-Many faults are repaired at your hospital or clinic. Some need a new part, or a part must be taken away for repair. This takes longer.
+A biomedical engineer repairs the machine at your hospital or clinic where the fault allows it. If the machine or a part has to go with us, we take it only when you agree, and you get a written receipt.
+
+### 4. You decide
+
+Before we start a repair or order a part, we tell you the cost and wait for your go-ahead. If you say no, only the visit or diagnosis charge that we told you about before may apply.
 
 ## Which machines do we repair?
 
-Is your machine not in the list? Call or WhatsApp and tell us what it is. If we can take it up, we will say so. If we cannot, we will say that too.
+Tap a machine to see its common faults, its spare parts and what to note before you call. These are likely causes, not a diagnosis.
+
+First the patient, then the machine. If the machine is on a patient, look after the patient first and change to another machine. Then call us. Check cords, plugs and leads only when no patient is connected, and please do not open a machine because of something you read here.
 
 ### Monitoring and diagnostics
 
-- BP monitor and BP apparatus (sphygmomanometer)
-- Defibrillator (AED)
-- ECG machine (ECG recorder)
-- Patient monitor (multipara monitor)
-- Pulse oximeter (SpO2 monitor)
+#### BP monitor and BP apparatus (sphygmomanometer)
+
+Common faults
+
+- Digital BP monitor shows an error and no reading. Often air escapes from the cuff, the tube or the air plug, so pressure cannot build.
+- Digital monitor does not switch on, or the display is faint. Often weak cells, or battery contacts corroded by cells that leaked.
+- Digital readings differ widely from another apparatus. Often a slow leak, a worn cuff or a replacement cuff that does not match the monitor.
+- Dial needle does not rest at zero. Usually the gauge has taken a knock or a fall, or was pumped past the end of its scale.
+
+Spare parts
+
+BP cuffs in adult, large adult and child sizes; rubber bladders with one tube or two tubes; inflation bulbs with end valves; air release valves; rubber tubing, coiled tubing and connectors; dial gauges for aneroid apparatus; power adapters for digital BP monitors; air plugs for digital monitor cuffs.
+
+Before you call
+
+- Tell us if it is a digital monitor, a dial apparatus or an LED column type, with brand and model.
+- For a digital monitor, note the error code and whether new batteries made any difference.
+- For a dial apparatus, with the cuff empty, see whether the needle rests on the zero mark.
+
+WhatsApp about a BP monitor or BP apparatus
+
+#### Defibrillator (AED)
+
+Common faults
+
+- Fails the self-test or shows a service message. The self-test has found a fault, often in the battery, the paddle or pads connection, or the charging circuit.
+- Low battery message after charging, or shuts down when unplugged. Usually the battery pack has aged and lost most of its capacity.
+- Takes very long to charge, or does not reach set energy. Often a weak battery that cannot supply the heavy charging current.
+- Energy test fails with the paddles in their holders. Dried gel or dirt on the paddle plates or the holder contacts can spoil the test. Otherwise the capacitor, the relay or the charging circuit can be at fault. Until the test passes, keep another defibrillator ready.
+
+Spare parts
+
+Rechargeable battery packs for manual defibrillators; AED battery packs; external paddles and paddle cables; defibrillation pads in adult and paediatric sizes; pads cables and adapters; ECG cables and lead wires; thermal paper rolls for the recorder; recorder print heads.
+
+Before you call
+
+- Photograph the self-test message, the error code or the status indicator as it appears.
+- Read the expiry date printed on the pads pack and tell us what it says.
+- Check that the mains cord is pushed in fully, and note which indicator lights glow.
+
+WhatsApp about a defibrillator
+
+#### ECG machine (ECG recorder)
+
+Common faults
+
+- Tracing is thick or fuzzy on all leads. Usually mains interference, from a wall socket without proper earthing, a missing earth wire or a damaged patient cable.
+- One or two leads show a flat line or ‘lead off’. Often one wire inside the patient cable has broken, usually near the plug or the clip.
+- Baseline wanders up and down on the paper. Usually poor electrode contact, from dried jelly, corroded electrodes or chest bulbs that have lost suction.
+- Paper does not feed, slips or jams. Often the wrong paper size, a worn rubber roller or a paper door that does not latch.
+
+Spare parts
+
+10-lead ECG patient cables; chest bulb electrodes and limb clamp electrodes; ECG paper rolls and Z-fold paper packs; battery packs for portable machines; thermal print heads; rubber paper rollers; power adapters and chargers; earth wires.
+
+Before you call
+
+- From the label, write down the make and model, and how many channels it prints.
+- Check that the plug sits in a three-pin socket. If the machine has a separate earth wire at the back, see from outside that it is connected. Do not open the plug or the socket.
+- Look at the paper: its width, and whether it is a roll or a folded pack.
+
+WhatsApp about an ECG machine
+
+#### Patient monitor (multipara monitor)
+
+Common faults
+
+- SpO2 shows dashes or a ‘sensor off’ message. Check the patient first. If a healthy person’s finger gives no reading either, often a worn finger sensor or extension cable, with a wire broken near the plug.
+- NIBP cuff inflates again and again but gives no reading. Usually air is leaking from the cuff, hose or connector.
+- ECG shows ‘lead off’ or a thick, noisy trace. Often a broken lead wire or patient cable, or electrodes that have dried.
+- Screen is blank or very dim, but alarms still sound. The monitor is running but its display is not. Usually the backlight, the display panel or the display cable has failed.
+
+Spare parts
+
+SpO2 finger sensors and extension cables; NIBP cuffs and hoses in adult, child and neonatal sizes; ECG patient cables and lead wires, 3-lead and 5-lead; temperature probes; rechargeable batteries; display panels and backlights; power supply boards; rotary knobs and front keypads.
+
+Before you call
+
+- Take a photo of the screen showing the message or the reading that is missing.
+- See if the mains light and the battery light glow when the cord is plugged in.
+- If you have already tried another sensor, cuff or cable, tell us what happened.
+
+WhatsApp about a patient monitor
+
+#### Pulse oximeter (SpO2 monitor)
+
+Common faults
+
+- Display shows dashes and never gives a reading. If it also shows dashes on a warm finger of a healthy person, often the sensor has failed, or its cable has broken near the plug.
+- Red light inside the sensor does not glow. Usually the LED in the sensor or a wire in its cable has failed.
+- Reading comes and goes when the cable is moved. A sign of a wire breaking inside the cable, usually where it bends at the plug or the clip.
+- Takes very long to show a reading, or keeps searching. Often a weak or dirty sensor, with a scratched window, a cracked clip or a weak spring.
+
+Spare parts
+
+Adult finger clip sensors; paediatric and neonatal wrap sensors; soft silicone finger sensors; SpO2 extension cables; rechargeable battery packs; chargers and mains adapters; display modules for tabletop and handheld units.
+
+Before you call
+
+- With the unit on and the sensor not on a patient, look into the sensor and note if the red light glows.
+- Take a photo of the sensor plug, as its shape tells us the sensor type.
+- For units that run on cells, tell us if a new set was already tried.
+
+WhatsApp about a pulse oximeter
 
 ### Imaging
 
-- Ultrasound machine (sonography, colour doppler)
+#### Ultrasound machine (sonography, colour doppler)
+
+Common faults
+
+- Black lines or a dark band on the screen with one probe. Usually some crystals in the probe head are dead, or wires in the probe cable have broken.
+- Probe is not detected, or the machine shows no probe. Often the pins of the probe connector are bent or dirty, or its lock is worn.
+- Machine does not switch on, or shuts down by itself. If nothing lights up, the mains cord, a fuse or the power supply unit is often at fault. Shutting down after a while usually means choked fans or filters.
+- Hangs at start-up, runs very slowly or does not save images. Often the hard disk is failing or is full.
+
+Spare parts
+
+Convex, linear and echo probes; probe lenses, cables and cable sleeves; trackballs; key panels, keyboards and knobs; display panels and monitor arm cables; power supply units; hard disks and cooling fans; thermal printers and paper rolls.
+
+Before you call
+
+- Write down the exact message on the screen, and tell us which probe was connected.
+- Look at the probe cable for cuts and cracks. Switch the machine off before you unplug the probe to look for bent pins.
+- Tell us if the machine runs on a UPS or stabiliser, and if the room is air conditioned.
+
+WhatsApp about an ultrasound machine
 
 ### Critical care
 
-- BiPAP and CPAP machine
-- Dialysis machine (haemodialysis)
-- Ventilator (ICU and transport)
+#### BiPAP and CPAP machine
+
+Common faults
+
+- Machine does not switch on, and the display stays dark. Often the power adapter or its cord has failed.
+- Blower makes a whining, grinding or rattling noise. Usually the bearings of the blower have worn with running hours.
+- Air flow is weak, or pressure does not build. Often the air inlet filter is choked with dust, or air escapes at the hose or humidifier.
+- Leak message or leak alarm keeps coming. Usually air escapes from a hose with pinholes, a worn mask cushion or a humidifier chamber that is not seated.
+
+Spare parts
+
+Power adapters and DC cords; blower assemblies; humidifier chambers and chamber seals; heater plates for humidifiers; standard and heated hoses; air inlet filters; masks, mask cushions and headgear; display and keypad parts.
+
+Before you call
+
+- Write down the error code or the exact message shown on the display.
+- Tell us when the fault began, and if water was spilled or the machine fell before it.
+- Look at the power adapter, its cord and both plugs from outside for cuts or burn marks.
+
+WhatsApp about a BiPAP or CPAP machine
+
+#### Dialysis machine (haemodialysis)
+
+Common faults
+
+- Conductivity alarm keeps coming and will not clear. First check that the right concentrate is connected and the container is not empty. If so, often a weak concentrate pump, a blocked suction tube or air at a worn connector.
+- Temperature alarm stays on, or the machine will not warm up. Usually a failed heater, a tripped thermal cut-off or a faulty temperature sensor. A heater relay stuck on, or low water flow, can push the temperature too high.
+- Blood pump does not turn, or stops with a cover alarm. Often the cover switch no longer senses the closed cover, or the rotor is jammed.
+- Heparin pump does not push the syringe, or alarms. Usually the drive nut or lead screw is worn and slips, or the syringe holder no longer grips.
+
+Spare parts
+
+Blood pump rotors and rollers; heparin pump drive parts; concentrate suction tubes and connectors; dialysate couplings and O-rings; heaters and temperature sensors; conductivity cells and pressure sensors; solenoid valves, hoses and seal kits; backup batteries and power supply units.
+
+Before you call
+
+- Write down the exact alarm text or error code, and the step at which it appears.
+- Tell us when it started, and whether other machines on the same water line show it too.
+- Look at the mains socket, the power cord and the UPS or stabiliser that feeds the machine.
+
+WhatsApp about a dialysis machine
+
+#### Ventilator (ICU and transport)
+
+Common faults
+
+- Flow sensor error, or a ‘check flow sensor’ message. Often water or deposits have spoiled the flow sensor, or it was damaged in cleaning.
+- Oxygen cell error, or an oxygen sensor alarm that stays. Usually the oxygen cell is used up, as it is a wearing part.
+- Fails the start-up check at the leak step. Often air escapes from the breathing circuit, the humidifier chamber or a water trap.
+- Air supply or gas supply pressure alarm. Often the pressure from the wall outlet, the cylinder or the compressor is low.
+
+Spare parts
+
+Flow sensors; oxygen cells; expiratory valves and valve membranes; internal batteries; breathing circuits, water traps and humidifier chambers; air and oxygen supply hoses; turbines, cooling fans and dust filters; medical air compressor parts.
+
+Before you call
+
+- Write down the exact alarm message and the error code, as they appear on the screen.
+- Tell us when the fault began, and whether it showed at start-up or after some hours of running.
+- Tell us whether the ventilator takes power from a wall socket, a UPS or a stabiliser.
+
+WhatsApp about a ventilator
 
 ### Infusion, suction and oxygen
 
-- Infusion pump and syringe pump
-- Nebulizer
-- Oxygen concentrator
-- Suction machine
+#### Infusion pump and syringe pump
+
+Common faults
+
+- Occlusion alarm keeps coming though the line is open. Often the IV set or syringe is of a different make from the one selected in the pump. If the make is right, the pressure sensor may have drifted or failed.
+- Air-in-line alarm with no bubbles in the tube. Often the tube is not seated fully in the air sensor.
+- Door open alarm, or the door will not latch. Often the door latch, lever or hinge has broken after a fall or rough handling.
+- Drop sensor error although fluid is dripping. Often the sensor is not sitting squarely on the drip chamber, or its cable has a broken wire.
+
+Spare parts
+
+Rechargeable battery packs; door latches, levers and hinges; syringe barrel clamps and plunger holders; drop sensors with cable; pole clamps; membrane keypads and display panels; air-in-line sensors and pressure sensors; mains cords and power adapters.
+
+Before you call
+
+- Write down the alarm message or error code exactly as the screen shows it.
+- Note the make of the IV set, or the make and size of the syringe, that was loaded.
+- See whether the mains or charging lamp glows when the pump is plugged into a working socket.
+
+WhatsApp about an infusion pump or syringe pump
+
+#### Nebulizer
+
+Common faults
+
+- Machine runs but no mist comes from the cup. On compressor nebulizers, the jet in the medicine cup is often blocked with dried medicine.
+- Mist is weak and the medicine takes very long to finish. Usually air pressure is low because of a choked inlet filter, a worn piston seal or worn valves.
+- Nebulizer is dead, or cuts off when the cord moves. Often a wire has broken in the power cord near the plug.
+- Machine gets very hot and stops in the middle of use. If it stops again after it has cooled and within its rated time, often a choked filter, covered vents or a worn compressor makes it overheat.
+
+Spare parts
+
+Nebulizer kits with medicine cup, air tube and mouthpiece; adult and child masks; air inlet filters; air tubes and outlet connectors; piston seals and valve plates for compressors; power cords, switches and fuses; rubber mounts and feet; transducer crystals and medicine cups for ultrasonic nebulizers.
+
+Before you call
+
+- Note what you see: no mist, weak mist, loud noise or the machine stopping when hot.
+- Tell us whether a different nebulizer kit or air tube made any change to the mist.
+- With the plug out, look at the power cord for cuts or burn marks. Only if it is sound, try another mains socket.
+
+WhatsApp about a nebulizer
+
+#### Oxygen concentrator
+
+Common faults
+
+- Low oxygen alarm, with a yellow or red light. Often the sieve beds have aged or absorbed moisture.
+- Purity is fine at low flow but drops at high flow. Usually a sign that the sieve beds or the compressor are getting weak.
+- Flowmeter ball does not rise to the set flow. Often a kinked tube or a blocked humidifier bottle is holding the flow back.
+- Flowmeter shows flow, but no oxygen reaches the cannula. Usually oxygen is leaking out somewhere after the flowmeter. The humidifier bottle may be cracked or not screwed on straight, or the tubing has come loose or split.
+
+Spare parts
+
+Sieve beds (zeolite canisters); compressors and compressor seal kits; compressor capacitors and cooling fans; changeover (solenoid) valves; flowmeters and pressure regulators; dust filters, intake filters and bacteria filters; oxygen sensors and control boards; humidifier bottles, cannulas and oxygen tubing.
+
+Before you call
+
+- Note which light is on, any error code and the running hours, if the machine shows them.
+- See if the flowmeter ball rises to the set flow and if the humidifier bottle bubbles.
+- See that the air vents are not covered by a wall or curtain, and look at the cord and socket.
+
+WhatsApp about an oxygen concentrator
+
+#### Suction machine
+
+Common faults
+
+- Motor runs but there is no suction at the tube. Usually air is leaking in at the jar: a badly seated lid, a hardened lid gasket, a cracked jar or a loose tube.
+- Suction is weak and the gauge stays low. Often a small leak, or a vacuum control knob that does not close fully.
+- Gauge shows full vacuum but nothing is sucked. Usually the path is blocked rather than leaking. The bacteria filter can be wet or choked, the float valve in the lid shut, or the suction tube blocked.
+- Machine does not start, or the motor only hums. A dead machine often points to the cord, fuse, switch or footswitch. A humming motor usually means a failed capacitor or a pump that has jammed.
+
+Spare parts
+
+Suction jars and jar lids; lid gaskets and overflow float valves; silicone suction tubing and connectors; bacteria filters; vacuum gauges and vacuum control knobs; pump vanes, oil seals and vacuum pump oil; piston seals and valve plates for dry pumps; motor capacitors, switches and footswitches.
+
+Before you call
+
+- With the machine off, the jar emptied and gloves on, see that the lid sits flat and tight, and look at the jar and tubes for cracks.
+- If you have checked the gauge with the tube end closed, tell us how high the needle went.
+- Tell us if fluid has ever overflowed from the jar into the machine.
+
+WhatsApp about a suction machine
 
 ### Operation theatre
 
-- Anaesthesia machine (anaesthesia workstation)
-- Cautery machine (electrosurgical unit, diathermy)
-- Endoscopy and laparoscopy equipment
-- OT light
-- OT table
+#### Anaesthesia machine (anaesthesia workstation)
+
+Common faults
+
+- Leak test fails, or the circuit does not hold pressure. Often a worn absorber canister seal, a cracked breathing hose or a split reservoir bag.
+- Bellows do not rise fully, or keep falling. Usually gas is escaping through a leak in the breathing circuit or absorber.
+- Flowmeter bobbin sticks or does not rise. Often dirt, moisture or static inside the flow tube holds the bobbin.
+- Oxygen supply alarm sounds, or the gauge reads low. Often low pipeline pressure, a leaking pipeline hose or a nearly empty cylinder.
+
+Spare parts
+
+Bellows and bellows housing seals; flow sensors and oxygen cells; absorber canisters and canister seals; breathing hoses, reservoir bags and connectors; flowmeter tubes and bobbins; yoke sealing washers and pipeline gas hoses; o-rings for vaporizer mounts; backup batteries.
+
+Before you call
+
+- Write down the exact alarm message or error code, and the software version if the screen shows it.
+- Tell us when the fault started.
+- Look at the mains socket, the power cord and the UPS or stabiliser the machine is plugged into.
+
+WhatsApp about an anaesthesia machine
+
+#### Cautery machine (electrosurgical unit, diathermy)
+
+Common faults
+
+- Machine is on but there is no cut or coag output. Often a broken wire in the pencil cable or a faulty footswitch.
+- Patient plate alarm keeps sounding and will not clear. If a fresh plate of the right type, with full skin contact, does not clear it, usually a break in the patient plate cable, often near the connector. Do not use the machine while the alarm sounds.
+- Cutting is weak even at a high power setting. Do not raise the power further. First check that the patient plate has full contact with the skin. If it has, often a charred electrode tip or a partly broken cable.
+- Footswitch works only sometimes, or not at all. Usually a broken wire in the footswitch cable, often after trolleys roll over it.
+
+Spare parts
+
+Cautery pencils, reusable and disposable; electrode tips: blade, needle, ball and loop; patient plates and patient plate cables; footswitches, single and twin pedal; bipolar forceps and bipolar cables; monopolar cables for laparoscopy instruments; fuses and mains cords; power supply and output boards.
+
+Before you call
+
+- Write down the error code, or which alarm lamp lights up.
+- Tell us which mode fails: cut, coag or bipolar, with hand switch or footswitch.
+- With the machine switched off, look at the pencil, patient plate and footswitch cables for cuts, kinks or bent pins.
+
+WhatsApp about a cautery machine
+
+#### Endoscopy and laparoscopy equipment
+
+Common faults
+
+- No picture on the monitor, or a ‘no signal’ message. Often a loose or damaged video cable, or the wrong input selected on the monitor.
+- Picture flickers or cuts out when the camera cable moves. Usually wires have broken inside the camera head cable, from repeated bending and tight coiling.
+- Picture is foggy or hazy and wiping does not help. Often moisture has entered the camera head, the coupler or the telescope through a failed seal.
+- Picture is dark even with the light at full. Usually an aged lamp in the light source, or a light cable with many broken fibres.
+
+Spare parts
+
+Camera heads, couplers and camera cables; fibre optic light cables and adapters; xenon and halogen lamps, and LED modules for light sources; rigid telescopes, 0 and 30 degree; insufflator high pressure hoses and gas filters; video cables and monitor power adapters; bending rubbers, biopsy channels and angulation wires for flexible scopes; fuses, cooling fans and power supply boards.
+
+Before you call
+
+- Note what the picture fault looks like, when it comes, and the exact words of any error message.
+- With the light source switched off and the cable cooled down, look at the light cable ends and the camera cable for burnt, cracked or bent parts.
+- If you have tried another light cable, telescope or camera head, tell us what changed.
+
+WhatsApp about endoscopy or laparoscopy equipment
+
+#### OT light
+
+Common faults
+
+- Light does not switch on at all. Often a failed power supply or a blown fuse.
+- One segment or a few LEDs have gone dark. Usually a failed LED module or the electronic part (LED driver) that feeds it.
+- Light flickers or blinks during use. Often an ageing LED driver or power supply.
+- Light is dim or looks yellow. In halogen lights it is usually an aged bulb or a tarnished reflector. In LED lights the modules can be worn, or the dimmer is stuck low.
+
+Spare parts
+
+LED modules and LED boards; LED drivers and power supply units; halogen bulbs and lamp holders; sterilisable handles and handle adapters; touch panels and membrane keypads; spring arms and joint brake parts; backup batteries and chargers; fuses and mains cords.
+
+Before you call
+
+- Tell us if the light is halogen or LED, and ceiling-mounted or on a mobile stand.
+- Note what you see: the whole dome dark, one segment dark, flicker or a drifting arm.
+- Check that the wall switch is on, and look at the power cord of a mobile light for damage.
+
+WhatsApp about an OT light
+
+#### OT table
+
+Common faults
+
+- Table sinks slowly after it is raised. Usually worn seals in the hydraulic cylinder or a release valve that does not seat fully.
+- Table does not rise when the foot pedal is pumped. Often low hydraulic oil or air in the pump.
+- Oil is leaking on the floor under the table. Usually worn cylinder seals or O-rings, a loose hose fitting or a cracked hydraulic hose.
+- Remote does not work, or some buttons do not respond. Often a broken wire where the cable enters the hand control or the plug.
+
+Spare parts
+
+Hydraulic seal kits and O-rings; hydraulic oil, hoses and fittings; foot pump assemblies and release valves; gas springs for back and leg sections; hand controls (remotes) with cable; batteries and chargers; linear actuators and solenoid valves; mattress pads, arm boards and side rail clamps.
+
+Before you call
+
+- Tell us the type: manual hydraulic, electro-hydraulic or electric with remote.
+- Note which movement fails: height, tilt, back section, leg section or floor lock.
+- With no patient on the table, look for oil on the floor around the base. Do not reach under the table top. For an electric table, look at the mains cord and socket.
+
+WhatsApp about an OT table
 
 ### Sterilisation
 
-- Autoclave and sterilizer (vertical and horizontal)
+#### Autoclave and sterilizer (vertical and horizontal)
+
+Common faults
+
+- Pressure does not build up, or rises very slowly. Often steam escaping past a worn door gasket or a valve that does not close fully.
+- Steam leaks from the door or lid. Usually a door gasket that has hardened, cracked or flattened with heat.
+- Autoclave is on but the water does not heat. Often a burnt heating element, which usually follows a run with low water.
+- MCB or ELCB trips when the autoclave is switched on. Usually the heating element is leaking current to earth after its insulation has broken down.
+
+Spare parts
+
+Door and lid gaskets; heating elements; safety valves and steam release valves; pressure gauges and pressure switches; solenoid valves and steam traps; low water cut-off and water level sensors; timers, contactors and temperature controllers; baskets, trays and sterilisation drums.
+
+Before you call
+
+- Note the stage where the cycle fails: heating, holding, exhaust or drying.
+- Write down any error code, and the pressure and temperature shown when it stalls. Do not open or tighten the door while there is pressure.
+- If the MCB or ELCB trips, leave it off, do not keep resetting it, and tell us. With the mains off, look at the plug, socket and power cord for burn marks.
+
+WhatsApp about an autoclave
 
 ### Laboratory
 
-- Biochemistry analyzer (semi auto and fully auto)
-- Blood bank equipment
-- Coagulation analyzer (PT INR)
-- ELISA reader and washer
-- Electrolyte analyzer
-- Hematology analyzer (cell counter)
-- Lab incubator and hot air oven
-- Centrifuge
-- Laminar air flow and biosafety cabinet
-- Medical refrigerator and deep freezer
-- Microscope
+#### Biochemistry analyzer (semi auto and fully auto)
+
+Common faults
+
+- Shows ‘lamp error’, ‘low light’ or low lamp energy. Usually the halogen lamp has aged or blown.
+- Semi auto analyzer does not aspirate, or draws too little. Often the peristaltic pump tube has worn flat, or the aspiration tube is blocked or kinked.
+- Water blank will not zero, or absorbance keeps drifting. Often air bubbles or deposits in the flow cell, or an ageing lamp.
+- Shows a temperature error, or does not reach 37 degrees. Often the Peltier element, heater or temperature sensor that keeps the flow cell or reaction tray warm has failed.
+
+Spare parts
+
+Halogen photometer lamps; peristaltic pump tubes and aspiration tubes; flow cells and interference filters; sample probes and reagent probes; syringe assemblies and plunger seals; reaction cuvettes and sample cups; wash station tubing and vacuum pumps; Peltier elements and cooling fans.
+
+Before you call
+
+- Take a photo of the error message on the analyzer or on its computer screen.
+- Tell us if the fault comes on every test or only on some, and when the lamp was last changed.
+- For a fully automatic analyzer, see from outside if the distilled water can is empty, the waste can is full or a tube is kinked. Wear gloves if you touch the waste can.
+
+WhatsApp about a biochemistry analyzer
+
+#### Blood bank equipment
+
+Common faults
+
+- Platelet agitator trays do not move. Often the drive motor has failed.
+- Platelet agitator knocks, squeaks or shakes while running. Usually worn bearings or guides that carry the moving trays.
+- Platelet incubator temperature drifts and the alarm sounds. Often a failed circulation fan, a worn door gasket or a drifted sensor.
+- Blood collection monitor weighs wrongly or does not mix. A wrong weight is usually a load cell that was overloaded or has drifted. No mixing is often the tray motor, its linkage or the board that drives it.
+
+Spare parts
+
+Platelet agitator motors, drive belts and bearings; tube sealer electrodes, handle cables and batteries; load cells, tray motors and batteries for blood collection monitors; chart recorder pens, chart paper and chart drive motors; temperature sensors, controllers and alarm backup batteries; heaters and water level sensors for plasma thawing baths; door gaskets, fan motors and compressor relays for cabinets; actuators and hand switches for motorised donor couches.
+
+Before you call
+
+- Note which machine it is, with the brand, model and serial number from its nameplate.
+- Write down any error code or alarm message on the display, and when the problem started.
+- For a thawing bath, check that the water is up to the level mark. For a tube sealer or collection monitor, note what the battery indicator shows.
+
+WhatsApp about blood bank equipment
+
+#### Coagulation analyzer (PT INR)
+
+Common faults
+
+- Shows a temperature error, or never leaves ‘warming up’. Usually the heater or the temperature sensor of the incubation block has failed.
+- Timer does not start when the reagent is added. On optical models, often a dirty or wet measuring well or a badly seated cuvette.
+- One channel shows a channel error or fails its light check. Often plasma or reagent has spilt into the measuring well and dried on the optical window.
+- Stirrer bar or steel ball does not move in the cuvette. Often the motor or magnet drive under that position has failed, or spilt liquid has dried and jammed it.
+
+Spare parts
+
+Incubation block heaters and temperature sensors; stirrer motors and stirrer bars; steel balls and ball dispensers; cuvettes and cuvette racks; probes for sample and reagent; syringe assemblies and tubing; thermal printer mechanisms and paper rolls; power supply boards and keypads.
+
+Before you call
+
+- Tell us how many channels it has, and whether one channel or all of them give the fault.
+- If the display shows the block temperature, note the value after the usual warm-up time.
+- Write down the exact error message, or take a photo of the message on the screen.
+
+WhatsApp about a coagulation analyzer
+
+#### ELISA reader and washer
+
+Common faults
+
+- Reader shows ‘lamp error’ or ‘low light’ at self-test. Often the lamp is near the end of its life, has blown or sits out of position.
+- Reader shows ‘filter error’, or one wavelength will not read. Often the filter for that wavelength has clouded with humidity or fungus.
+- Plate carriage is stuck, noisy or shows ‘plate jam’. Often a strip or plate is badly seated, or something has fallen into the track.
+- One row shows ‘over’ or an error on every plate. Many readers read each row through its own lens and detector. Often liquid has spilt on that lens, or that channel of the detector board has failed.
+
+Spare parts
+
+Halogen lamps for ELISA readers; interference filters such as 405, 450, 492 and 630 nm; plate carriage drive belts and motors; washer manifolds, 8 and 12 channel; vacuum pumps and dispense pumps; wash and waste bottles with caps and tubing; pump filters, valves and level sensors; data cables and printer paper rolls.
+
+Before you call
+
+- Write down the exact message on the screen and the step at which it appears.
+- For a washer, put on gloves and look at the wash and waste bottles: the levels, the caps and any kinked tube. Do not open the waste bottle.
+- Tell us if the fault falls on the same row or column of the plate every time.
+
+WhatsApp about an ELISA reader or washer
+
+#### Electrolyte analyzer
+
+Common faults
+
+- Shows ‘slope error’ or ‘slope low’ on one electrode. Often that electrode has aged, or protein from samples has coated its membrane.
+- Shows ‘drift’ or ‘unstable’ on one or more channels. Often air bubbles in the electrode path, or a leaking O-ring between two electrodes.
+- Slope errors on every channel at the same time. Usually something the channels share is at fault. The reference electrode, the calibrant in the reagent pack or the flow through the electrodes is then suspect.
+- Shows ‘no sample’ or ‘air in sample’ with enough sample. Often the pump tube has worn and no longer pulls the sample in fully.
+
+Spare parts
+
+Sodium, potassium and chloride electrodes; calcium, lithium and pH electrodes; reference electrodes and electrode O-rings; peristaltic pump tubes and tubing sets; sample probes and probe wipers; valves and sample sensors; printer units and thermal paper rolls; pump motors and power supply boards.
+
+Before you call
+
+- Write down the exact message and the channel it names, or take a photo of the message.
+- Note the expiry date of the reagent pack and how much the screen says is left.
+- Tell us if the analyzer stays on standby or is switched off at night.
+
+WhatsApp about an electrolyte analyzer
+
+#### Hematology analyzer (cell counter)
+
+Common faults
+
+- Shows ‘WBC clog’, ‘RBC clog’ or an aperture clog error. Usually a small clot, dried protein or dust is blocking the counting aperture.
+- Background count stays high at start-up. Often contaminated or expired diluent, air bubbles in the tubing or a dirty counting bath.
+- Shows an HGB error or ‘HGB blank’ out of range. Often the HGB cell is dirty, holds bubbles or has not filled with diluent.
+- Shows ‘no diluent’ or ‘no lyse’ though the can is full. Often air is entering the reagent line through a loose cap or a cracked tube.
+
+Spare parts
+
+Sample probes and probe wipe blocks; syringe assemblies and piston seals; tubing sets and tube connectors; solenoid valves and pinch valves; vacuum and pressure pumps; aperture and counting bath assemblies; reagent pick-up tubes, caps and waste sensors; thermal printer paper rolls.
+
+Before you call
+
+- Write down the exact error message, or take a photo of the screen.
+- Look at the diluent, lyse and cleaner cans: the levels, the expiry dates and any kinked tube.
+- See from outside if the waste can is full, and wear gloves if you touch it. Tell us if the analyzer stood unused for long.
+
+WhatsApp about a hematology analyzer
+
+#### Lab incubator and hot air oven
+
+Common faults
+
+- Switches on but the chamber does not heat. Usually the heating element has burnt out, or the relay feeding it has failed.
+- Temperature keeps rising past the set point. Usually a relay, solid state relay or thermostat contact has stuck closed, so the heater stays on.
+- Display shows a sensor error such as ‘OPEN’ or ‘HHHH’. Usually the temperature sensor, a PT100 or a thermocouple, has broken or its wire has come loose.
+- Display and the thermometer inside show different temperatures. Often the thermometer sits in a warmer or cooler spot than the sensor. A drifting sensor or a changed offset setting in the controller can also cause it.
+
+Spare parts
+
+Heating elements for incubators and ovens; digital temperature controllers; PT100 sensors and thermocouples; thermostats for knob-type models; relays, solid state relays and contactors; circulation fan motors and blades; door gaskets, latches and inner glass doors; compressor relays and fan motors for BOD incubators.
+
+Before you call
+
+- Tell us the type: bacteriological incubator, BOD incubator or hot air oven, with a knob or a digital display.
+- Note the set temperature, the temperature shown and any error on the display.
+- Check the mains socket and power cord. When a hot air oven is switched off and fully cool, see that the door closes fully on its gasket.
+
+WhatsApp about a lab incubator or hot air oven
+
+#### Centrifuge
+
+Common faults
+
+- Centrifuge vibrates heavily or moves on the bench. Often an unbalanced load or a missing tube holder. Worn rubber mounts, a bent motor shaft or worn bearings can also cause it.
+- Motor does not start though the display is on. On brushed motors this is usually worn carbon brushes.
+- Speed stays low or does not reach the set RPM. Often worn carbon brushes or a worn contact ring inside the motor.
+- Lid will not lock, or will not open after the run. Usually a failed lid lock solenoid or latch.
+
+Spare parts
+
+Carbon brushes; rotor heads, angle and swing-out; buckets, tube holders and rubber cushions; lid locks and lid switches; speed regulators and control boards; motors, bearings and rubber mounts; timers and speed knobs; lid gaskets and fuses.
+
+Before you call
+
+- Write down any error code, and whether the fault came suddenly or built up slowly.
+- Tell us if there was vibration, a burning smell or sparks, and at what speed it was set. Please do not run it again to check.
+- Check the mains socket and power cord. With the centrifuge switched off and the rotor fully stopped, put on gloves and look at the tube holders for cracks or missing cushions.
+
+WhatsApp about a centrifuge
+
+#### Laminar air flow and biosafety cabinet
+
+Common faults
+
+- Blower motor hums but does not start. Usually the run capacitor of the motor has failed.
+- Blower is noisy or the whole unit vibrates. Often the motor bearings are worn, or the blower wheel has come loose on its shaft.
+- Air flow is low, or the air flow alarm keeps sounding. On a bench, the pre-filter is often choked with dust. On a biosafety cabinet, a loaded main filter or a drifted air flow sensor is more often the cause.
+- Pressure gauge reads high, or its needle does not move. A high reading usually means the main filter is loaded with dust. A needle that stays at zero often points to a disconnected or kinked gauge tube.
+
+Spare parts
+
+Pre-filters and main HEPA filters; blower motors, blower wheels and run capacitors; UV tubes with chokes, starters and holders; tube lights, LED strips and LED drivers; pressure gauges (manometers) and gauge tubing; sash switches, counterweight cables and sash glass; rocker switches, UV timers and speed regulators; control boards, membrane keypads and table sockets.
+
+Before you call
+
+- Tell us the type: horizontal or vertical laminar air flow bench, or a biosafety cabinet.
+- Note the pressure gauge reading, any alarm or message on the display, and when the fault started.
+- Check the mains socket and power cord. Tell us whether the blower was running, humming or silent when the fault showed up.
+
+WhatsApp about a laminar air flow or biosafety cabinet
+
+#### Medical refrigerator and deep freezer
+
+Common faults
+
+- Temperature rising and the compressor is not running. Often a failed start relay, overload protector or capacitor on the compressor.
+- Compressor runs all day but cooling is weak. Usually a condenser choked with dust, a failed condenser fan or low refrigerant gas from a leak.
+- Deep freezer does not reach its low temperature. Often a leaking lid or door gasket, thick ice on the inner walls or a dusty condenser.
+- Thick ice on the back wall or cooling coil. Often humid room air entering through a worn gasket or a door left ajar.
+
+Spare parts
+
+Door and lid gaskets; compressor start relays, overload protectors and capacitors; condenser and evaporator fan motors; temperature sensors and digital controllers; thermostats, defrost heaters and defrost timers; alarm backup batteries; chart recorder pens and chart paper; compressors and refrigerant gas.
+
+Before you call
+
+- Note the temperature on the display, any error code, and whether the alarm is sounding.
+- Check that the mains socket works and that the voltage stabiliser, if fitted, shows output.
+- Look for visible damage to the door gasket, and tell us when the problem started.
+
+WhatsApp about a medical refrigerator or deep freezer
+
+#### Microscope
+
+Common faults
+
+- Light does not come on, or it flickers. Often a fused halogen bulb, a failed LED or a blown fuse.
+- Image is hazy at 40x or 100x, but clear at 10x. Often immersion oil has dried on the 100x lens or has got onto the 40x lens.
+- Black spots or thread-like marks are seen in the view. Dust on the eyepiece or the condenser often shows as dark spots. Fine branching threads are usually fungus growing on a lens or on the prisms in the head.
+- Stage slides down and the image goes out of focus. Usually the coarse focus tension has become loose, so it cannot hold the weight of the stage.
+
+Spare parts
+
+Halogen bulbs and LED lamp units; objectives: 4x, 10x, 40x and 100x oil immersion; eyepieces, 10x and 15x; mechanical stages and slide holders; condensers with iris diaphragm; fuses, mains cords and power adapters; immersion oil, lens cleaning paper and dust covers.
+
+Before you call
+
+- Tell us which objective gives the problem: 4x, 10x, 40x, 100x or all of them.
+- If you see spots, turn the eyepiece and tell us whether the spots turn with it.
+- If there is no light, check the mains socket and see that the power cord is pushed in fully.
+
+WhatsApp about a microscope
 
 ### Mother and baby care
 
-- Fetal monitor and fetal doppler (CTG machine)
-- Infant incubator
-- Radiant warmer (baby warmer)
-- Phototherapy unit
+#### Fetal monitor and fetal doppler (CTG machine)
+
+Common faults
+
+- Ultrasound transducer has stopped working, with no sound or reading. Often a wire has broken in the cable, near the plug or the transducer.
+- Sound crackles or cuts out when the cable moves. Usually a partly broken wire inside the transducer cable, where it bends most.
+- Toco transducer does not respond, or will not zero. Usually the pressure sensor in the toco transducer has failed, often after a fall or fluid entry.
+- Printer gives blank, faint or streaked paper. Blank paper is often thermal paper loaded wrong side up. Faint print or white lines usually mean a worn print head, dead dots or dirt on the head.
+
+Spare parts
+
+Ultrasound transducers and toco transducers; transducer cables and connectors; transducer belts and belt buttons; CTG thermal paper, Z-fold packs and rolls; thermal print heads and paper rollers; event marker hand switches; batteries and power adapters; probes for hand-held fetal dopplers.
+
+Before you call
+
+- Write down the exact message or error code on the screen, and when the fault started.
+- Look at the mains cord, the adapter and the transducer cables from outside for cuts or bent pins.
+- Tell us which part shows the fault: the screen, the printer, the speaker or one of the transducers.
+
+WhatsApp about a fetal monitor or fetal doppler
+
+#### Infant incubator
+
+Common faults
+
+- Hood does not warm up, or warms very slowly. Often a failed heater, or a fan that is not moving air.
+- High temperature alarm, heater cuts off. Often the fan has stopped, so heat builds up around the heater.
+- Fan failure or air flow alarm. Usually a worn or stuck fan motor, or an impeller that is loose or not seated after cleaning.
+- Air temperature reading is unsteady or shows a sensor error. Usually a failing air temperature sensor or a loose sensor connector.
+
+Spare parts
+
+Air temperature and humidity sensors; skin temperature probes; fan motors and impellers; heater elements; air inlet filters; port door gaskets, latches and sleeves; hood panels and access doors; batteries for transport incubators.
+
+Before you call
+
+- Note the exact alarm message or error code, and which alarm light is on.
+- For a humidity alarm, look at the water level mark on the humidifier tank.
+- If the incubator is not in use, check the mains socket and look for damage on the power cord.
+
+WhatsApp about an infant incubator
+
+#### Radiant warmer (baby warmer)
+
+Common faults
+
+- Heater does not heat, or heats weakly. Often a failed heating element, a loose heater connector or a fault on the control board.
+- Probe fail or sensor error alarm. Usually the thin cable of the skin temperature probe has broken near the plug or the tip.
+- Skin temperature reading jumps or looks wrong. Often a probe wire breaking inside its insulation, or moisture and dirt in the connector.
+- Heater stays fully on and does not cut back. Often the electronic switch that controls the heater has failed and stays on.
+
+Spare parts
+
+Skin temperature probes; heating elements, quartz and ceramic types; control boards and heater drive parts; examination lamp bulbs and LED modules; membrane keypads and display boards; acrylic side panels, latches and hinges; bassinet mattresses; castor wheels with brakes.
+
+Before you call
+
+- If the heater does not cut back, move the baby to another warmer first. Then note the exact alarm, error code or indicator light on the control panel.
+- Tell us which part is the problem, heater, probe reading, display or lamp, and when it started.
+- If the warmer is not in use, check the mains socket and look for damage on the power cord.
+
+WhatsApp about a radiant warmer
+
+#### Phototherapy unit
+
+Common faults
+
+- Some LEDs or tubes are not glowing. On LED units, usually one failed LED or joint that takes out a whole row. On tube units, a worn tube, loose holder or failed ballast.
+- Light flickers or blinks. Often a failing LED driver or electronic ballast, or a loose connector in the lamp head.
+- No lamp lights, though the fan may run. Usually the mains cord, the fuse or the main switch if the unit is fully dead. If the fan runs, the lamp driver or its supply is likely.
+- Light looks bright but measures low on the meter. Usually tubes or LEDs that have lost output with burning hours.
+
+Spare parts
+
+Blue LED boards and LED modules; blue phototherapy tubes, CFL and tube light types; LED drivers and electronic ballasts; tube holders; cooling fans; hour meters and timers; height lock knobs, gas springs and castor wheels; acrylic covers and trays for double surface units.
+
+Before you call
+
+- Take a photo that shows which LEDs or tubes are dark, without looking straight into the light. Note the hour meter reading.
+- Note any error code, and whether the cooling fan can be heard running.
+- If the unit is not in use, check the mains socket and look for damage on the power cord.
+
+WhatsApp about a phototherapy unit
 
 ### Dental, eye and ENT
 
-- Dental chair and dental unit
-- ENT workstation and audiometer
-- Operating microscope
-- Phaco machine
-- Slit lamp and eye clinic equipment
+#### Dental chair and dental unit
+
+Common faults
+
+- Chair does not go up, down or recline. Often a failed lift or backrest motor, a limit switch or a control board relay.
+- Chair does not hold its height and creeps down. On hydraulic chairs, usually a worn cylinder seal or a down valve that does not close fully.
+- High speed handpiece runs weak or stalls. Often worn turbine bearings in the handpiece, low compressor pressure or a leaking coupling gasket.
+- No water spray from handpiece or 3-way syringe. Often an empty water bottle, a bottle that has lost air pressure or a blocked filter. Scale in the water valve or tubing can also stop the flow.
+
+Spare parts
+
+Handpiece tubing, 2 hole and 4 hole, with coupling gaskets; 3-way syringes and syringe tips; foot controls and foot control valves; control block diaphragms and valve kits; compressor capacitors, pressure switches and piston ring kits; suction hoses, tips and filters; solenoid valves for spittoon and cup filler; dental light bulbs and LED modules.
+
+Before you call
+
+- Read the compressor pressure gauge, and tell us whether the pressure builds up and cuts off.
+- Look at the water level in the clean water bottle without unscrewing it, and check the mains switches for chair and compressor.
+- Tell us whether the fault is on one handpiece line or on all of them.
+
+WhatsApp about a dental chair or dental unit
+
+#### ENT workstation and audiometer
+
+Common faults
+
+- Suction at the ENT unit handle is weak or absent. Often the suction tip is blocked, the jar lid seal is cracked or the line filter is wet.
+- Spray gun gives no spray, or only a weak one. Often a spray nozzle or pick-up tube clogged with dried medicine.
+- Cold light source or headlight is dim or dead. No light is usually a fused lamp, a failed LED driver or a blown fuse. Dim light with a good lamp often means broken fibres in the light cable.
+- Scope warmer or mirror heater stays cold. Often a burnt-out heating element, a failed thermostat or a blown thermal fuse.
+
+Spare parts
+
+Suction jars, lid seals, tubing and line filters for ENT units; spray guns, spray nozzles and medicine bottles; light source lamps, LED modules and fibre light cables; headlight bulbs and headlight cables; audiometer headphones, headphone cords and ear cushions; bone vibrators with headband and cord; patient response buttons; tympanometer probe tips, ear tips and printer paper rolls.
+
+Before you call
+
+- For an ENT unit, tell us which function has failed: suction, spray, light or heater. Tell us whether the others still work.
+- Look at the suction jar from outside. See that it is not full, the lid is pressed down evenly and the tubes are pushed on.
+- For an audiometer or tympanometer, note the exact message on the screen. See that the headphone, bone vibrator and probe plugs are pushed in fully.
+
+WhatsApp about an ENT workstation or audiometer
+
+#### Operating microscope
+
+Common faults
+
+- No light on the field, or the whole microscope is dead. No light alone is often a fused lamp, a failed LED module or its driver. If the pedal is dead too, the mains fuse or power supply is likely.
+- Light is weak, yellowish or patchy even with a new lamp. Usually broken fibres in the light guide, or an end face burnt brown by lamp heat.
+- Foot pedal zoom, focus or X-Y does not respond. Often a worn pedal switch, or a pedal cable damaged by pulling or by wheels rolling over it.
+- Head sinks or rises by itself after it is positioned. Usually the arm is out of balance after a camera or assistant scope was added or taken off.
+
+Spare parts
+
+Halogen and xenon lamps, and LED light modules; fibre optic light guides; foot pedals and pedal cables; balance springs, gas springs and brake parts for the arm; eyepieces, objective lenses and their protective glass; beam splitters, assistant scopes and camera adapters; cameras, video cables and monitors; brake handle switches, fuses and power supply units.
+
+Before you call
+
+- If the field is dark or dim, tell us the lamp type: halogen, xenon or LED. If a spare lamp was already tried, tell us whether it helped. Please do not change a lamp for this call.
+- For a pedal problem, tell us which function fails: zoom, focus or X-Y. Tell us also if the pedal cable shows a cut or a crushed spot.
+- If the arm drifts, tell us what was added to or taken off the head lately, such as a camera or an assistant scope.
+
+WhatsApp about an operating microscope
+
+#### Phaco machine
+
+Common faults
+
+- Handpiece fails tuning, or a tuning error shows. Often a loose or worn tip, or moisture in the handpiece plug after autoclaving.
+- Phaco power feels weak even at full pedal. Usually the piezo crystals in the handpiece have weakened after many autoclave cycles, or the tip is worn.
+- Vacuum does not build, or builds very slowly. Often air leaks in at a tubing joint or a cassette that is not seated.
+- Cassette is not detected, or priming fails. Usually a worn cassette latch or seat, or an old cassette that no longer seals.
+
+Spare parts
+
+Phaco handpieces and handpiece cables; phaco tips, sleeves, test chambers and tip wrenches; irrigation and aspiration handpieces; tubing sets and cassettes; foot pedals and pedal cables; vitrectomy cutters; bipolar cables and forceps; pump rollers, pinch valves and display panels.
+
+Before you call
+
+- Write down the exact error message, and whether it comes at priming, at tuning or later.
+- If a second handpiece, cassette or foot pedal was already tried, tell us whether the fault stayed.
+- Look at the pedal cable, the handpiece cable and their plugs for cuts, kinks or bent pins.
+
+WhatsApp about a phaco machine
+
+#### Slit lamp and eye clinic equipment
+
+Common faults
+
+- Slit lamp bulb does not glow. Often a fused bulb, or loose and burnt contacts in the bulb holder.
+- Light is dim, yellowish or flickers. Usually an ageing bulb, a bulb not seated fully, or a dusty or tarnished mirror.
+- Slit is blurred, uneven or will not close fully. Often dust, haze or fungus on the illumination optics, or a bulb sitting out of position.
+- Joystick movement is stiff or jerky. Usually dirt and dried grease on the base rails, the axle and the glide plate.
+
+Spare parts
+
+Slit lamp bulbs, halogen and LED types; bulb holders and lamp cables; illumination mirrors; power supply units and brightness controls; chin rest papers, breath shields and dust covers; printer paper rolls for autorefractometers; chart projector bulbs and remote controls; lensmeter bulbs and marking ink pads.
+
+Before you call
+
+- For a light problem, tell us whether the lamp is halogen or LED, and whether a new bulb was tried.
+- Check the mains socket and power cord, and that the brightness control is not at minimum.
+- For an autorefractometer, note the error message and check that the printer has a paper roll.
+
+WhatsApp about a slit lamp or other eye clinic equipment
 
 ### Wards and physiotherapy
 
-- Hospital bed (ICU and electric beds)
-- Physiotherapy equipment (IFT and TENS machine)
+#### Hospital bed (ICU and electric beds)
+
+Common faults
+
+- Motorised bed does not move at all. Usually no mains at the bed, a damaged power cord or a loose handset plug.
+- Backrest, knee rest or height stops working, others fine. Usually the actuator motor for that function, or its cable.
+- Motor hums or clicks but the section does not lift. Often a stripped nut or gear inside the actuator.
+- Backrest slowly drops under weight. On motorised beds, often a worn bed motor (actuator), or the CPR lever for quick lowering has not gone back to its place.
+
+Spare parts
+
+Linear actuators (bed motors); handsets and handset cables; control boxes and backup batteries; gas springs for backrest and side rails; crank handles and screw assemblies; castor wheels with brakes; side rail latches and side rail sets; head and foot panels and IV rods.
+
+Before you call
+
+- Tell us which function has failed: backrest, knee rest, height, tilt, side rail or wheels.
+- Check that the mains socket works and that the power cord is not crushed under a wheel.
+- Tell us how many beds need attention, and in which ward or floor they are.
+
+WhatsApp about a hospital bed
+
+#### Physiotherapy equipment (IFT and TENS machine)
+
+Common faults
+
+- IFT or TENS display works but no current is felt. Most often a broken lead wire, worn carbon electrodes or dry pads.
+- Current comes on one channel only, or keeps jumping. Usually a damaged lead or socket on the dead channel, or a worn intensity knob.
+- IFT vacuum electrodes do not hold. Usually cracked suction cups, old and cracked hoses or a leaking hose joint.
+- Ultrasound therapy head gives weak or no output. Often a cracked or loosened crystal in the head after a drop, or a broken head cable.
+
+Spare parts
+
+Electrode lead wires for IFT, TENS and stimulators; carbon rubber electrodes, sponge pads and straps; vacuum cups and hoses for IFT; ultrasound therapy heads and head cables; traction ropes, belts and hand switches; shortwave diathermy pads, cables and electronic valves (tubes); wax bath heaters and thermostats; CPM hand controls and power adapters.
+
+Before you call
+
+- Tell us which machine it is, with brand and model, for example IFT, traction or wax bath.
+- Look at lead wires, electrodes and the head cable for cuts, cracks or loose plugs.
+- Note whether the fault is on one channel or all, and any error on the display.
+
+WhatsApp about physiotherapy equipment
+
+## Your machine is not in the list?
+
+Call or WhatsApp and tell us what it is. If we can take it up, we will say so. If we cannot, we will say that too.
 
 ### Spare parts
 
-Sensors, cables, batteries, lamps, gaskets, boards and other parts for hospital machines. Availability depends on the brand and the model.
+Sensors, cables, batteries, lamps, gaskets, boards and other parts for hospital machines. Availability depends on the brand and the model. Before a part is fitted, we tell you if it is new, refurbished or compatible. Compatible means that it is not made by the maker of your machine.
 
-### AMC
+### AMC and CMC
 
-An annual maintenance contract puts your machines on a service schedule, with someone to call when one breaks down.
+We take machines under an annual maintenance contract. An AMC usually covers planned service visits and breakdown calls, and spare parts are charged separately. A comprehensive contract (CMC) usually covers the spare parts that it lists. The written contract names the machines, the visits, what is included and the charges.
 
 ### Where we work
 
-We are based in Miryalaguda, Nalgonda district, and take repair calls from all 33 districts of Telangana, Hyderabad too. For places far from Miryalaguda, call first so that the visit can be planned.
+We take repair calls from all 33 districts of Telangana, including Hyderabad. If your hospital is far from Miryalaguda, call first, so that we can plan the engineer’s visit.
 
 ## Short answers before you call
 
 ### Do you come to our hospital, or do we send the machine?
 
-Many faults are repaired at your hospital or clinic. After we have seen the fault, we tell you if a part must be taken away for repair.
+When we take up the job, an engineer comes to you. Where the fault allows it, the machine is repaired there. If the machine or a part has to go with us, we ask you first.
 
 ### How much does a repair cost?
 
-It depends on the fault and on the parts it needs. Call or WhatsApp with the machine, the brand, the model and the problem, and we will tell you what the repair is likely to need.
+It depends on the fault and on the parts it needs. Tell us about the machine, and we will tell you what the repair is likely to need.
+
+### Do we know the cost before the work starts?
+
+Yes, both times: the charge for a visit or a diagnosis before the engineer sets out, and the cost of the repair before the work starts. You say yes or no.
+
+### Is there a warranty on the repair?
+
+Not every job has one. If there is a warranty on the work or on a part, it is written on the invoice, with its period and what it covers. Ask us before the work starts.
+
+### Our machine is still under its supplier’s warranty. Who do we call?
+
+Call the supplier first. During the warranty the supplier normally repairs the machine. If you call us, tell us about the warranty, or about a service contract with another company.
 
 ### Can you arrange spare parts?
 
-Yes, for many machines. Availability depends on the brand and the model. Send a photo of the nameplate and of the part on WhatsApp and we will tell you what can be arranged.
+Yes, when the part can be had for your brand and model. Send a photo of the nameplate and of the part on WhatsApp and we will tell you what can be arranged.
 
-### Can you also keep the records of our machines?
+### Can one contract cover all our machines?
 
-That is what our software does. [EquipSeva Desk](https://equipseva.com/) keeps one record for every machine in a hospital: papers, service and calibration dates, contracts and breakdowns.
+Send us the list of machines with the brand and the model of each, and we tell you which ones we can take under a contract.
+
+### What should our hospital write down after a repair?
+
+The date, the fault, what was done, the parts and the next service. Our [equipment history card](https://equipseva.com/guides/equipment-history-card/) has room for all of these, as a free format in Excel and PDF.
+
+### Can you keep the records of our machines?
+
+Your own team can keep them in our software, [EquipSeva Desk](https://equipseva.com/). It has one record for every machine: papers, service and calibration dates, contracts and breakdowns. It is made for private hospitals and nursing homes, and it has its own quote.
 
 ## Machine down? Tell us what it is.
 
@@ -585,7 +1425,7 @@ Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to suppor
 
 Medical Equipment Maintenance Software | EquipSeva Desk
 Address: https://equipseva.com/service-calibration-amc-reminders/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Every service, calibration and contract date, before it passes.
@@ -660,6 +1500,8 @@ Sample data
 Desk lists them. It also lists every warranty and contract that ends in the next 60 days.
 
 This is your AMC register: write each AMC or CMC once, with its dates and the machines it covers. A contract can have its own “Renew by” date, and the reminders come before that day.
+
+[AMC or CMC: the difference, and a free sheet to compare offers](https://equipseva.com/guides/amc-cmc-medical-equipment/)
 
 [Picture: Sample machines without a warranty and without a contract, listed in EquipSeva Desk]
 
@@ -1191,24 +2033,32 @@ Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to suppor
 
 ----------------------------------------
 
-Book a Demo of EquipSeva Desk | Contact EquipSeva
+Contact EquipSeva: Equipment Repair and Software Demo
 Address: https://equipseva.com/contact/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
-# See Desk on a video call, or at your hospital.
+# A repair, or a demo?
 
-Send us your hospital’s name and town, the number of beds and about how many machines you have. Please send no files, and never anything about a patient.
+One number for both. Tell us what you need, the name of your hospital or clinic, and the town. Please never send anything about a patient.
 
-## Four ways to reach us
+## For a repair in Telangana
 
-### WhatsApp
+Tell us the machine, the brand, the model and what is wrong. A photo of the nameplate and of the error on the screen helps. We talk the fault through with you and say what it is likely to need. [See the machines we repair](https://equipseva.com/medical-equipment-repair/)
 
-Write to +91 77319 28581. The message is already started. Add your hospital and town, your beds and your machines.
+## For a demo of EquipSeva Desk
+
+Desk is made for private hospitals and nursing homes in India. Tell us the number of beds and about how many machines you have. The price depends on the beds, and we send you a quote. We show you Desk on a video call. Do you want us to come instead? Tell us your town, and we tell you if we can visit your hospital. [See how a hospital starts](https://equipseva.com/how-you-start/)
+
+## How to reach us
 
 ### Phone
 
 Call +91 77319 28581
+
+### WhatsApp
+
+The same number, +91 77319 28581. Start a repair message or start a demo message.
 
 ### Email
 
@@ -1218,21 +2068,90 @@ support@equipseva.com
 
 Miryalaguda, Nalgonda district, Telangana 508207, India
 
-We use your message to answer you and to show you Desk. More about this is on the [privacy page](https://equipseva.com/privacy/).
+We use your message to answer you and, if you give us a job, to plan it and do it. What we keep and who sees it is on the [privacy page](https://equipseva.com/privacy/). Read who we are on the page [about EquipSeva](https://equipseva.com/about/).
 
 ## What happens in the demo?
 
-We show you EquipSeva Desk on a video call. Do you want us to come instead? Tell us your town, and we tell you if we can visit your hospital. Both ways you see a sample hospital with made-up machines. Think of one real case, for example a contract that ends soon or a machine that breaks down often. We show how it looks in Desk.
+You see a sample hospital with made-up machines. Think of one real case, for example a contract that ends soon or a machine that breaks down often. We show how it looks in Desk.
 
 [Five things to ask us in the demo](https://equipseva.com/how-you-start/#demo)
 
 Do you already use Desk? [Sign in here](https://desk.equipseva.com/sign-in)
 
-## Is a machine broken now?
+## A machine to repair, or a demo to see?
 
-For a repair in Telangana, see [medical equipment repair](https://equipseva.com/medical-equipment-repair/). Tell us the machine, the brand, the model and what is wrong.
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
 
-## Tell us your hospital and your beds.
+----------------------------------------
+
+About EquipSeva | Hospital Equipment Repair and Software
+Address: https://equipseva.com/about/
+Updated: 2026-12-25
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
+
+# Who is EquipSeva?
+
+We are a small business in Miryalaguda, Nalgonda district. We repair medical equipment for hospitals and clinics in Telangana, and we make EquipSeva Desk, the software in which a hospital keeps the records of its machines.
+
+## Medical equipment repair
+
+We repair and service machines for hospitals, nursing homes, clinics and laboratories, from the ICU and the operation theatre to the lab and the dental chair. Biomedical engineers do the work. We arrange spare parts and take machines under an AMC or a CMC.
+
+We take repair calls from all 33 districts of Telangana.
+
+[See the machines we repair](https://equipseva.com/medical-equipment-repair/)
+
+## EquipSeva Desk
+
+Our software keeps one record for every machine in a hospital: papers, service and calibration dates, contracts and breakdowns. It opens in a browser, on a computer or a phone.
+
+It is made for private hospitals and nursing homes in India.
+
+[See EquipSeva Desk](https://equipseva.com/)
+
+[Picture: A sample breakdown of an autoclave in EquipSeva Desk: five steps with their times, 26 hours from the report until the ward confirmed]
+
+Sample data
+
+## What you can count on
+
+### The cost comes first
+
+If there is a charge for the visit or the diagnosis, you know it before the engineer sets out. Before we start a repair or order a part, we tell you the cost and wait for your go-ahead.
+
+### You know which part goes in
+
+Before a part is fitted, we tell you if it is new, refurbished or compatible. Compatible means that it is not made by the maker of your machine.
+
+### A clear no
+
+If we cannot take up a machine, we say so.
+
+### Your records stay yours
+
+While your hospital uses Desk, the owner of its account can take all its records out at any time, without asking us.
+
+### No patient data
+
+Desk has no field for it, and we never ask for it. Please send us nothing about a patient.
+
+### One number for both
+
++91 77319 28581, for calls and WhatsApp, for a repair and for the software.
+
+## How we write our guides
+
+Our guides are for the people who look after machines in Indian hospitals. Every guide names its sources with a link, and the day on which it was checked. The formats are free, and we do not ask for your name or number.
+
+NABH’s own files say what NABH asks, and our guide links to them. EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
+
+## Where we are
+
+EquipSeva, Miryalaguda, Nalgonda district, Telangana 508207, India. If your hospital is far from Miryalaguda, call first, so that we can plan the engineer’s visit. The demo of the software is held on a video call, or at your hospital when a visit is possible.
+
+## A machine to repair, or a demo to see?
 
 EquipSeva Desk, the software: https://equipseva.com/
 Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
@@ -1242,7 +2161,7 @@ Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to suppor
 
 Free Hospital Equipment Formats in Excel and PDF | EquipSeva
 Address: https://equipseva.com/guides/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Guides and blank formats for your own registers.
@@ -1277,6 +2196,22 @@ How often to service each machine, and a blank yearly plan in Excel and PDF.
 - [PDF](https://equipseva.com/files/medical-equipment-pm-schedule-format.pdf)
 - [Filled sample](https://equipseva.com/files/medical-equipment-pm-schedule-sample.pdf)
 
+## [Calibration register](https://equipseva.com/guides/calibration-register/)
+
+The columns, how to read a certificate, and a blank format in Excel and PDF.
+
+- [Excel](https://equipseva.com/files/calibration-register-format.xlsx)
+- [PDF](https://equipseva.com/files/calibration-register-format.pdf)
+- [Filled sample](https://equipseva.com/files/calibration-register-sample.pdf)
+
+## [AMC and CMC for medical equipment](https://equipseva.com/guides/amc-cmc-medical-equipment/)
+
+The difference, what to ask, and a sheet to compare offers in Excel and PDF.
+
+- [Excel](https://equipseva.com/files/amc-cmc-format.xlsx)
+- [PDF](https://equipseva.com/files/amc-cmc-format.pdf)
+- [Filled sample](https://equipseva.com/files/amc-cmc-sample.pdf)
+
 ## Or keep it all in one place.
 
 EquipSeva Desk holds the register, the dates, the breakdowns and the reports together.
@@ -1289,7 +2224,7 @@ Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to suppor
 
 NABH Equipment Checklist: Entry-Level and 6th Edition
 Address: https://equipseva.com/guides/nabh-medical-equipment/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # What does NABH ask about medical equipment?
@@ -1367,7 +2302,7 @@ The table uses the elements for full accreditation. EquipSeva Desk holds records
 ## Three things that confuse people
 
 - The numbers on NABH’s samples. Its free sample files for the equipment list and the maintenance plan carry the labels FMS.4.b and FMS.4.c, although they are filled with medical equipment. In the 6th edition, medical equipment is FMS.5.b and FMS.5.c.
-- NABH and NABL. NABH accredits hospitals. NABL accredits laboratories, including those that calibrate. The equipment elements that we read ask for calibration at set times and do not name NABL.
+- NABH and NABL. NABH accredits hospitals. NABL accredits laboratories, including those that calibrate. The equipment elements that we read ask for calibration at set times and do not name NABL. [How to read a calibration certificate](https://equipseva.com/guides/calibration-register/).
 - Lifts, generators and pumps. They are not medical equipment. In the 6th edition they have their own standard, FMS.4. In Entry-Level it is FMS.2.a. In the SHCO book, FMS.3 is for medical and support equipment together.
 
 ## Questions
@@ -1405,17 +2340,21 @@ We read the public books, not the paid guidebook to the 6th edition. If a number
 
 ## More guides
 
-### Equipment history card
+### Calibration register
 
-What to write, a filled sample, and a blank format in Excel and PDF.
+The columns, how to read a certificate, and a blank format in Excel and PDF.
+
+### Medical equipment PM schedule
+
+How often to service each machine, and a blank yearly plan in Excel and PDF.
 
 ### Breakdown register and downtime
 
 The columns, how to count the hours, and a blank format in Excel and PDF.
 
-### Medical equipment PM schedule
+### Equipment history card
 
-How often to service each machine, and a blank yearly plan in Excel and PDF.
+What to write, a filled sample, and a blank format in Excel and PDF.
 
 ## Make the file from your own records.
 
@@ -1427,7 +2366,7 @@ Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to suppor
 
 Equipment History Card: Format and Filled Sample
 Address: https://equipseva.com/guides/equipment-history-card/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Equipment history card: format and filled sample.
@@ -1540,13 +2479,17 @@ Sample data
 
 ## More guides
 
-### What NABH asks about medical equipment
-
-Entry-Level and full accreditation in plain words, element by element.
-
 ### Breakdown register and downtime
 
 The columns, how to count the hours, and a blank format in Excel and PDF.
+
+### AMC and CMC for medical equipment
+
+The difference, what to ask, and a sheet to compare offers in Excel and PDF.
+
+### Calibration register
+
+The columns, how to read a certificate, and a blank format in Excel and PDF.
 
 ### Medical equipment PM schedule
 
@@ -1562,7 +2505,7 @@ Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to suppor
 
 Hospital Breakdown Register: Format and Downtime
 Address: https://equipseva.com/guides/breakdown-register-downtime/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Breakdown register: the columns, and how to count downtime.
@@ -1668,6 +2611,10 @@ The broken machine is still down. Write the standby beside the hours. Do not sub
 
 Keep it on the history card with its own hours, not in the breakdown register. A breakdown starts with a complaint. Planned service has none.
 
+**A machine fails its calibration**
+
+Open a line. Time 1 is the moment when the fault was found. The line ends when the ward has the machine back, after a second calibration. See the [calibration register](https://equipseva.com/guides/calibration-register/).
+
 **“Done”, but the ward says that it does not work**
 
 The line stays open. No new line and no new start.
@@ -1711,6 +2658,8 @@ The first two need one more time in the register: when the repair started. Avera
 - Critical machines are not marked. Nobody can show their downtime alone.
 - The cause is not written down. Nobody can prevent the next breakdown.
 
+Is a machine down now, in Telangana? We repair medical equipment. The page [Which machines do we repair?](https://equipseva.com/medical-equipment-repair/#machines) names the common faults of each machine and what to note before you call.
+
 ## How EquipSeva Desk keeps the register
 
 The ward scans the label on the machine, and the first time is on record. Your team writes down the other steps, each with its time.
@@ -1735,13 +2684,17 @@ EquipSeva is independent and not part of NABH. NABH alone decides on certificati
 
 ## More guides
 
-### What NABH asks about medical equipment
-
-Entry-Level and full accreditation in plain words, element by element.
-
 ### Equipment history card
 
 What to write, a filled sample, and a blank format in Excel and PDF.
+
+### AMC and CMC for medical equipment
+
+The difference, what to ask, and a sheet to compare offers in Excel and PDF.
+
+### Calibration register
+
+The columns, how to read a certificate, and a blank format in Excel and PDF.
 
 ### Medical equipment PM schedule
 
@@ -1757,7 +2710,7 @@ Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to suppor
 
 Medical Equipment PM Schedule: How Often, With Format
 Address: https://equipseva.com/guides/medical-equipment-pm-schedule/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Medical equipment PM schedule: how often to service each machine.
@@ -1864,13 +2817,15 @@ In our sample, 13 visits were planned until 30 June. 12 were done by then: 92.3 
 
 PM is care at planned times: cleaning, checking and changing worn parts, so that the machine fails less often. Calibration compares what the machine shows or gives with a known standard, so that you can trust the number.
 
-The heading of the NHSRC table names both, with one number of visits. It does not say which visit includes calibration. So keep two dates for each machine that measures or gives a dose.
+The heading of the NHSRC table names both, with one number of visits. It does not say which visit includes calibration. So keep two dates for each machine that measures or gives a dose. The second one belongs in a [calibration register](https://equipseva.com/guides/calibration-register/).
 
 ## What does the AMC or CMC say?
 
-In an AMC you pay for the service, and spare parts are usually billed on top. A CMC usually includes some or all parts. Read the list of parts in your own contract, because the name alone does not decide it.
+In an AMC you pay for the service, and spare parts are usually billed on top. A CMC usually includes some or all parts. Read the list of parts in your own contract, because the name alone does not decide it. [AMC and CMC compared, with the questions to ask](https://equipseva.com/guides/amc-cmc-medical-equipment/).
 
 Look also for the number of PM visits a year. If the contract promises two and your plan says four, somebody has to do the other two.
+
+In Telangana we take machines under a contract ourselves: [AMC and CMC](https://equipseva.com/medical-equipment-repair/#amc).
 
 ## What does NABH ask about planned maintenance?
 
@@ -1910,9 +2865,13 @@ EquipSeva is independent and not part of NABH. NABH alone decides on certificati
 
 ## More guides
 
-### What NABH asks about medical equipment
+### Calibration register
 
-Entry-Level and full accreditation in plain words, element by element.
+The columns, how to read a certificate, and a blank format in Excel and PDF.
+
+### AMC and CMC for medical equipment
+
+The difference, what to ask, and a sheet to compare offers in Excel and PDF.
 
 ### Equipment history card
 
@@ -1923,6 +2882,436 @@ What to write, a filled sample, and a blank format in Excel and PDF.
 The columns, how to count the hours, and a blank format in Excel and PDF.
 
 ## Put the next dates in one calendar.
+
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+
+----------------------------------------
+
+Calibration Register for Hospital Equipment: Free Format
+Address: https://equipseva.com/guides/calibration-register/
+Updated: 2026-12-25
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
+
+# Calibration register: format and filled sample.
+
+A calibration register shows when each machine was last compared with a known standard, who did it, what came out, and when it is due again. One calibration is one line.
+
+The formats are free, and we do not ask for your name or number. Checked against public guidelines on 25 December 2026.
+
+## Take the blank format
+
+One A4 sheet holds nine calibrations. The Excel file holds 200. It counts the next due date from your interval, and it shows what is overdue, what is due in 30 days and which machine has no calibration yet.
+
+[Picture: A blank calibration register: one line for each calibration, with the certificate number, the result and the next due date]
+
+- [Blank format in Excel (Excel file, 36 KB)](https://equipseva.com/files/calibration-register-format.xlsx)
+- [Blank format to print (PDF, A4 landscape, 27 KB)](https://equipseva.com/files/calibration-register-format.pdf)
+- [Filled sample (PDF, A4 landscape, 58 KB)](https://equipseva.com/files/calibration-register-sample.pdf)
+
+## What to write in each column
+
+| Column | Write this | Why |
+| --- | --- | --- |
+| Machine, asset number, department | The same words as in your equipment register | One line must lead to one machine |
+| Make, model, serial number | Copy them from the nameplate | The same serial number must be on the certificate |
+| What was checked | The values, for example flow at 5 and 50 ml/h | A certificate for one value says nothing about the others |
+| Calibrated on | The day of the measurement | The next date counts from it, not from the day on which the paper came |
+| Calibrated by, certificate number | The company or laboratory, and its NABL number if it has one | You find the certificate again. The same number goes on the history card |
+| Within limits? | Yes, only if every value is inside its limits | One wrong value is enough for No |
+| If not: what was done | Not used from (date), adjusted or repaired by, number of the new line | Nobody works with a machine that measures wrongly |
+| Next due, interval from | The day of the calibration plus your interval, and where the interval comes from | The calendar and the sticker use this date |
+
+Start with one line for each machine that needs calibration, also when it was never done. Leave its date empty. So you see at once which machines have no calibration at all.
+
+## How to read a calibration certificate
+
+A stamp is not a result. Look for these points before you write “Yes”.
+
+- The serial number. Is it the one on the nameplate of your machine?
+- The values. For each point: what the standard gave, and what your machine showed.
+- The limits. A certificate can show how far the machine is off, and not say how far it may be off. Take the limits from the maker’s manual, or ask the maker. When you order the calibration, ask for the limits on the certificate, with their source.
+- The uncertainty. The guideline of the National Health Systems Resource Centre (NHSRC) says that a certificate must state it. It tells how exact the measurement itself was. Is a value close to its limit? Ask the calibration laboratory what this means.
+- The instrument that was used. Look for its name, its serial number and its own calibration. That one must still have been valid on the day of yours.
+- The laboratory. NABL accredits calibration laboratories in India under ISO/IEC 17025. This is voluntary for a laboratory. Our advice: look at the scope, the list of what it is accredited for, and see if your kind of measurement is in it. You can [look up a laboratory at NABL](https://nablwp.qci.org.in/laboratorysearchone): choose calibration, then medical devices.
+
+A service report with the word “calibrated” and no values does not show that a machine measures right.
+
+## Which machines need calibration?
+
+Our rule of thumb: those that measure something or give a dose. NHSRC’s guideline for public hospitals has a list of machines for testing and calibration, with the instrument that checks each of them. This is a part of it:
+
+From NHSRC’s list for public hospitals, in our words
+
+| Machine | Checked with |
+| --- | --- |
+| Ventilator, anaesthesia machine, BiPAP and CPAP machine | Gas flow analyser |
+| Multi-para monitor | Patient monitor simulator |
+| BP apparatus, digital | Blood pressure (NIBP) simulator |
+| ECG machine | ECG simulator |
+| Defibrillator | Defibrillator analyser |
+| Infusion pump and syringe pump | Infusion pump analyser |
+| Electrosurgical unit (cautery) | Electrosurgical analyser |
+| Radiant warmer | Incubator and radiant warmer analyser |
+| Phototherapy unit | Radiometer, which measures the strength of the light |
+| Weighing scale, baby scale | Reference weights |
+| Autoclave | Pressure and temperature calibrator |
+| Oxygen concentrator | Oxygen analyser and pressure gauge |
+| Dialysis machine | Dialysis reference meter |
+| Centrifuge | Tachometer, which measures the speed |
+
+For most of these machines the list names an electrical safety analyser as well. That is a separate test, see below. Laboratory analysers are checked with calibrators and controls, the way the maker says. X-ray machines, C-arms and CT scanners are tested under the rules of the AERB. This guide does not cover them.
+
+## How often?
+
+Take the interval from the maker’s manual. If the manual has none, ask the maker. Then decide in your hospital: a machine that is used a lot, is critical or was off last time can need a shorter interval. Write the rule down.
+
+NHSRC’s guideline points the same way: the interval depends, among other things, on the maker’s advice, the use, the accuracy that is needed and how stable the machine is. The only table with numbers that we found in it is the one of visits a year, and it names service and calibration together. [See the numbers in our PM schedule](https://equipseva.com/guides/medical-equipment-pm-schedule/).
+
+So write down two things for each machine: the interval, and where you found it. “12 months, manual, page 88” is an answer. “12 months” alone is not.
+
+## What to do when a machine is not within limits
+
+The guidelines that we read give no steps for this. This is our advice.
+
+1. Take it out of use at once. Ask the engineer for the readings before the visit ends, and do not wait for the certificate. Put a label “Do not use” on the machine. Give the ward the standby machine. If there is none, tell the head of the department.
+2. Look back. The machine may have been wrong since its last good calibration. Tell the head of the department and the quality in-charge in writing. The doctors decide what it means.
+3. Have it adjusted or repaired. Open a line in the [breakdown register](https://equipseva.com/guides/breakdown-register-downtime/), as for a fault that is found during service, so that the days are counted. Write the report number in both registers.
+4. Calibrate it again before it goes back. This is a new line with a new certificate. Keep both.
+
+Did the engineer adjust the machine during the same visit? Ask for the readings before and after, and write two lines with the same date: No, then Yes.
+
+Does the machine need a repair, in Telangana? We repair medical equipment. See [which machines we repair](https://equipseva.com/medical-equipment-repair/#machines).
+
+## A filled sample
+
+A made-up hospital. The syringe pump was not within limits, so it has two lines.
+
+Four of eight lines. Sample data
+
+| Machine | What was checked | Calibrated on | Certificate | Within limits? | What was done | Next due |
+| --- | --- | --- | --- | --- | --- | --- |
+| Patient monitor, ICU-MON-04 | ECG rate, SpO2, NIBP, temperature | 18 Mar 2026 | CAL-457 | Yes |  | 18 Mar 2027 |
+| Defibrillator, EMR-DEF-02 | Energy at 5 steps, charging time | 18 Mar 2026 | CAL-458 | Yes |  | 18 Mar 2027 |
+| Syringe pump, ICU-SYR-03 | Flow at 5 and 50 ml/h, occlusion alarm | 18 Mar 2026 | CAL-459 | No | Too fast at 5 ml/h. Not used from 18 March, ICU head told. Breakdown register no. 33. Adjusted by X Med on 24 March, SR-1201 |  |
+| Syringe pump, ICU-SYR-03 | Flow at 5 and 50 ml/h, occlusion alarm | 27 Mar 2026 | CAL-471 | Yes | Back in use on 27 March | 27 Mar 2027 |
+
+The interval of 12 months is made up. It is no advice. [Open the whole sheet as PDF](https://equipseva.com/files/calibration-register-sample.pdf).
+
+## Calibration, service, safety test: what is the difference?
+
+| Job | The question | The paper |
+| --- | --- | --- |
+| Calibration | Does the machine show or give the right value? | Certificate with values |
+| Service (PM) | Is it clean, complete and ready for work? | Signed service report |
+| Electrical safety test | Does electric current leak from it? | Test report with the leakage currents |
+
+One visit can hold all three. They are still three entries, each with its own next date.
+
+## What does NABH ask?
+
+Inspect and calibrate medical equipment at set times. In Entry-Level, 2nd edition, this is inside FMS.2.b, a Core element. In full accreditation it is FMS.5.d for more than 50 beds and FMS.3.d for up to 50 beds, both Commitment.
+
+In the parts that we read, NABH names no number of months. For the machines of the laboratory the Entry-Level guidebook says: as often as the maker or the professional bodies advise (AAC.5.e). The equipment elements do not name NABL.
+
+NABH’s sample file for FMS.5.d is a calibration certificate, and its sample checklist for Entry-Level of May 2026 asks for calibration records. [What NABH asks, element by element](https://equipseva.com/guides/nabh-medical-equipment/).
+
+## Mistakes that make a register useless
+
+- The certificate is filed, and nobody read the values.
+- The serial number belongs to another machine. It happens when one engineer checks eight monitors in one round.
+- Only the sticker is new, and there is no certificate.
+- The machine failed, and it is back in the ward without a second calibration.
+- The certificates are only in the e-mail of the calibration company. When the company changes, the history is gone.
+
+## How EquipSeva Desk keeps the register
+
+You enter each calibration with its date, its laboratory, the result and the certificate. Desk keeps the paper with the machine and puts the next date in the calendar. If a calibration fails, the machine stays due until it passes.
+
+In Desk you see a reminder 60, 30 and 7 days before the date, on the day, and every week while it is overdue.
+
+The report “PM and calibration status” lists each machine with the calibrations of the period that you choose, the result and the next date, in PDF and Excel. You can print stickers with the last and the next date.
+
+[Service, calibration and contract dates](https://equipseva.com/service-calibration-amc-reminders/)
+
+[Picture: First page of a sample report on service and calibration, made by EquipSeva Desk]
+
+Sample data
+
+## Sources
+
+- [NHSRC, Guidelines on Equipment Maintenance, Calibration and Testing (PDF)](https://nhsrcindia.org/sites/default/files/2026-07/Guidelines%20on%20Equipment%20Maintenance%2C%20Calibration%20and%20Testing%20(1).pdf): visits a year on the printed pages 17 to 19, laboratories on 35, certificate and interval on 36 and 37, list of machines on 39 to 50. Written for public hospitals
+- [NABH, Entry-Level guidebook, 2nd edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/11/18095913/Guidebook-to-NABH-Certification-Standards-for-Entry-Level-Hospital-2nd-Edition-1.pdf#page=137): AAC.5.e on the printed page 37, FMS.2.b on 126 and 127
+- [NABH, hospital standards, 6th edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/07/13111206/NABH-Hospital-Accreditation-Standard-6th-Edition-January-2025.pdf#page=155): FMS.5.d on the printed page 144
+- [NABH, SHCO standards, 3rd edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/07/13110738/SHCO-Standards-3rd-Edition.pdf#page=124): FMS.3.d on the printed page 117
+- [NABH, Entry-Level checklist for facility management, May 2026 (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/08/11181110/Facility-Management-System-Checklist.pdf)
+
+EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
+
+## More guides
+
+### Medical equipment PM schedule
+
+How often to service each machine, and a blank yearly plan in Excel and PDF.
+
+### Equipment history card
+
+What to write, a filled sample, and a blank format in Excel and PDF.
+
+### Breakdown register and downtime
+
+The columns, how to count the hours, and a blank format in Excel and PDF.
+
+### What NABH asks about medical equipment
+
+Entry-Level and full accreditation in plain words, element by element.
+
+## Put the next calibration in your calendar.
+
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+
+----------------------------------------
+
+AMC and CMC for Medical Equipment: Difference and Format
+Address: https://equipseva.com/guides/amc-cmc-medical-equipment/
+Updated: 2026-12-25
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
+
+# AMC or CMC? The difference, and a sheet to compare offers.
+
+AMC means annual maintenance contract: the service has a fixed price, and spare parts cost extra. CMC means comprehensive maintenance contract: spare parts are in the price, as far as your contract lists them.
+
+The formats are free, and we do not ask for your name or number. Checked against public guidelines on 25 December 2026.
+
+## Take the blank format
+
+Two sheets. The first puts three offers for one machine side by side. The second is a register of your warranties and contracts.
+
+The Excel file adds up the money for all years, shows the lowest offer and counts the questions that an offer leaves open. In the register it shows when to ask for new offers.
+
+[Picture: A blank sheet for three AMC or CMC offers for one machine: what is in the price, the hours, the rules, and the money for all years]
+
+- [Blank format in Excel (Excel file, 53 KB)](https://equipseva.com/files/amc-cmc-format.xlsx)
+- [Blank format to print (PDF, A4 landscape, 61 KB)](https://equipseva.com/files/amc-cmc-format.pdf)
+- [Filled sample (PDF, A4 landscape, 118 KB)](https://equipseva.com/files/amc-cmc-sample.pdf)
+
+## Warranty, AMC and CMC: what is the difference?
+
+| Cover | What you pay | Spare parts | When |
+| --- | --- | --- | --- |
+| Warranty | Nothing on top. It is in the price of the machine | Free, inside the conditions of the warranty | The first years after you buy |
+| AMC, annual maintenance contract | A fixed price a year for the service visits | You pay for each part | After the warranty |
+| CMC, comprehensive maintenance contract | A higher fixed price a year | In the price, as far as the contract lists them | After the warranty |
+| No contract | Each visit | You pay for each part | At any time |
+
+CAMC, comprehensive annual maintenance contract, is another name for a CMC.
+
+The guideline of the National Health Systems Resource Centre (NHSRC) for public hospitals draws the same line: in an AMC the spare parts are billed, in a CMC they are free of cost. Both can be with the maker or with another service company.
+
+## The name does not decide what is in the price
+
+Two contracts can have the name CMC and still cover different things. Three examples:
+
+From public tenders, in our words
+
+| Tender | What its CMC covers |
+| --- | --- |
+| ESIC medical college, Alwar: cath lab, 2025 | Service, calibration and spare parts. Consumables are not covered |
+| JIPMER, Puducherry: medical equipment, 2024 | Accessories, sensors, probes and the batteries of the UPS. Plastic and glass parts only if they were made with a fault |
+| HLL Lifecare: echo machines, 2026 | All spare parts, and the service kits that the maker asks for. Only single-use items are not covered |
+
+So ask each company for two lists: what is in the price, and what is not. The second list needs the price of each part, and how often it is replaced. A tender of the State of Maharashtra from 2025 asks for exactly this.
+
+## What to ask before you sign
+
+The sheet has a line for each of these questions. Let the company write its answers into the contract.
+
+- Which parts are in, and which are out? Ask about batteries, sensors, probes, cuffs and cables by name, because they wear out first. Then ask about filters and service kits.
+- Is calibration in the price, with a certificate? A service visit is not a calibration. [What a certificate must show](https://equipseva.com/guides/calibration-register/).
+- How many planned visits a year? Compare with your [PM schedule](https://equipseva.com/guides/medical-equipment-pm-schedule/). If the schedule says four and the offer says two, who does the other two? Ask for a signed report after each visit, with the parts that were changed. Your history card needs it.
+- How many hours until the engineer is here, and until the machine works? These are two numbers. Ask if nights and Sundays count.
+- Do we get a standby machine? After how many days, and who pays for the transport?
+- What is not covered at all? Ask about wrong use, liquids, power faults and repairs by others. The government’s programme for public hospitals does not cover damage by the user either.
+- Who does the work? Ask who trained the engineers on this model, and where the spare parts come from. Then call two hospitals that have a contract with this company.
+- Until which year can we get parts for this model? For an old machine a company may not offer a CMC any more.
+- How much can the price rise? Ask for a fixed price, or for one percentage for all the years.
+
+Does one contract cover many machines? Then it should name each machine with its serial number. A machine that is not on the list may not be covered.
+
+In Telangana we take machines under a contract ourselves. Put our offer into the same sheet, and ask us the same questions. See [AMC and CMC from EquipSeva](https://equipseva.com/medical-equipment-repair/#amc).
+
+## Which is cheaper, AMC or CMC?
+
+The spare parts decide. Look at five years, not at one. This is a made-up ventilator:
+
+Sample data. The prices are made up and are no advice
+
+| Money | Offer A: AMC | Offer B: CMC | Offer C: CMC |
+| --- | --- | --- | --- |
+| Price for the first year | Rs 30,000, and 18% tax on top | Rs 62,000, and 18% tax on top | Rs 88,000, tax is inside |
+| Price rise each year | 5% | 5% | None |
+| The contract, five years | Rs 1,95,607 | Rs 4,04,255 | Rs 4,40,000 |
+| On top: parts and calibration, five years | Rs 2,55,000 | Rs 15,000 | Rs 0 |
+| Together | Rs 4,50,607 | Rs 4,19,255 | Rs 4,40,000 |
+
+The AMC has the lowest price. With Rs 45,000 for parts and Rs 6,000 for calibration a year it still costs the most. If the parts cost only Rs 20,000 a year, it would be the cheapest, with Rs 3,25,607. At about Rs 38,700 for parts a year, A and B cost the same.
+
+So the number that decides is in your own file: what did the parts cost in the last three years? The [history card](https://equipseva.com/guides/equipment-history-card/) of the machine shows it.
+
+Money is not all. Offer C costs Rs 20,745 more than B in five years. For that it covers the batteries, brings a standby machine after three days and promises a higher uptime. For a ventilator without a second one, this can be worth it.
+
+Compare all prices with tax, or all without. Ask your accountant about the rate.
+
+### What does a CMC cost in a year?
+
+We found no official price list. But these public papers name a share of the price of the machine:
+
+A CMC for one year, as a share of the price of the machine
+
+| Machines | CMC a year | Source |
+| --- | --- | --- |
+| Simple machines | About 2 to 5% | Government’s programme for public hospitals, 2015 |
+| Very complex machines | About 7 to 12% | The same programme |
+| Many different machines together | About 5 to 10% | The same programme |
+| MRI and CT scanners | 5 to 15% | Study of the Competition Commission of India, 2024 |
+| Machines for district hospitals | 5%. An AMC: 0.5% | A tender of the State of Maharashtra, 2025 |
+
+These numbers give you a first idea. Your offer for one machine can be different, and an old machine costs more to maintain than a new one. So ask for two or three offers.
+
+## Which machines need a CMC?
+
+NHSRC’s guideline says: specialised machines and those that save lives need a CMC with all spare parts. A Health Ministry report from 2024, written for its own hospitals, goes by the price and by the life of the machine:
+
+From the Health Ministry’s report, in our words
+
+| Machine | Suggestion |
+| --- | --- |
+| Up to Rs 5 lakh | One year of warranty. Then AMC or CMC, as the hospital decides |
+| Above Rs 5 lakh, with a life of more than two and less than ten years | Two years of warranty, then a CMC for the rest of its life |
+| High-end, with a life of ten years or more | Two years of warranty, then eight years of CMC |
+| With a life of less than three years | One year of warranty, then an AMC. No CMC |
+
+These rules do not bind a private hospital. Our advice is to ask three questions:
+
+1. Does care stop when this machine stops, and is there no second one? Take a CMC with short hours and a standby machine.
+2. Is there a part that costs more than a year of contract, or that only the maker sells? Take a CMC, and let this part be on the list.
+3. Is it a simple machine with cheap parts, and is there a second one? An AMC is enough, or you call an engineer when you need one.
+
+## When should you ask for offers?
+
+- Three months before the warranty or the contract ends. This is the advice in NHSRC’s guideline. Then there is no gap without a contract.
+- Better: before you buy the machine. Ask for the AMC and the CMC price for the years after the warranty, and let them be fixed. NHSRC speaks of two years of warranty and eight years of CMC.
+- Fix the price of the consumables that only the maker sells. The Health Ministry’s report names oxygen sensors for ventilators, and batteries. Its advice for such items: for two years they are in the price of the machine, and for the next three years their price is fixed on the day you buy.
+- Do not pay twice. A paid contract starts after the warranty, not inside it. This is a rule for the government’s own purchases, and a good one for yours. Ask for the exact day.
+- Do you want to change from an AMC to a CMC later? Ask what the company will check first, and who pays for the faults that it finds.
+
+## What does 95% uptime mean?
+
+Uptime is the share of the year in which the machine can be used. The rest is the time that it may be down.
+
+| Uptime | Days down that this allows in a year |
+| --- | --- |
+| 90% | 36 |
+| 95% | 18 |
+| 98% | 7 |
+| 99% | 3 to 4 |
+
+95% sounds high. But the machine can be down for 18 days in one go, and the promise is still kept. So ask for a second number: the longest time for one breakdown.
+
+In the government’s programme for public hospitals from 2015, no single breakdown may last longer than seven days. A life-saving machine may be down for a day and a half in a month. After that the company has 12 hours to bring a substitute. A tender of Jammu and Kashmir from 2025 allows 72 hours for one breakdown. For a life-saving machine it is shorter: after 24 hours the company has 12 more hours to bring a standby machine.
+
+And how does the company count: all days and nights, or only working hours? The same breakdowns give different numbers. Write down when the ward reported the fault, and when the ward confirmed that the machine works again. NABH’s Entry-Level guidebook counts from the one to the other. The [breakdown register](https://equipseva.com/guides/breakdown-register-downtime/) adds up the hours.
+
+## Delays, payment and the end of the contract
+
+- What happens when the company is late? Some contracts become longer, for example by two days for each day on which the machine was down. Others give money back for each day. Ask if there is an upper limit.
+- Does each page say the same? We read two public tenders that name two different times to attend a complaint. One says 6 hours on one page and 24 hours on another. The other one says 8 hours and 24 hours. Ask which time counts.
+- When do you pay? The government’s purchase manual names payment each half-year or each quarter. Money in advance is limited there to the amount for six months.
+- How can you end it? The same manual wants a way out, with a notice of one to three months.
+
+## The contract register
+
+One line for each machine and each contract. The warranty is a line too. A machine without a contract gets a line with the word “None”: nobody has to come when it stops.
+
+| Column | Write this | Why |
+| --- | --- | --- |
+| Company, contract number, phone | As on the paper | The ward calls the right company first |
+| Kind | Warranty, AMC, CMC or None | You see at once who pays for a part |
+| From, to | The dates of this contract | A new contract gets a new line, and the old one stays |
+| Amount, tax, paid on | The amount for a year, and the days of the payments | NABH’s sample list has these columns as well |
+| Visits, hours | What the company promised | You can compare it with what really happened |
+| Not covered | The two or three things that cost you money | The ward sees them before it calls |
+| Ask for offers from | The end of the contract minus three months | In Excel this date comes by itself |
+
+Four of ten lines, seen on 20 December 2026. Sample data
+
+| Machine | Company, contract | From | To | Not covered | State |
+| --- | --- | --- | --- | --- | --- |
+| Patient monitor, ICU-MON-04 | X Med, CMC-27 | 10 Mar 2026 | 9 Mar 2027 | Cuffs, cables | Ask for offers now |
+| Ventilator, ICU-VEN-01 | X Med, CMC-19 | 1 Apr 2026 | 31 Mar 2027 | Batteries | Running, next one ready |
+| Ultrasound, RAD-USG-01 | V Med, AMC-7 | 1 Dec 2025 | 30 Nov 2026 | Probes, all spare parts | Ended |
+| OT table, OT-TAB-01 | None |  |  |  | No contract |
+
+[Open both filled sheets as PDF](https://equipseva.com/files/amc-cmc-sample.pdf).
+
+## Does NABH ask for an AMC or a CMC?
+
+Two NABH books do not use these words: Entry-Level, and full accreditation for more than 50 beds. The book for up to 50 beds has CMC only in its list of short forms. All three ask for planned maintenance and for calibration. Entry-Level says that a breakdown needs an answer at night and on weekends as well (FMS.2.b).
+
+NABH offers sample checklists on its website. The one of January 2025 asks for an AMC, a CMC or biomedical engineers of the hospital. The newer one of May 2026 asks for a maintenance plan and for records, and names no contract. So a contract is one way, and not the only one.
+
+For every service that comes from outside, Entry-Level wants a written agreement. It names what is done, and until when it is valid. The hospital checks the quality at least once a year (ROM.3.b). We think that this includes your AMC and CMC. [What NABH asks, element by element](https://equipseva.com/guides/nabh-medical-equipment/).
+
+## How EquipSeva Desk keeps your contracts
+
+You write each contract once: the company, the dates, the visits a year, the promised hours and the machines that it covers. Desk lists the machines that have no warranty and no contract, and the cover that ends in the next 60 days.
+
+A contract can have its own “Renew by” date. In Desk you see a reminder 60, 30 and 7 days before it, on the day, and every week while it is overdue.
+
+When a machine breaks down, Desk shows who covers it. You send the ready message from your own phone. Write down in Desk when you sent it, when the company answered and when the machine worked again. Then you see the real hours beside the hours of the contract.
+
+[Service, calibration and contract dates](https://equipseva.com/service-calibration-amc-reminders/)
+
+[Picture: First page of a sample report on warranties and contracts, made by EquipSeva Desk]
+
+Sample data
+
+## Sources
+
+- [NHSRC, Guidelines on Equipment Maintenance, Calibration and Testing (PDF)](https://nhsrcindia.org/sites/default/files/2026-07/Guidelines%20on%20Equipment%20Maintenance%2C%20Calibration%20and%20Testing%20(1).pdf): AMC, CMC, warranty and the three months on the printed page 12. Written for public hospitals
+- [Health Ministry, report on buying and maintaining medical equipment, 30 August 2024 (PDF)](https://neigrihms.gov.in/tender/TenderStore/2026/Modalities%20for%20Procurement%20and%20Maintenance%20of%20Medical%20Equipment.pdf): short-lived machines on the printed page 5, warranty and CMC on 8 and 9, consumables on 10 and 11. Written for its own hospitals
+- [National Health Mission, programme for biomedical equipment, 2015 (PDF)](https://nhm.gov.in/New_Updates_2018/NHM_Components/Health_System_Stregthening/BEMMP/Biomedical_Equipment_Revised_Guidelines.pdf): cost on the printed page 12, uptime, substitute and longest breakdown on 14, damage by the user on 38
+- [Finance Ministry, Manual for Procurement of Goods, 2024 (PDF)](https://doe.gov.in/files/circulars_document/Manual_Goods_2024.pdf): maintenance contracts on the printed pages 188 to 190, advance on 146
+- [Competition Commission of India, market study on MRI and CT, 2024 (PDF)](https://www.cci.gov.in/public/images/marketstudie/en/market-study-of-diagnostic-medical-imaging-equipment-industry-in-india1724145632.pdf): cost of a CMC on the printed page 15, old machines on 50
+- [NABH, Entry-Level guidebook, 2nd edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/11/18095913/Guidebook-to-NABH-Certification-Standards-for-Entry-Level-Hospital-2nd-Edition-1.pdf#page=128): ROM.3.b on the printed page 117, FMS.2.b on 126 and 127
+- NABH, sample checklists: [biomedical equipment, January 2025 (Word)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/07/18101954/E.-HIB_CHECK-04.16_Biomedical-Equipment-Management-Checklist.docx), and [facility management, Entry-Level, May 2026 (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/08/11181110/Facility-Management-System-Checklist.pdf)
+- [NABH, sample equipment list with contracts, Entry-Level, June 2026 (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/08/11181159/Inventory-and-Log-maintenance.pdf)
+- Public tenders, as examples: [ESIC medical college, Alwar](https://mckolkata.esic.gov.in/attachments/tenderfile/6eff78aaf6c54758e08136c6929a50ba.pdf), pages 12 and 13. [JIPMER](https://jipmer.edu.in/sites/default/files/Tendernotice_1%20(18).pdf), page 33. [HLL Lifecare](https://www.lifecarehll.com/file/download/reference/8d8875e24e23d69f253a077f447ed7c3hYOLfHo), pages 24, 25 and 34. [AIIMS, New Delhi](https://www.aiims.edu/images/pdf/tender/TED168.pdf), pages 11 and 13. [Maharashtra](https://cdnbbsr.s3waas.gov.in/s3d16509f6eaca1022bd8f28d6bc582cae/uploads/2025/09/20250919371800503.pdf), page 36. [Jammu and Kashmir](https://www.jkmsclbusiness.com/pdf/SBDBIOMEDICAL.pdf), pages 17 and 25
+
+EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
+
+## More guides
+
+### Breakdown register and downtime
+
+The columns, how to count the hours, and a blank format in Excel and PDF.
+
+### Equipment history card
+
+What to write, a filled sample, and a blank format in Excel and PDF.
+
+### Medical equipment PM schedule
+
+How often to service each machine, and a blank yearly plan in Excel and PDF.
+
+### Calibration register
+
+The columns, how to read a certificate, and a blank format in Excel and PDF.
+
+## Find the machines that no contract covers.
 
 EquipSeva Desk, the software: https://equipseva.com/
 Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/

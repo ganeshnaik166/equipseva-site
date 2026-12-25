@@ -1,130 +1,970 @@
 Medical Equipment Repair in Telangana | EquipSeva
 Address: https://equipseva.com/medical-equipment-repair/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Medical equipment repair in Telangana.
 
-EquipSeva repairs and services hospital and clinic equipment, and takes repair calls from every district of Telangana. We are based in Miryalaguda, Nalgonda district. Tell us the machine, the brand, the model and what is wrong.
+EquipSeva repairs and services hospital and clinic equipment, and takes repair calls from every district of Telangana. We are based in Miryalaguda, Nalgonda district.
 
 ## How a repair goes
 
 ### 1. Tell us the machine
 
-Call or WhatsApp with the machine, the brand, the model and what is wrong. A photo of the nameplate and of the error on the screen helps. Keep patient names and patient images out of the photo.
+Call or WhatsApp with the machine, the brand, the model, what is wrong and your town. A photo of the nameplate and of the error on the screen helps. Keep patient names and patient images out of the photo.
 
-### 2. We tell you what it needs
+### 2. We talk it through
 
-We talk the fault through with you and say whether a spare part is likely to be needed.
+We tell you what the machine is likely to need, and if a spare part may be needed. If there is a charge for the visit or the diagnosis, you know it before the engineer sets out.
 
-### 3. A biomedical engineer attends
+### 3. An engineer comes
 
-Many faults are repaired at your hospital or clinic. Some need a new part, or a part must be taken away for repair. This takes longer.
+A biomedical engineer repairs the machine at your hospital or clinic where the fault allows it. If the machine or a part has to go with us, we take it only when you agree, and you get a written receipt.
+
+### 4. You decide
+
+Before we start a repair or order a part, we tell you the cost and wait for your go-ahead. If you say no, only the visit or diagnosis charge that we told you about before may apply.
 
 ## Which machines do we repair?
 
-Is your machine not in the list? Call or WhatsApp and tell us what it is. If we can take it up, we will say so. If we cannot, we will say that too.
+Tap a machine to see its common faults, its spare parts and what to note before you call. These are likely causes, not a diagnosis.
+
+First the patient, then the machine. If the machine is on a patient, look after the patient first and change to another machine. Then call us. Check cords, plugs and leads only when no patient is connected, and please do not open a machine because of something you read here.
 
 ### Monitoring and diagnostics
 
-- BP monitor and BP apparatus (sphygmomanometer)
-- Defibrillator (AED)
-- ECG machine (ECG recorder)
-- Patient monitor (multipara monitor)
-- Pulse oximeter (SpO2 monitor)
+#### BP monitor and BP apparatus (sphygmomanometer)
+
+Common faults
+
+- Digital BP monitor shows an error and no reading. Often air escapes from the cuff, the tube or the air plug, so pressure cannot build.
+- Digital monitor does not switch on, or the display is faint. Often weak cells, or battery contacts corroded by cells that leaked.
+- Digital readings differ widely from another apparatus. Often a slow leak, a worn cuff or a replacement cuff that does not match the monitor.
+- Dial needle does not rest at zero. Usually the gauge has taken a knock or a fall, or was pumped past the end of its scale.
+
+Spare parts
+
+BP cuffs in adult, large adult and child sizes; rubber bladders with one tube or two tubes; inflation bulbs with end valves; air release valves; rubber tubing, coiled tubing and connectors; dial gauges for aneroid apparatus; power adapters for digital BP monitors; air plugs for digital monitor cuffs.
+
+Before you call
+
+- Tell us if it is a digital monitor, a dial apparatus or an LED column type, with brand and model.
+- For a digital monitor, note the error code and whether new batteries made any difference.
+- For a dial apparatus, with the cuff empty, see whether the needle rests on the zero mark.
+
+WhatsApp about a BP monitor or BP apparatus
+
+#### Defibrillator (AED)
+
+Common faults
+
+- Fails the self-test or shows a service message. The self-test has found a fault, often in the battery, the paddle or pads connection, or the charging circuit.
+- Low battery message after charging, or shuts down when unplugged. Usually the battery pack has aged and lost most of its capacity.
+- Takes very long to charge, or does not reach set energy. Often a weak battery that cannot supply the heavy charging current.
+- Energy test fails with the paddles in their holders. Dried gel or dirt on the paddle plates or the holder contacts can spoil the test. Otherwise the capacitor, the relay or the charging circuit can be at fault. Until the test passes, keep another defibrillator ready.
+
+Spare parts
+
+Rechargeable battery packs for manual defibrillators; AED battery packs; external paddles and paddle cables; defibrillation pads in adult and paediatric sizes; pads cables and adapters; ECG cables and lead wires; thermal paper rolls for the recorder; recorder print heads.
+
+Before you call
+
+- Photograph the self-test message, the error code or the status indicator as it appears.
+- Read the expiry date printed on the pads pack and tell us what it says.
+- Check that the mains cord is pushed in fully, and note which indicator lights glow.
+
+WhatsApp about a defibrillator
+
+#### ECG machine (ECG recorder)
+
+Common faults
+
+- Tracing is thick or fuzzy on all leads. Usually mains interference, from a wall socket without proper earthing, a missing earth wire or a damaged patient cable.
+- One or two leads show a flat line or ‘lead off’. Often one wire inside the patient cable has broken, usually near the plug or the clip.
+- Baseline wanders up and down on the paper. Usually poor electrode contact, from dried jelly, corroded electrodes or chest bulbs that have lost suction.
+- Paper does not feed, slips or jams. Often the wrong paper size, a worn rubber roller or a paper door that does not latch.
+
+Spare parts
+
+10-lead ECG patient cables; chest bulb electrodes and limb clamp electrodes; ECG paper rolls and Z-fold paper packs; battery packs for portable machines; thermal print heads; rubber paper rollers; power adapters and chargers; earth wires.
+
+Before you call
+
+- From the label, write down the make and model, and how many channels it prints.
+- Check that the plug sits in a three-pin socket. If the machine has a separate earth wire at the back, see from outside that it is connected. Do not open the plug or the socket.
+- Look at the paper: its width, and whether it is a roll or a folded pack.
+
+WhatsApp about an ECG machine
+
+#### Patient monitor (multipara monitor)
+
+Common faults
+
+- SpO2 shows dashes or a ‘sensor off’ message. Check the patient first. If a healthy person’s finger gives no reading either, often a worn finger sensor or extension cable, with a wire broken near the plug.
+- NIBP cuff inflates again and again but gives no reading. Usually air is leaking from the cuff, hose or connector.
+- ECG shows ‘lead off’ or a thick, noisy trace. Often a broken lead wire or patient cable, or electrodes that have dried.
+- Screen is blank or very dim, but alarms still sound. The monitor is running but its display is not. Usually the backlight, the display panel or the display cable has failed.
+
+Spare parts
+
+SpO2 finger sensors and extension cables; NIBP cuffs and hoses in adult, child and neonatal sizes; ECG patient cables and lead wires, 3-lead and 5-lead; temperature probes; rechargeable batteries; display panels and backlights; power supply boards; rotary knobs and front keypads.
+
+Before you call
+
+- Take a photo of the screen showing the message or the reading that is missing.
+- See if the mains light and the battery light glow when the cord is plugged in.
+- If you have already tried another sensor, cuff or cable, tell us what happened.
+
+WhatsApp about a patient monitor
+
+#### Pulse oximeter (SpO2 monitor)
+
+Common faults
+
+- Display shows dashes and never gives a reading. If it also shows dashes on a warm finger of a healthy person, often the sensor has failed, or its cable has broken near the plug.
+- Red light inside the sensor does not glow. Usually the LED in the sensor or a wire in its cable has failed.
+- Reading comes and goes when the cable is moved. A sign of a wire breaking inside the cable, usually where it bends at the plug or the clip.
+- Takes very long to show a reading, or keeps searching. Often a weak or dirty sensor, with a scratched window, a cracked clip or a weak spring.
+
+Spare parts
+
+Adult finger clip sensors; paediatric and neonatal wrap sensors; soft silicone finger sensors; SpO2 extension cables; rechargeable battery packs; chargers and mains adapters; display modules for tabletop and handheld units.
+
+Before you call
+
+- With the unit on and the sensor not on a patient, look into the sensor and note if the red light glows.
+- Take a photo of the sensor plug, as its shape tells us the sensor type.
+- For units that run on cells, tell us if a new set was already tried.
+
+WhatsApp about a pulse oximeter
 
 ### Imaging
 
-- Ultrasound machine (sonography, colour doppler)
+#### Ultrasound machine (sonography, colour doppler)
+
+Common faults
+
+- Black lines or a dark band on the screen with one probe. Usually some crystals in the probe head are dead, or wires in the probe cable have broken.
+- Probe is not detected, or the machine shows no probe. Often the pins of the probe connector are bent or dirty, or its lock is worn.
+- Machine does not switch on, or shuts down by itself. If nothing lights up, the mains cord, a fuse or the power supply unit is often at fault. Shutting down after a while usually means choked fans or filters.
+- Hangs at start-up, runs very slowly or does not save images. Often the hard disk is failing or is full.
+
+Spare parts
+
+Convex, linear and echo probes; probe lenses, cables and cable sleeves; trackballs; key panels, keyboards and knobs; display panels and monitor arm cables; power supply units; hard disks and cooling fans; thermal printers and paper rolls.
+
+Before you call
+
+- Write down the exact message on the screen, and tell us which probe was connected.
+- Look at the probe cable for cuts and cracks. Switch the machine off before you unplug the probe to look for bent pins.
+- Tell us if the machine runs on a UPS or stabiliser, and if the room is air conditioned.
+
+WhatsApp about an ultrasound machine
 
 ### Critical care
 
-- BiPAP and CPAP machine
-- Dialysis machine (haemodialysis)
-- Ventilator (ICU and transport)
+#### BiPAP and CPAP machine
+
+Common faults
+
+- Machine does not switch on, and the display stays dark. Often the power adapter or its cord has failed.
+- Blower makes a whining, grinding or rattling noise. Usually the bearings of the blower have worn with running hours.
+- Air flow is weak, or pressure does not build. Often the air inlet filter is choked with dust, or air escapes at the hose or humidifier.
+- Leak message or leak alarm keeps coming. Usually air escapes from a hose with pinholes, a worn mask cushion or a humidifier chamber that is not seated.
+
+Spare parts
+
+Power adapters and DC cords; blower assemblies; humidifier chambers and chamber seals; heater plates for humidifiers; standard and heated hoses; air inlet filters; masks, mask cushions and headgear; display and keypad parts.
+
+Before you call
+
+- Write down the error code or the exact message shown on the display.
+- Tell us when the fault began, and if water was spilled or the machine fell before it.
+- Look at the power adapter, its cord and both plugs from outside for cuts or burn marks.
+
+WhatsApp about a BiPAP or CPAP machine
+
+#### Dialysis machine (haemodialysis)
+
+Common faults
+
+- Conductivity alarm keeps coming and will not clear. First check that the right concentrate is connected and the container is not empty. If so, often a weak concentrate pump, a blocked suction tube or air at a worn connector.
+- Temperature alarm stays on, or the machine will not warm up. Usually a failed heater, a tripped thermal cut-off or a faulty temperature sensor. A heater relay stuck on, or low water flow, can push the temperature too high.
+- Blood pump does not turn, or stops with a cover alarm. Often the cover switch no longer senses the closed cover, or the rotor is jammed.
+- Heparin pump does not push the syringe, or alarms. Usually the drive nut or lead screw is worn and slips, or the syringe holder no longer grips.
+
+Spare parts
+
+Blood pump rotors and rollers; heparin pump drive parts; concentrate suction tubes and connectors; dialysate couplings and O-rings; heaters and temperature sensors; conductivity cells and pressure sensors; solenoid valves, hoses and seal kits; backup batteries and power supply units.
+
+Before you call
+
+- Write down the exact alarm text or error code, and the step at which it appears.
+- Tell us when it started, and whether other machines on the same water line show it too.
+- Look at the mains socket, the power cord and the UPS or stabiliser that feeds the machine.
+
+WhatsApp about a dialysis machine
+
+#### Ventilator (ICU and transport)
+
+Common faults
+
+- Flow sensor error, or a ‘check flow sensor’ message. Often water or deposits have spoiled the flow sensor, or it was damaged in cleaning.
+- Oxygen cell error, or an oxygen sensor alarm that stays. Usually the oxygen cell is used up, as it is a wearing part.
+- Fails the start-up check at the leak step. Often air escapes from the breathing circuit, the humidifier chamber or a water trap.
+- Air supply or gas supply pressure alarm. Often the pressure from the wall outlet, the cylinder or the compressor is low.
+
+Spare parts
+
+Flow sensors; oxygen cells; expiratory valves and valve membranes; internal batteries; breathing circuits, water traps and humidifier chambers; air and oxygen supply hoses; turbines, cooling fans and dust filters; medical air compressor parts.
+
+Before you call
+
+- Write down the exact alarm message and the error code, as they appear on the screen.
+- Tell us when the fault began, and whether it showed at start-up or after some hours of running.
+- Tell us whether the ventilator takes power from a wall socket, a UPS or a stabiliser.
+
+WhatsApp about a ventilator
 
 ### Infusion, suction and oxygen
 
-- Infusion pump and syringe pump
-- Nebulizer
-- Oxygen concentrator
-- Suction machine
+#### Infusion pump and syringe pump
+
+Common faults
+
+- Occlusion alarm keeps coming though the line is open. Often the IV set or syringe is of a different make from the one selected in the pump. If the make is right, the pressure sensor may have drifted or failed.
+- Air-in-line alarm with no bubbles in the tube. Often the tube is not seated fully in the air sensor.
+- Door open alarm, or the door will not latch. Often the door latch, lever or hinge has broken after a fall or rough handling.
+- Drop sensor error although fluid is dripping. Often the sensor is not sitting squarely on the drip chamber, or its cable has a broken wire.
+
+Spare parts
+
+Rechargeable battery packs; door latches, levers and hinges; syringe barrel clamps and plunger holders; drop sensors with cable; pole clamps; membrane keypads and display panels; air-in-line sensors and pressure sensors; mains cords and power adapters.
+
+Before you call
+
+- Write down the alarm message or error code exactly as the screen shows it.
+- Note the make of the IV set, or the make and size of the syringe, that was loaded.
+- See whether the mains or charging lamp glows when the pump is plugged into a working socket.
+
+WhatsApp about an infusion pump or syringe pump
+
+#### Nebulizer
+
+Common faults
+
+- Machine runs but no mist comes from the cup. On compressor nebulizers, the jet in the medicine cup is often blocked with dried medicine.
+- Mist is weak and the medicine takes very long to finish. Usually air pressure is low because of a choked inlet filter, a worn piston seal or worn valves.
+- Nebulizer is dead, or cuts off when the cord moves. Often a wire has broken in the power cord near the plug.
+- Machine gets very hot and stops in the middle of use. If it stops again after it has cooled and within its rated time, often a choked filter, covered vents or a worn compressor makes it overheat.
+
+Spare parts
+
+Nebulizer kits with medicine cup, air tube and mouthpiece; adult and child masks; air inlet filters; air tubes and outlet connectors; piston seals and valve plates for compressors; power cords, switches and fuses; rubber mounts and feet; transducer crystals and medicine cups for ultrasonic nebulizers.
+
+Before you call
+
+- Note what you see: no mist, weak mist, loud noise or the machine stopping when hot.
+- Tell us whether a different nebulizer kit or air tube made any change to the mist.
+- With the plug out, look at the power cord for cuts or burn marks. Only if it is sound, try another mains socket.
+
+WhatsApp about a nebulizer
+
+#### Oxygen concentrator
+
+Common faults
+
+- Low oxygen alarm, with a yellow or red light. Often the sieve beds have aged or absorbed moisture.
+- Purity is fine at low flow but drops at high flow. Usually a sign that the sieve beds or the compressor are getting weak.
+- Flowmeter ball does not rise to the set flow. Often a kinked tube or a blocked humidifier bottle is holding the flow back.
+- Flowmeter shows flow, but no oxygen reaches the cannula. Usually oxygen is leaking out somewhere after the flowmeter. The humidifier bottle may be cracked or not screwed on straight, or the tubing has come loose or split.
+
+Spare parts
+
+Sieve beds (zeolite canisters); compressors and compressor seal kits; compressor capacitors and cooling fans; changeover (solenoid) valves; flowmeters and pressure regulators; dust filters, intake filters and bacteria filters; oxygen sensors and control boards; humidifier bottles, cannulas and oxygen tubing.
+
+Before you call
+
+- Note which light is on, any error code and the running hours, if the machine shows them.
+- See if the flowmeter ball rises to the set flow and if the humidifier bottle bubbles.
+- See that the air vents are not covered by a wall or curtain, and look at the cord and socket.
+
+WhatsApp about an oxygen concentrator
+
+#### Suction machine
+
+Common faults
+
+- Motor runs but there is no suction at the tube. Usually air is leaking in at the jar: a badly seated lid, a hardened lid gasket, a cracked jar or a loose tube.
+- Suction is weak and the gauge stays low. Often a small leak, or a vacuum control knob that does not close fully.
+- Gauge shows full vacuum but nothing is sucked. Usually the path is blocked rather than leaking. The bacteria filter can be wet or choked, the float valve in the lid shut, or the suction tube blocked.
+- Machine does not start, or the motor only hums. A dead machine often points to the cord, fuse, switch or footswitch. A humming motor usually means a failed capacitor or a pump that has jammed.
+
+Spare parts
+
+Suction jars and jar lids; lid gaskets and overflow float valves; silicone suction tubing and connectors; bacteria filters; vacuum gauges and vacuum control knobs; pump vanes, oil seals and vacuum pump oil; piston seals and valve plates for dry pumps; motor capacitors, switches and footswitches.
+
+Before you call
+
+- With the machine off, the jar emptied and gloves on, see that the lid sits flat and tight, and look at the jar and tubes for cracks.
+- If you have checked the gauge with the tube end closed, tell us how high the needle went.
+- Tell us if fluid has ever overflowed from the jar into the machine.
+
+WhatsApp about a suction machine
 
 ### Operation theatre
 
-- Anaesthesia machine (anaesthesia workstation)
-- Cautery machine (electrosurgical unit, diathermy)
-- Endoscopy and laparoscopy equipment
-- OT light
-- OT table
+#### Anaesthesia machine (anaesthesia workstation)
+
+Common faults
+
+- Leak test fails, or the circuit does not hold pressure. Often a worn absorber canister seal, a cracked breathing hose or a split reservoir bag.
+- Bellows do not rise fully, or keep falling. Usually gas is escaping through a leak in the breathing circuit or absorber.
+- Flowmeter bobbin sticks or does not rise. Often dirt, moisture or static inside the flow tube holds the bobbin.
+- Oxygen supply alarm sounds, or the gauge reads low. Often low pipeline pressure, a leaking pipeline hose or a nearly empty cylinder.
+
+Spare parts
+
+Bellows and bellows housing seals; flow sensors and oxygen cells; absorber canisters and canister seals; breathing hoses, reservoir bags and connectors; flowmeter tubes and bobbins; yoke sealing washers and pipeline gas hoses; o-rings for vaporizer mounts; backup batteries.
+
+Before you call
+
+- Write down the exact alarm message or error code, and the software version if the screen shows it.
+- Tell us when the fault started.
+- Look at the mains socket, the power cord and the UPS or stabiliser the machine is plugged into.
+
+WhatsApp about an anaesthesia machine
+
+#### Cautery machine (electrosurgical unit, diathermy)
+
+Common faults
+
+- Machine is on but there is no cut or coag output. Often a broken wire in the pencil cable or a faulty footswitch.
+- Patient plate alarm keeps sounding and will not clear. If a fresh plate of the right type, with full skin contact, does not clear it, usually a break in the patient plate cable, often near the connector. Do not use the machine while the alarm sounds.
+- Cutting is weak even at a high power setting. Do not raise the power further. First check that the patient plate has full contact with the skin. If it has, often a charred electrode tip or a partly broken cable.
+- Footswitch works only sometimes, or not at all. Usually a broken wire in the footswitch cable, often after trolleys roll over it.
+
+Spare parts
+
+Cautery pencils, reusable and disposable; electrode tips: blade, needle, ball and loop; patient plates and patient plate cables; footswitches, single and twin pedal; bipolar forceps and bipolar cables; monopolar cables for laparoscopy instruments; fuses and mains cords; power supply and output boards.
+
+Before you call
+
+- Write down the error code, or which alarm lamp lights up.
+- Tell us which mode fails: cut, coag or bipolar, with hand switch or footswitch.
+- With the machine switched off, look at the pencil, patient plate and footswitch cables for cuts, kinks or bent pins.
+
+WhatsApp about a cautery machine
+
+#### Endoscopy and laparoscopy equipment
+
+Common faults
+
+- No picture on the monitor, or a ‘no signal’ message. Often a loose or damaged video cable, or the wrong input selected on the monitor.
+- Picture flickers or cuts out when the camera cable moves. Usually wires have broken inside the camera head cable, from repeated bending and tight coiling.
+- Picture is foggy or hazy and wiping does not help. Often moisture has entered the camera head, the coupler or the telescope through a failed seal.
+- Picture is dark even with the light at full. Usually an aged lamp in the light source, or a light cable with many broken fibres.
+
+Spare parts
+
+Camera heads, couplers and camera cables; fibre optic light cables and adapters; xenon and halogen lamps, and LED modules for light sources; rigid telescopes, 0 and 30 degree; insufflator high pressure hoses and gas filters; video cables and monitor power adapters; bending rubbers, biopsy channels and angulation wires for flexible scopes; fuses, cooling fans and power supply boards.
+
+Before you call
+
+- Note what the picture fault looks like, when it comes, and the exact words of any error message.
+- With the light source switched off and the cable cooled down, look at the light cable ends and the camera cable for burnt, cracked or bent parts.
+- If you have tried another light cable, telescope or camera head, tell us what changed.
+
+WhatsApp about endoscopy or laparoscopy equipment
+
+#### OT light
+
+Common faults
+
+- Light does not switch on at all. Often a failed power supply or a blown fuse.
+- One segment or a few LEDs have gone dark. Usually a failed LED module or the electronic part (LED driver) that feeds it.
+- Light flickers or blinks during use. Often an ageing LED driver or power supply.
+- Light is dim or looks yellow. In halogen lights it is usually an aged bulb or a tarnished reflector. In LED lights the modules can be worn, or the dimmer is stuck low.
+
+Spare parts
+
+LED modules and LED boards; LED drivers and power supply units; halogen bulbs and lamp holders; sterilisable handles and handle adapters; touch panels and membrane keypads; spring arms and joint brake parts; backup batteries and chargers; fuses and mains cords.
+
+Before you call
+
+- Tell us if the light is halogen or LED, and ceiling-mounted or on a mobile stand.
+- Note what you see: the whole dome dark, one segment dark, flicker or a drifting arm.
+- Check that the wall switch is on, and look at the power cord of a mobile light for damage.
+
+WhatsApp about an OT light
+
+#### OT table
+
+Common faults
+
+- Table sinks slowly after it is raised. Usually worn seals in the hydraulic cylinder or a release valve that does not seat fully.
+- Table does not rise when the foot pedal is pumped. Often low hydraulic oil or air in the pump.
+- Oil is leaking on the floor under the table. Usually worn cylinder seals or O-rings, a loose hose fitting or a cracked hydraulic hose.
+- Remote does not work, or some buttons do not respond. Often a broken wire where the cable enters the hand control or the plug.
+
+Spare parts
+
+Hydraulic seal kits and O-rings; hydraulic oil, hoses and fittings; foot pump assemblies and release valves; gas springs for back and leg sections; hand controls (remotes) with cable; batteries and chargers; linear actuators and solenoid valves; mattress pads, arm boards and side rail clamps.
+
+Before you call
+
+- Tell us the type: manual hydraulic, electro-hydraulic or electric with remote.
+- Note which movement fails: height, tilt, back section, leg section or floor lock.
+- With no patient on the table, look for oil on the floor around the base. Do not reach under the table top. For an electric table, look at the mains cord and socket.
+
+WhatsApp about an OT table
 
 ### Sterilisation
 
-- Autoclave and sterilizer (vertical and horizontal)
+#### Autoclave and sterilizer (vertical and horizontal)
+
+Common faults
+
+- Pressure does not build up, or rises very slowly. Often steam escaping past a worn door gasket or a valve that does not close fully.
+- Steam leaks from the door or lid. Usually a door gasket that has hardened, cracked or flattened with heat.
+- Autoclave is on but the water does not heat. Often a burnt heating element, which usually follows a run with low water.
+- MCB or ELCB trips when the autoclave is switched on. Usually the heating element is leaking current to earth after its insulation has broken down.
+
+Spare parts
+
+Door and lid gaskets; heating elements; safety valves and steam release valves; pressure gauges and pressure switches; solenoid valves and steam traps; low water cut-off and water level sensors; timers, contactors and temperature controllers; baskets, trays and sterilisation drums.
+
+Before you call
+
+- Note the stage where the cycle fails: heating, holding, exhaust or drying.
+- Write down any error code, and the pressure and temperature shown when it stalls. Do not open or tighten the door while there is pressure.
+- If the MCB or ELCB trips, leave it off, do not keep resetting it, and tell us. With the mains off, look at the plug, socket and power cord for burn marks.
+
+WhatsApp about an autoclave
 
 ### Laboratory
 
-- Biochemistry analyzer (semi auto and fully auto)
-- Blood bank equipment
-- Coagulation analyzer (PT INR)
-- ELISA reader and washer
-- Electrolyte analyzer
-- Hematology analyzer (cell counter)
-- Lab incubator and hot air oven
-- Centrifuge
-- Laminar air flow and biosafety cabinet
-- Medical refrigerator and deep freezer
-- Microscope
+#### Biochemistry analyzer (semi auto and fully auto)
+
+Common faults
+
+- Shows ‘lamp error’, ‘low light’ or low lamp energy. Usually the halogen lamp has aged or blown.
+- Semi auto analyzer does not aspirate, or draws too little. Often the peristaltic pump tube has worn flat, or the aspiration tube is blocked or kinked.
+- Water blank will not zero, or absorbance keeps drifting. Often air bubbles or deposits in the flow cell, or an ageing lamp.
+- Shows a temperature error, or does not reach 37 degrees. Often the Peltier element, heater or temperature sensor that keeps the flow cell or reaction tray warm has failed.
+
+Spare parts
+
+Halogen photometer lamps; peristaltic pump tubes and aspiration tubes; flow cells and interference filters; sample probes and reagent probes; syringe assemblies and plunger seals; reaction cuvettes and sample cups; wash station tubing and vacuum pumps; Peltier elements and cooling fans.
+
+Before you call
+
+- Take a photo of the error message on the analyzer or on its computer screen.
+- Tell us if the fault comes on every test or only on some, and when the lamp was last changed.
+- For a fully automatic analyzer, see from outside if the distilled water can is empty, the waste can is full or a tube is kinked. Wear gloves if you touch the waste can.
+
+WhatsApp about a biochemistry analyzer
+
+#### Blood bank equipment
+
+Common faults
+
+- Platelet agitator trays do not move. Often the drive motor has failed.
+- Platelet agitator knocks, squeaks or shakes while running. Usually worn bearings or guides that carry the moving trays.
+- Platelet incubator temperature drifts and the alarm sounds. Often a failed circulation fan, a worn door gasket or a drifted sensor.
+- Blood collection monitor weighs wrongly or does not mix. A wrong weight is usually a load cell that was overloaded or has drifted. No mixing is often the tray motor, its linkage or the board that drives it.
+
+Spare parts
+
+Platelet agitator motors, drive belts and bearings; tube sealer electrodes, handle cables and batteries; load cells, tray motors and batteries for blood collection monitors; chart recorder pens, chart paper and chart drive motors; temperature sensors, controllers and alarm backup batteries; heaters and water level sensors for plasma thawing baths; door gaskets, fan motors and compressor relays for cabinets; actuators and hand switches for motorised donor couches.
+
+Before you call
+
+- Note which machine it is, with the brand, model and serial number from its nameplate.
+- Write down any error code or alarm message on the display, and when the problem started.
+- For a thawing bath, check that the water is up to the level mark. For a tube sealer or collection monitor, note what the battery indicator shows.
+
+WhatsApp about blood bank equipment
+
+#### Coagulation analyzer (PT INR)
+
+Common faults
+
+- Shows a temperature error, or never leaves ‘warming up’. Usually the heater or the temperature sensor of the incubation block has failed.
+- Timer does not start when the reagent is added. On optical models, often a dirty or wet measuring well or a badly seated cuvette.
+- One channel shows a channel error or fails its light check. Often plasma or reagent has spilt into the measuring well and dried on the optical window.
+- Stirrer bar or steel ball does not move in the cuvette. Often the motor or magnet drive under that position has failed, or spilt liquid has dried and jammed it.
+
+Spare parts
+
+Incubation block heaters and temperature sensors; stirrer motors and stirrer bars; steel balls and ball dispensers; cuvettes and cuvette racks; probes for sample and reagent; syringe assemblies and tubing; thermal printer mechanisms and paper rolls; power supply boards and keypads.
+
+Before you call
+
+- Tell us how many channels it has, and whether one channel or all of them give the fault.
+- If the display shows the block temperature, note the value after the usual warm-up time.
+- Write down the exact error message, or take a photo of the message on the screen.
+
+WhatsApp about a coagulation analyzer
+
+#### ELISA reader and washer
+
+Common faults
+
+- Reader shows ‘lamp error’ or ‘low light’ at self-test. Often the lamp is near the end of its life, has blown or sits out of position.
+- Reader shows ‘filter error’, or one wavelength will not read. Often the filter for that wavelength has clouded with humidity or fungus.
+- Plate carriage is stuck, noisy or shows ‘plate jam’. Often a strip or plate is badly seated, or something has fallen into the track.
+- One row shows ‘over’ or an error on every plate. Many readers read each row through its own lens and detector. Often liquid has spilt on that lens, or that channel of the detector board has failed.
+
+Spare parts
+
+Halogen lamps for ELISA readers; interference filters such as 405, 450, 492 and 630 nm; plate carriage drive belts and motors; washer manifolds, 8 and 12 channel; vacuum pumps and dispense pumps; wash and waste bottles with caps and tubing; pump filters, valves and level sensors; data cables and printer paper rolls.
+
+Before you call
+
+- Write down the exact message on the screen and the step at which it appears.
+- For a washer, put on gloves and look at the wash and waste bottles: the levels, the caps and any kinked tube. Do not open the waste bottle.
+- Tell us if the fault falls on the same row or column of the plate every time.
+
+WhatsApp about an ELISA reader or washer
+
+#### Electrolyte analyzer
+
+Common faults
+
+- Shows ‘slope error’ or ‘slope low’ on one electrode. Often that electrode has aged, or protein from samples has coated its membrane.
+- Shows ‘drift’ or ‘unstable’ on one or more channels. Often air bubbles in the electrode path, or a leaking O-ring between two electrodes.
+- Slope errors on every channel at the same time. Usually something the channels share is at fault. The reference electrode, the calibrant in the reagent pack or the flow through the electrodes is then suspect.
+- Shows ‘no sample’ or ‘air in sample’ with enough sample. Often the pump tube has worn and no longer pulls the sample in fully.
+
+Spare parts
+
+Sodium, potassium and chloride electrodes; calcium, lithium and pH electrodes; reference electrodes and electrode O-rings; peristaltic pump tubes and tubing sets; sample probes and probe wipers; valves and sample sensors; printer units and thermal paper rolls; pump motors and power supply boards.
+
+Before you call
+
+- Write down the exact message and the channel it names, or take a photo of the message.
+- Note the expiry date of the reagent pack and how much the screen says is left.
+- Tell us if the analyzer stays on standby or is switched off at night.
+
+WhatsApp about an electrolyte analyzer
+
+#### Hematology analyzer (cell counter)
+
+Common faults
+
+- Shows ‘WBC clog’, ‘RBC clog’ or an aperture clog error. Usually a small clot, dried protein or dust is blocking the counting aperture.
+- Background count stays high at start-up. Often contaminated or expired diluent, air bubbles in the tubing or a dirty counting bath.
+- Shows an HGB error or ‘HGB blank’ out of range. Often the HGB cell is dirty, holds bubbles or has not filled with diluent.
+- Shows ‘no diluent’ or ‘no lyse’ though the can is full. Often air is entering the reagent line through a loose cap or a cracked tube.
+
+Spare parts
+
+Sample probes and probe wipe blocks; syringe assemblies and piston seals; tubing sets and tube connectors; solenoid valves and pinch valves; vacuum and pressure pumps; aperture and counting bath assemblies; reagent pick-up tubes, caps and waste sensors; thermal printer paper rolls.
+
+Before you call
+
+- Write down the exact error message, or take a photo of the screen.
+- Look at the diluent, lyse and cleaner cans: the levels, the expiry dates and any kinked tube.
+- See from outside if the waste can is full, and wear gloves if you touch it. Tell us if the analyzer stood unused for long.
+
+WhatsApp about a hematology analyzer
+
+#### Lab incubator and hot air oven
+
+Common faults
+
+- Switches on but the chamber does not heat. Usually the heating element has burnt out, or the relay feeding it has failed.
+- Temperature keeps rising past the set point. Usually a relay, solid state relay or thermostat contact has stuck closed, so the heater stays on.
+- Display shows a sensor error such as ‘OPEN’ or ‘HHHH’. Usually the temperature sensor, a PT100 or a thermocouple, has broken or its wire has come loose.
+- Display and the thermometer inside show different temperatures. Often the thermometer sits in a warmer or cooler spot than the sensor. A drifting sensor or a changed offset setting in the controller can also cause it.
+
+Spare parts
+
+Heating elements for incubators and ovens; digital temperature controllers; PT100 sensors and thermocouples; thermostats for knob-type models; relays, solid state relays and contactors; circulation fan motors and blades; door gaskets, latches and inner glass doors; compressor relays and fan motors for BOD incubators.
+
+Before you call
+
+- Tell us the type: bacteriological incubator, BOD incubator or hot air oven, with a knob or a digital display.
+- Note the set temperature, the temperature shown and any error on the display.
+- Check the mains socket and power cord. When a hot air oven is switched off and fully cool, see that the door closes fully on its gasket.
+
+WhatsApp about a lab incubator or hot air oven
+
+#### Centrifuge
+
+Common faults
+
+- Centrifuge vibrates heavily or moves on the bench. Often an unbalanced load or a missing tube holder. Worn rubber mounts, a bent motor shaft or worn bearings can also cause it.
+- Motor does not start though the display is on. On brushed motors this is usually worn carbon brushes.
+- Speed stays low or does not reach the set RPM. Often worn carbon brushes or a worn contact ring inside the motor.
+- Lid will not lock, or will not open after the run. Usually a failed lid lock solenoid or latch.
+
+Spare parts
+
+Carbon brushes; rotor heads, angle and swing-out; buckets, tube holders and rubber cushions; lid locks and lid switches; speed regulators and control boards; motors, bearings and rubber mounts; timers and speed knobs; lid gaskets and fuses.
+
+Before you call
+
+- Write down any error code, and whether the fault came suddenly or built up slowly.
+- Tell us if there was vibration, a burning smell or sparks, and at what speed it was set. Please do not run it again to check.
+- Check the mains socket and power cord. With the centrifuge switched off and the rotor fully stopped, put on gloves and look at the tube holders for cracks or missing cushions.
+
+WhatsApp about a centrifuge
+
+#### Laminar air flow and biosafety cabinet
+
+Common faults
+
+- Blower motor hums but does not start. Usually the run capacitor of the motor has failed.
+- Blower is noisy or the whole unit vibrates. Often the motor bearings are worn, or the blower wheel has come loose on its shaft.
+- Air flow is low, or the air flow alarm keeps sounding. On a bench, the pre-filter is often choked with dust. On a biosafety cabinet, a loaded main filter or a drifted air flow sensor is more often the cause.
+- Pressure gauge reads high, or its needle does not move. A high reading usually means the main filter is loaded with dust. A needle that stays at zero often points to a disconnected or kinked gauge tube.
+
+Spare parts
+
+Pre-filters and main HEPA filters; blower motors, blower wheels and run capacitors; UV tubes with chokes, starters and holders; tube lights, LED strips and LED drivers; pressure gauges (manometers) and gauge tubing; sash switches, counterweight cables and sash glass; rocker switches, UV timers and speed regulators; control boards, membrane keypads and table sockets.
+
+Before you call
+
+- Tell us the type: horizontal or vertical laminar air flow bench, or a biosafety cabinet.
+- Note the pressure gauge reading, any alarm or message on the display, and when the fault started.
+- Check the mains socket and power cord. Tell us whether the blower was running, humming or silent when the fault showed up.
+
+WhatsApp about a laminar air flow or biosafety cabinet
+
+#### Medical refrigerator and deep freezer
+
+Common faults
+
+- Temperature rising and the compressor is not running. Often a failed start relay, overload protector or capacitor on the compressor.
+- Compressor runs all day but cooling is weak. Usually a condenser choked with dust, a failed condenser fan or low refrigerant gas from a leak.
+- Deep freezer does not reach its low temperature. Often a leaking lid or door gasket, thick ice on the inner walls or a dusty condenser.
+- Thick ice on the back wall or cooling coil. Often humid room air entering through a worn gasket or a door left ajar.
+
+Spare parts
+
+Door and lid gaskets; compressor start relays, overload protectors and capacitors; condenser and evaporator fan motors; temperature sensors and digital controllers; thermostats, defrost heaters and defrost timers; alarm backup batteries; chart recorder pens and chart paper; compressors and refrigerant gas.
+
+Before you call
+
+- Note the temperature on the display, any error code, and whether the alarm is sounding.
+- Check that the mains socket works and that the voltage stabiliser, if fitted, shows output.
+- Look for visible damage to the door gasket, and tell us when the problem started.
+
+WhatsApp about a medical refrigerator or deep freezer
+
+#### Microscope
+
+Common faults
+
+- Light does not come on, or it flickers. Often a fused halogen bulb, a failed LED or a blown fuse.
+- Image is hazy at 40x or 100x, but clear at 10x. Often immersion oil has dried on the 100x lens or has got onto the 40x lens.
+- Black spots or thread-like marks are seen in the view. Dust on the eyepiece or the condenser often shows as dark spots. Fine branching threads are usually fungus growing on a lens or on the prisms in the head.
+- Stage slides down and the image goes out of focus. Usually the coarse focus tension has become loose, so it cannot hold the weight of the stage.
+
+Spare parts
+
+Halogen bulbs and LED lamp units; objectives: 4x, 10x, 40x and 100x oil immersion; eyepieces, 10x and 15x; mechanical stages and slide holders; condensers with iris diaphragm; fuses, mains cords and power adapters; immersion oil, lens cleaning paper and dust covers.
+
+Before you call
+
+- Tell us which objective gives the problem: 4x, 10x, 40x, 100x or all of them.
+- If you see spots, turn the eyepiece and tell us whether the spots turn with it.
+- If there is no light, check the mains socket and see that the power cord is pushed in fully.
+
+WhatsApp about a microscope
 
 ### Mother and baby care
 
-- Fetal monitor and fetal doppler (CTG machine)
-- Infant incubator
-- Radiant warmer (baby warmer)
-- Phototherapy unit
+#### Fetal monitor and fetal doppler (CTG machine)
+
+Common faults
+
+- Ultrasound transducer has stopped working, with no sound or reading. Often a wire has broken in the cable, near the plug or the transducer.
+- Sound crackles or cuts out when the cable moves. Usually a partly broken wire inside the transducer cable, where it bends most.
+- Toco transducer does not respond, or will not zero. Usually the pressure sensor in the toco transducer has failed, often after a fall or fluid entry.
+- Printer gives blank, faint or streaked paper. Blank paper is often thermal paper loaded wrong side up. Faint print or white lines usually mean a worn print head, dead dots or dirt on the head.
+
+Spare parts
+
+Ultrasound transducers and toco transducers; transducer cables and connectors; transducer belts and belt buttons; CTG thermal paper, Z-fold packs and rolls; thermal print heads and paper rollers; event marker hand switches; batteries and power adapters; probes for hand-held fetal dopplers.
+
+Before you call
+
+- Write down the exact message or error code on the screen, and when the fault started.
+- Look at the mains cord, the adapter and the transducer cables from outside for cuts or bent pins.
+- Tell us which part shows the fault: the screen, the printer, the speaker or one of the transducers.
+
+WhatsApp about a fetal monitor or fetal doppler
+
+#### Infant incubator
+
+Common faults
+
+- Hood does not warm up, or warms very slowly. Often a failed heater, or a fan that is not moving air.
+- High temperature alarm, heater cuts off. Often the fan has stopped, so heat builds up around the heater.
+- Fan failure or air flow alarm. Usually a worn or stuck fan motor, or an impeller that is loose or not seated after cleaning.
+- Air temperature reading is unsteady or shows a sensor error. Usually a failing air temperature sensor or a loose sensor connector.
+
+Spare parts
+
+Air temperature and humidity sensors; skin temperature probes; fan motors and impellers; heater elements; air inlet filters; port door gaskets, latches and sleeves; hood panels and access doors; batteries for transport incubators.
+
+Before you call
+
+- Note the exact alarm message or error code, and which alarm light is on.
+- For a humidity alarm, look at the water level mark on the humidifier tank.
+- If the incubator is not in use, check the mains socket and look for damage on the power cord.
+
+WhatsApp about an infant incubator
+
+#### Radiant warmer (baby warmer)
+
+Common faults
+
+- Heater does not heat, or heats weakly. Often a failed heating element, a loose heater connector or a fault on the control board.
+- Probe fail or sensor error alarm. Usually the thin cable of the skin temperature probe has broken near the plug or the tip.
+- Skin temperature reading jumps or looks wrong. Often a probe wire breaking inside its insulation, or moisture and dirt in the connector.
+- Heater stays fully on and does not cut back. Often the electronic switch that controls the heater has failed and stays on.
+
+Spare parts
+
+Skin temperature probes; heating elements, quartz and ceramic types; control boards and heater drive parts; examination lamp bulbs and LED modules; membrane keypads and display boards; acrylic side panels, latches and hinges; bassinet mattresses; castor wheels with brakes.
+
+Before you call
+
+- If the heater does not cut back, move the baby to another warmer first. Then note the exact alarm, error code or indicator light on the control panel.
+- Tell us which part is the problem, heater, probe reading, display or lamp, and when it started.
+- If the warmer is not in use, check the mains socket and look for damage on the power cord.
+
+WhatsApp about a radiant warmer
+
+#### Phototherapy unit
+
+Common faults
+
+- Some LEDs or tubes are not glowing. On LED units, usually one failed LED or joint that takes out a whole row. On tube units, a worn tube, loose holder or failed ballast.
+- Light flickers or blinks. Often a failing LED driver or electronic ballast, or a loose connector in the lamp head.
+- No lamp lights, though the fan may run. Usually the mains cord, the fuse or the main switch if the unit is fully dead. If the fan runs, the lamp driver or its supply is likely.
+- Light looks bright but measures low on the meter. Usually tubes or LEDs that have lost output with burning hours.
+
+Spare parts
+
+Blue LED boards and LED modules; blue phototherapy tubes, CFL and tube light types; LED drivers and electronic ballasts; tube holders; cooling fans; hour meters and timers; height lock knobs, gas springs and castor wheels; acrylic covers and trays for double surface units.
+
+Before you call
+
+- Take a photo that shows which LEDs or tubes are dark, without looking straight into the light. Note the hour meter reading.
+- Note any error code, and whether the cooling fan can be heard running.
+- If the unit is not in use, check the mains socket and look for damage on the power cord.
+
+WhatsApp about a phototherapy unit
 
 ### Dental, eye and ENT
 
-- Dental chair and dental unit
-- ENT workstation and audiometer
-- Operating microscope
-- Phaco machine
-- Slit lamp and eye clinic equipment
+#### Dental chair and dental unit
+
+Common faults
+
+- Chair does not go up, down or recline. Often a failed lift or backrest motor, a limit switch or a control board relay.
+- Chair does not hold its height and creeps down. On hydraulic chairs, usually a worn cylinder seal or a down valve that does not close fully.
+- High speed handpiece runs weak or stalls. Often worn turbine bearings in the handpiece, low compressor pressure or a leaking coupling gasket.
+- No water spray from handpiece or 3-way syringe. Often an empty water bottle, a bottle that has lost air pressure or a blocked filter. Scale in the water valve or tubing can also stop the flow.
+
+Spare parts
+
+Handpiece tubing, 2 hole and 4 hole, with coupling gaskets; 3-way syringes and syringe tips; foot controls and foot control valves; control block diaphragms and valve kits; compressor capacitors, pressure switches and piston ring kits; suction hoses, tips and filters; solenoid valves for spittoon and cup filler; dental light bulbs and LED modules.
+
+Before you call
+
+- Read the compressor pressure gauge, and tell us whether the pressure builds up and cuts off.
+- Look at the water level in the clean water bottle without unscrewing it, and check the mains switches for chair and compressor.
+- Tell us whether the fault is on one handpiece line or on all of them.
+
+WhatsApp about a dental chair or dental unit
+
+#### ENT workstation and audiometer
+
+Common faults
+
+- Suction at the ENT unit handle is weak or absent. Often the suction tip is blocked, the jar lid seal is cracked or the line filter is wet.
+- Spray gun gives no spray, or only a weak one. Often a spray nozzle or pick-up tube clogged with dried medicine.
+- Cold light source or headlight is dim or dead. No light is usually a fused lamp, a failed LED driver or a blown fuse. Dim light with a good lamp often means broken fibres in the light cable.
+- Scope warmer or mirror heater stays cold. Often a burnt-out heating element, a failed thermostat or a blown thermal fuse.
+
+Spare parts
+
+Suction jars, lid seals, tubing and line filters for ENT units; spray guns, spray nozzles and medicine bottles; light source lamps, LED modules and fibre light cables; headlight bulbs and headlight cables; audiometer headphones, headphone cords and ear cushions; bone vibrators with headband and cord; patient response buttons; tympanometer probe tips, ear tips and printer paper rolls.
+
+Before you call
+
+- For an ENT unit, tell us which function has failed: suction, spray, light or heater. Tell us whether the others still work.
+- Look at the suction jar from outside. See that it is not full, the lid is pressed down evenly and the tubes are pushed on.
+- For an audiometer or tympanometer, note the exact message on the screen. See that the headphone, bone vibrator and probe plugs are pushed in fully.
+
+WhatsApp about an ENT workstation or audiometer
+
+#### Operating microscope
+
+Common faults
+
+- No light on the field, or the whole microscope is dead. No light alone is often a fused lamp, a failed LED module or its driver. If the pedal is dead too, the mains fuse or power supply is likely.
+- Light is weak, yellowish or patchy even with a new lamp. Usually broken fibres in the light guide, or an end face burnt brown by lamp heat.
+- Foot pedal zoom, focus or X-Y does not respond. Often a worn pedal switch, or a pedal cable damaged by pulling or by wheels rolling over it.
+- Head sinks or rises by itself after it is positioned. Usually the arm is out of balance after a camera or assistant scope was added or taken off.
+
+Spare parts
+
+Halogen and xenon lamps, and LED light modules; fibre optic light guides; foot pedals and pedal cables; balance springs, gas springs and brake parts for the arm; eyepieces, objective lenses and their protective glass; beam splitters, assistant scopes and camera adapters; cameras, video cables and monitors; brake handle switches, fuses and power supply units.
+
+Before you call
+
+- If the field is dark or dim, tell us the lamp type: halogen, xenon or LED. If a spare lamp was already tried, tell us whether it helped. Please do not change a lamp for this call.
+- For a pedal problem, tell us which function fails: zoom, focus or X-Y. Tell us also if the pedal cable shows a cut or a crushed spot.
+- If the arm drifts, tell us what was added to or taken off the head lately, such as a camera or an assistant scope.
+
+WhatsApp about an operating microscope
+
+#### Phaco machine
+
+Common faults
+
+- Handpiece fails tuning, or a tuning error shows. Often a loose or worn tip, or moisture in the handpiece plug after autoclaving.
+- Phaco power feels weak even at full pedal. Usually the piezo crystals in the handpiece have weakened after many autoclave cycles, or the tip is worn.
+- Vacuum does not build, or builds very slowly. Often air leaks in at a tubing joint or a cassette that is not seated.
+- Cassette is not detected, or priming fails. Usually a worn cassette latch or seat, or an old cassette that no longer seals.
+
+Spare parts
+
+Phaco handpieces and handpiece cables; phaco tips, sleeves, test chambers and tip wrenches; irrigation and aspiration handpieces; tubing sets and cassettes; foot pedals and pedal cables; vitrectomy cutters; bipolar cables and forceps; pump rollers, pinch valves and display panels.
+
+Before you call
+
+- Write down the exact error message, and whether it comes at priming, at tuning or later.
+- If a second handpiece, cassette or foot pedal was already tried, tell us whether the fault stayed.
+- Look at the pedal cable, the handpiece cable and their plugs for cuts, kinks or bent pins.
+
+WhatsApp about a phaco machine
+
+#### Slit lamp and eye clinic equipment
+
+Common faults
+
+- Slit lamp bulb does not glow. Often a fused bulb, or loose and burnt contacts in the bulb holder.
+- Light is dim, yellowish or flickers. Usually an ageing bulb, a bulb not seated fully, or a dusty or tarnished mirror.
+- Slit is blurred, uneven or will not close fully. Often dust, haze or fungus on the illumination optics, or a bulb sitting out of position.
+- Joystick movement is stiff or jerky. Usually dirt and dried grease on the base rails, the axle and the glide plate.
+
+Spare parts
+
+Slit lamp bulbs, halogen and LED types; bulb holders and lamp cables; illumination mirrors; power supply units and brightness controls; chin rest papers, breath shields and dust covers; printer paper rolls for autorefractometers; chart projector bulbs and remote controls; lensmeter bulbs and marking ink pads.
+
+Before you call
+
+- For a light problem, tell us whether the lamp is halogen or LED, and whether a new bulb was tried.
+- Check the mains socket and power cord, and that the brightness control is not at minimum.
+- For an autorefractometer, note the error message and check that the printer has a paper roll.
+
+WhatsApp about a slit lamp or other eye clinic equipment
 
 ### Wards and physiotherapy
 
-- Hospital bed (ICU and electric beds)
-- Physiotherapy equipment (IFT and TENS machine)
+#### Hospital bed (ICU and electric beds)
+
+Common faults
+
+- Motorised bed does not move at all. Usually no mains at the bed, a damaged power cord or a loose handset plug.
+- Backrest, knee rest or height stops working, others fine. Usually the actuator motor for that function, or its cable.
+- Motor hums or clicks but the section does not lift. Often a stripped nut or gear inside the actuator.
+- Backrest slowly drops under weight. On motorised beds, often a worn bed motor (actuator), or the CPR lever for quick lowering has not gone back to its place.
+
+Spare parts
+
+Linear actuators (bed motors); handsets and handset cables; control boxes and backup batteries; gas springs for backrest and side rails; crank handles and screw assemblies; castor wheels with brakes; side rail latches and side rail sets; head and foot panels and IV rods.
+
+Before you call
+
+- Tell us which function has failed: backrest, knee rest, height, tilt, side rail or wheels.
+- Check that the mains socket works and that the power cord is not crushed under a wheel.
+- Tell us how many beds need attention, and in which ward or floor they are.
+
+WhatsApp about a hospital bed
+
+#### Physiotherapy equipment (IFT and TENS machine)
+
+Common faults
+
+- IFT or TENS display works but no current is felt. Most often a broken lead wire, worn carbon electrodes or dry pads.
+- Current comes on one channel only, or keeps jumping. Usually a damaged lead or socket on the dead channel, or a worn intensity knob.
+- IFT vacuum electrodes do not hold. Usually cracked suction cups, old and cracked hoses or a leaking hose joint.
+- Ultrasound therapy head gives weak or no output. Often a cracked or loosened crystal in the head after a drop, or a broken head cable.
+
+Spare parts
+
+Electrode lead wires for IFT, TENS and stimulators; carbon rubber electrodes, sponge pads and straps; vacuum cups and hoses for IFT; ultrasound therapy heads and head cables; traction ropes, belts and hand switches; shortwave diathermy pads, cables and electronic valves (tubes); wax bath heaters and thermostats; CPM hand controls and power adapters.
+
+Before you call
+
+- Tell us which machine it is, with brand and model, for example IFT, traction or wax bath.
+- Look at lead wires, electrodes and the head cable for cuts, cracks or loose plugs.
+- Note whether the fault is on one channel or all, and any error on the display.
+
+WhatsApp about physiotherapy equipment
+
+## Your machine is not in the list?
+
+Call or WhatsApp and tell us what it is. If we can take it up, we will say so. If we cannot, we will say that too.
 
 ### Spare parts
 
-Sensors, cables, batteries, lamps, gaskets, boards and other parts for hospital machines. Availability depends on the brand and the model.
+Sensors, cables, batteries, lamps, gaskets, boards and other parts for hospital machines. Availability depends on the brand and the model. Before a part is fitted, we tell you if it is new, refurbished or compatible. Compatible means that it is not made by the maker of your machine.
 
-### AMC
+### AMC and CMC
 
-An annual maintenance contract puts your machines on a service schedule, with someone to call when one breaks down.
+We take machines under an annual maintenance contract. An AMC usually covers planned service visits and breakdown calls, and spare parts are charged separately. A comprehensive contract (CMC) usually covers the spare parts that it lists. The written contract names the machines, the visits, what is included and the charges.
 
 ### Where we work
 
-We are based in Miryalaguda, Nalgonda district, and take repair calls from all 33 districts of Telangana, Hyderabad too. For places far from Miryalaguda, call first so that the visit can be planned.
+We take repair calls from all 33 districts of Telangana, including Hyderabad. If your hospital is far from Miryalaguda, call first, so that we can plan the engineer’s visit.
 
 ## Short answers before you call
 
 ### Do you come to our hospital, or do we send the machine?
 
-Many faults are repaired at your hospital or clinic. After we have seen the fault, we tell you if a part must be taken away for repair.
+When we take up the job, an engineer comes to you. Where the fault allows it, the machine is repaired there. If the machine or a part has to go with us, we ask you first.
 
 ### How much does a repair cost?
 
-It depends on the fault and on the parts it needs. Call or WhatsApp with the machine, the brand, the model and the problem, and we will tell you what the repair is likely to need.
+It depends on the fault and on the parts it needs. Tell us about the machine, and we will tell you what the repair is likely to need.
+
+### Do we know the cost before the work starts?
+
+Yes, both times: the charge for a visit or a diagnosis before the engineer sets out, and the cost of the repair before the work starts. You say yes or no.
+
+### Is there a warranty on the repair?
+
+Not every job has one. If there is a warranty on the work or on a part, it is written on the invoice, with its period and what it covers. Ask us before the work starts.
+
+### Our machine is still under its supplier’s warranty. Who do we call?
+
+Call the supplier first. During the warranty the supplier normally repairs the machine. If you call us, tell us about the warranty, or about a service contract with another company.
 
 ### Can you arrange spare parts?
 
-Yes, for many machines. Availability depends on the brand and the model. Send a photo of the nameplate and of the part on WhatsApp and we will tell you what can be arranged.
+Yes, when the part can be had for your brand and model. Send a photo of the nameplate and of the part on WhatsApp and we will tell you what can be arranged.
 
-### Can you also keep the records of our machines?
+### Can one contract cover all our machines?
 
-That is what our software does. [EquipSeva Desk](https://equipseva.com/) keeps one record for every machine in a hospital: papers, service and calibration dates, contracts and breakdowns.
+Send us the list of machines with the brand and the model of each, and we tell you which ones we can take under a contract.
+
+### What should our hospital write down after a repair?
+
+The date, the fault, what was done, the parts and the next service. Our [equipment history card](https://equipseva.com/guides/equipment-history-card/) has room for all of these, as a free format in Excel and PDF.
+
+### Can you keep the records of our machines?
+
+Your own team can keep them in our software, [EquipSeva Desk](https://equipseva.com/). It has one record for every machine: papers, service and calibration dates, contracts and breakdowns. It is made for private hospitals and nursing homes, and it has its own quote.
 
 ## Machine down? Tell us what it is.
 

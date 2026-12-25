@@ -1,6 +1,6 @@
 Medical Equipment PM Schedule: How Often, With Format
 Address: https://equipseva.com/guides/medical-equipment-pm-schedule/
-Updated: 2026-12-24
+Updated: 2026-12-25
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Medical equipment PM schedule: how often to service each machine.
@@ -107,13 +107,15 @@ In our sample, 13 visits were planned until 30 June. 12 were done by then: 92.3 
 
 PM is care at planned times: cleaning, checking and changing worn parts, so that the machine fails less often. Calibration compares what the machine shows or gives with a known standard, so that you can trust the number.
 
-The heading of the NHSRC table names both, with one number of visits. It does not say which visit includes calibration. So keep two dates for each machine that measures or gives a dose.
+The heading of the NHSRC table names both, with one number of visits. It does not say which visit includes calibration. So keep two dates for each machine that measures or gives a dose. The second one belongs in a [calibration register](https://equipseva.com/guides/calibration-register/).
 
 ## What does the AMC or CMC say?
 
-In an AMC you pay for the service, and spare parts are usually billed on top. A CMC usually includes some or all parts. Read the list of parts in your own contract, because the name alone does not decide it.
+In an AMC you pay for the service, and spare parts are usually billed on top. A CMC usually includes some or all parts. Read the list of parts in your own contract, because the name alone does not decide it. [AMC and CMC compared, with the questions to ask](https://equipseva.com/guides/amc-cmc-medical-equipment/).
 
 Look also for the number of PM visits a year. If the contract promises two and your plan says four, somebody has to do the other two.
+
+In Telangana we take machines under a contract ourselves: [AMC and CMC](https://equipseva.com/medical-equipment-repair/#amc).
 
 ## What does NABH ask about planned maintenance?
 
@@ -153,9 +155,13 @@ EquipSeva is independent and not part of NABH. NABH alone decides on certificati
 
 ## More guides
 
-### What NABH asks about medical equipment
+### Calibration register
 
-Entry-Level and full accreditation in plain words, element by element.
+The columns, how to read a certificate, and a blank format in Excel and PDF.
+
+### AMC and CMC for medical equipment
+
+The difference, what to ask, and a sheet to compare offers in Excel and PDF.
 
 ### Equipment history card
 

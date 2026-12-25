@@ -1,0 +1,241 @@
+AMC and CMC for Medical Equipment: Difference and Format
+Address: https://equipseva.com/guides/amc-cmc-medical-equipment/
+Updated: 2026-12-25
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
+
+# AMC or CMC? The difference, and a sheet to compare offers.
+
+AMC means annual maintenance contract: the service has a fixed price, and spare parts cost extra. CMC means comprehensive maintenance contract: spare parts are in the price, as far as your contract lists them.
+
+The formats are free, and we do not ask for your name or number. Checked against public guidelines on 25 December 2026.
+
+## Take the blank format
+
+Two sheets. The first puts three offers for one machine side by side. The second is a register of your warranties and contracts.
+
+The Excel file adds up the money for all years, shows the lowest offer and counts the questions that an offer leaves open. In the register it shows when to ask for new offers.
+
+[Picture: A blank sheet for three AMC or CMC offers for one machine: what is in the price, the hours, the rules, and the money for all years]
+
+- [Blank format in Excel (Excel file, 53 KB)](https://equipseva.com/files/amc-cmc-format.xlsx)
+- [Blank format to print (PDF, A4 landscape, 61 KB)](https://equipseva.com/files/amc-cmc-format.pdf)
+- [Filled sample (PDF, A4 landscape, 118 KB)](https://equipseva.com/files/amc-cmc-sample.pdf)
+
+## Warranty, AMC and CMC: what is the difference?
+
+| Cover | What you pay | Spare parts | When |
+| --- | --- | --- | --- |
+| Warranty | Nothing on top. It is in the price of the machine | Free, inside the conditions of the warranty | The first years after you buy |
+| AMC, annual maintenance contract | A fixed price a year for the service visits | You pay for each part | After the warranty |
+| CMC, comprehensive maintenance contract | A higher fixed price a year | In the price, as far as the contract lists them | After the warranty |
+| No contract | Each visit | You pay for each part | At any time |
+
+CAMC, comprehensive annual maintenance contract, is another name for a CMC.
+
+The guideline of the National Health Systems Resource Centre (NHSRC) for public hospitals draws the same line: in an AMC the spare parts are billed, in a CMC they are free of cost. Both can be with the maker or with another service company.
+
+## The name does not decide what is in the price
+
+Two contracts can have the name CMC and still cover different things. Three examples:
+
+From public tenders, in our words
+
+| Tender | What its CMC covers |
+| --- | --- |
+| ESIC medical college, Alwar: cath lab, 2025 | Service, calibration and spare parts. Consumables are not covered |
+| JIPMER, Puducherry: medical equipment, 2024 | Accessories, sensors, probes and the batteries of the UPS. Plastic and glass parts only if they were made with a fault |
+| HLL Lifecare: echo machines, 2026 | All spare parts, and the service kits that the maker asks for. Only single-use items are not covered |
+
+So ask each company for two lists: what is in the price, and what is not. The second list needs the price of each part, and how often it is replaced. A tender of the State of Maharashtra from 2025 asks for exactly this.
+
+## What to ask before you sign
+
+The sheet has a line for each of these questions. Let the company write its answers into the contract.
+
+- Which parts are in, and which are out? Ask about batteries, sensors, probes, cuffs and cables by name, because they wear out first. Then ask about filters and service kits.
+- Is calibration in the price, with a certificate? A service visit is not a calibration. [What a certificate must show](https://equipseva.com/guides/calibration-register/).
+- How many planned visits a year? Compare with your [PM schedule](https://equipseva.com/guides/medical-equipment-pm-schedule/). If the schedule says four and the offer says two, who does the other two? Ask for a signed report after each visit, with the parts that were changed. Your history card needs it.
+- How many hours until the engineer is here, and until the machine works? These are two numbers. Ask if nights and Sundays count.
+- Do we get a standby machine? After how many days, and who pays for the transport?
+- What is not covered at all? Ask about wrong use, liquids, power faults and repairs by others. The government’s programme for public hospitals does not cover damage by the user either.
+- Who does the work? Ask who trained the engineers on this model, and where the spare parts come from. Then call two hospitals that have a contract with this company.
+- Until which year can we get parts for this model? For an old machine a company may not offer a CMC any more.
+- How much can the price rise? Ask for a fixed price, or for one percentage for all the years.
+
+Does one contract cover many machines? Then it should name each machine with its serial number. A machine that is not on the list may not be covered.
+
+In Telangana we take machines under a contract ourselves. Put our offer into the same sheet, and ask us the same questions. See [AMC and CMC from EquipSeva](https://equipseva.com/medical-equipment-repair/#amc).
+
+## Which is cheaper, AMC or CMC?
+
+The spare parts decide. Look at five years, not at one. This is a made-up ventilator:
+
+Sample data. The prices are made up and are no advice
+
+| Money | Offer A: AMC | Offer B: CMC | Offer C: CMC |
+| --- | --- | --- | --- |
+| Price for the first year | Rs 30,000, and 18% tax on top | Rs 62,000, and 18% tax on top | Rs 88,000, tax is inside |
+| Price rise each year | 5% | 5% | None |
+| The contract, five years | Rs 1,95,607 | Rs 4,04,255 | Rs 4,40,000 |
+| On top: parts and calibration, five years | Rs 2,55,000 | Rs 15,000 | Rs 0 |
+| Together | Rs 4,50,607 | Rs 4,19,255 | Rs 4,40,000 |
+
+The AMC has the lowest price. With Rs 45,000 for parts and Rs 6,000 for calibration a year it still costs the most. If the parts cost only Rs 20,000 a year, it would be the cheapest, with Rs 3,25,607. At about Rs 38,700 for parts a year, A and B cost the same.
+
+So the number that decides is in your own file: what did the parts cost in the last three years? The [history card](https://equipseva.com/guides/equipment-history-card/) of the machine shows it.
+
+Money is not all. Offer C costs Rs 20,745 more than B in five years. For that it covers the batteries, brings a standby machine after three days and promises a higher uptime. For a ventilator without a second one, this can be worth it.
+
+Compare all prices with tax, or all without. Ask your accountant about the rate.
+
+### What does a CMC cost in a year?
+
+We found no official price list. But these public papers name a share of the price of the machine:
+
+A CMC for one year, as a share of the price of the machine
+
+| Machines | CMC a year | Source |
+| --- | --- | --- |
+| Simple machines | About 2 to 5% | Government’s programme for public hospitals, 2015 |
+| Very complex machines | About 7 to 12% | The same programme |
+| Many different machines together | About 5 to 10% | The same programme |
+| MRI and CT scanners | 5 to 15% | Study of the Competition Commission of India, 2024 |
+| Machines for district hospitals | 5%. An AMC: 0.5% | A tender of the State of Maharashtra, 2025 |
+
+These numbers give you a first idea. Your offer for one machine can be different, and an old machine costs more to maintain than a new one. So ask for two or three offers.
+
+## Which machines need a CMC?
+
+NHSRC’s guideline says: specialised machines and those that save lives need a CMC with all spare parts. A Health Ministry report from 2024, written for its own hospitals, goes by the price and by the life of the machine:
+
+From the Health Ministry’s report, in our words
+
+| Machine | Suggestion |
+| --- | --- |
+| Up to Rs 5 lakh | One year of warranty. Then AMC or CMC, as the hospital decides |
+| Above Rs 5 lakh, with a life of more than two and less than ten years | Two years of warranty, then a CMC for the rest of its life |
+| High-end, with a life of ten years or more | Two years of warranty, then eight years of CMC |
+| With a life of less than three years | One year of warranty, then an AMC. No CMC |
+
+These rules do not bind a private hospital. Our advice is to ask three questions:
+
+1. Does care stop when this machine stops, and is there no second one? Take a CMC with short hours and a standby machine.
+2. Is there a part that costs more than a year of contract, or that only the maker sells? Take a CMC, and let this part be on the list.
+3. Is it a simple machine with cheap parts, and is there a second one? An AMC is enough, or you call an engineer when you need one.
+
+## When should you ask for offers?
+
+- Three months before the warranty or the contract ends. This is the advice in NHSRC’s guideline. Then there is no gap without a contract.
+- Better: before you buy the machine. Ask for the AMC and the CMC price for the years after the warranty, and let them be fixed. NHSRC speaks of two years of warranty and eight years of CMC.
+- Fix the price of the consumables that only the maker sells. The Health Ministry’s report names oxygen sensors for ventilators, and batteries. Its advice for such items: for two years they are in the price of the machine, and for the next three years their price is fixed on the day you buy.
+- Do not pay twice. A paid contract starts after the warranty, not inside it. This is a rule for the government’s own purchases, and a good one for yours. Ask for the exact day.
+- Do you want to change from an AMC to a CMC later? Ask what the company will check first, and who pays for the faults that it finds.
+
+## What does 95% uptime mean?
+
+Uptime is the share of the year in which the machine can be used. The rest is the time that it may be down.
+
+| Uptime | Days down that this allows in a year |
+| --- | --- |
+| 90% | 36 |
+| 95% | 18 |
+| 98% | 7 |
+| 99% | 3 to 4 |
+
+95% sounds high. But the machine can be down for 18 days in one go, and the promise is still kept. So ask for a second number: the longest time for one breakdown.
+
+In the government’s programme for public hospitals from 2015, no single breakdown may last longer than seven days. A life-saving machine may be down for a day and a half in a month. After that the company has 12 hours to bring a substitute. A tender of Jammu and Kashmir from 2025 allows 72 hours for one breakdown. For a life-saving machine it is shorter: after 24 hours the company has 12 more hours to bring a standby machine.
+
+And how does the company count: all days and nights, or only working hours? The same breakdowns give different numbers. Write down when the ward reported the fault, and when the ward confirmed that the machine works again. NABH’s Entry-Level guidebook counts from the one to the other. The [breakdown register](https://equipseva.com/guides/breakdown-register-downtime/) adds up the hours.
+
+## Delays, payment and the end of the contract
+
+- What happens when the company is late? Some contracts become longer, for example by two days for each day on which the machine was down. Others give money back for each day. Ask if there is an upper limit.
+- Does each page say the same? We read two public tenders that name two different times to attend a complaint. One says 6 hours on one page and 24 hours on another. The other one says 8 hours and 24 hours. Ask which time counts.
+- When do you pay? The government’s purchase manual names payment each half-year or each quarter. Money in advance is limited there to the amount for six months.
+- How can you end it? The same manual wants a way out, with a notice of one to three months.
+
+## The contract register
+
+One line for each machine and each contract. The warranty is a line too. A machine without a contract gets a line with the word “None”: nobody has to come when it stops.
+
+| Column | Write this | Why |
+| --- | --- | --- |
+| Company, contract number, phone | As on the paper | The ward calls the right company first |
+| Kind | Warranty, AMC, CMC or None | You see at once who pays for a part |
+| From, to | The dates of this contract | A new contract gets a new line, and the old one stays |
+| Amount, tax, paid on | The amount for a year, and the days of the payments | NABH’s sample list has these columns as well |
+| Visits, hours | What the company promised | You can compare it with what really happened |
+| Not covered | The two or three things that cost you money | The ward sees them before it calls |
+| Ask for offers from | The end of the contract minus three months | In Excel this date comes by itself |
+
+Four of ten lines, seen on 20 December 2026. Sample data
+
+| Machine | Company, contract | From | To | Not covered | State |
+| --- | --- | --- | --- | --- | --- |
+| Patient monitor, ICU-MON-04 | X Med, CMC-27 | 10 Mar 2026 | 9 Mar 2027 | Cuffs, cables | Ask for offers now |
+| Ventilator, ICU-VEN-01 | X Med, CMC-19 | 1 Apr 2026 | 31 Mar 2027 | Batteries | Running, next one ready |
+| Ultrasound, RAD-USG-01 | V Med, AMC-7 | 1 Dec 2025 | 30 Nov 2026 | Probes, all spare parts | Ended |
+| OT table, OT-TAB-01 | None |  |  |  | No contract |
+
+[Open both filled sheets as PDF](https://equipseva.com/files/amc-cmc-sample.pdf).
+
+## Does NABH ask for an AMC or a CMC?
+
+Two NABH books do not use these words: Entry-Level, and full accreditation for more than 50 beds. The book for up to 50 beds has CMC only in its list of short forms. All three ask for planned maintenance and for calibration. Entry-Level says that a breakdown needs an answer at night and on weekends as well (FMS.2.b).
+
+NABH offers sample checklists on its website. The one of January 2025 asks for an AMC, a CMC or biomedical engineers of the hospital. The newer one of May 2026 asks for a maintenance plan and for records, and names no contract. So a contract is one way, and not the only one.
+
+For every service that comes from outside, Entry-Level wants a written agreement. It names what is done, and until when it is valid. The hospital checks the quality at least once a year (ROM.3.b). We think that this includes your AMC and CMC. [What NABH asks, element by element](https://equipseva.com/guides/nabh-medical-equipment/).
+
+## How EquipSeva Desk keeps your contracts
+
+You write each contract once: the company, the dates, the visits a year, the promised hours and the machines that it covers. Desk lists the machines that have no warranty and no contract, and the cover that ends in the next 60 days.
+
+A contract can have its own “Renew by” date. In Desk you see a reminder 60, 30 and 7 days before it, on the day, and every week while it is overdue.
+
+When a machine breaks down, Desk shows who covers it. You send the ready message from your own phone. Write down in Desk when you sent it, when the company answered and when the machine worked again. Then you see the real hours beside the hours of the contract.
+
+[Service, calibration and contract dates](https://equipseva.com/service-calibration-amc-reminders/)
+
+[Picture: First page of a sample report on warranties and contracts, made by EquipSeva Desk]
+
+Sample data
+
+## Sources
+
+- [NHSRC, Guidelines on Equipment Maintenance, Calibration and Testing (PDF)](https://nhsrcindia.org/sites/default/files/2026-07/Guidelines%20on%20Equipment%20Maintenance%2C%20Calibration%20and%20Testing%20(1).pdf): AMC, CMC, warranty and the three months on the printed page 12. Written for public hospitals
+- [Health Ministry, report on buying and maintaining medical equipment, 30 August 2024 (PDF)](https://neigrihms.gov.in/tender/TenderStore/2026/Modalities%20for%20Procurement%20and%20Maintenance%20of%20Medical%20Equipment.pdf): short-lived machines on the printed page 5, warranty and CMC on 8 and 9, consumables on 10 and 11. Written for its own hospitals
+- [National Health Mission, programme for biomedical equipment, 2015 (PDF)](https://nhm.gov.in/New_Updates_2018/NHM_Components/Health_System_Stregthening/BEMMP/Biomedical_Equipment_Revised_Guidelines.pdf): cost on the printed page 12, uptime, substitute and longest breakdown on 14, damage by the user on 38
+- [Finance Ministry, Manual for Procurement of Goods, 2024 (PDF)](https://doe.gov.in/files/circulars_document/Manual_Goods_2024.pdf): maintenance contracts on the printed pages 188 to 190, advance on 146
+- [Competition Commission of India, market study on MRI and CT, 2024 (PDF)](https://www.cci.gov.in/public/images/marketstudie/en/market-study-of-diagnostic-medical-imaging-equipment-industry-in-india1724145632.pdf): cost of a CMC on the printed page 15, old machines on 50
+- [NABH, Entry-Level guidebook, 2nd edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/11/18095913/Guidebook-to-NABH-Certification-Standards-for-Entry-Level-Hospital-2nd-Edition-1.pdf#page=128): ROM.3.b on the printed page 117, FMS.2.b on 126 and 127
+- NABH, sample checklists: [biomedical equipment, January 2025 (Word)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/07/18101954/E.-HIB_CHECK-04.16_Biomedical-Equipment-Management-Checklist.docx), and [facility management, Entry-Level, May 2026 (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/08/11181110/Facility-Management-System-Checklist.pdf)
+- [NABH, sample equipment list with contracts, Entry-Level, June 2026 (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/08/11181159/Inventory-and-Log-maintenance.pdf)
+- Public tenders, as examples: [ESIC medical college, Alwar](https://mckolkata.esic.gov.in/attachments/tenderfile/6eff78aaf6c54758e08136c6929a50ba.pdf), pages 12 and 13. [JIPMER](https://jipmer.edu.in/sites/default/files/Tendernotice_1%20(18).pdf), page 33. [HLL Lifecare](https://www.lifecarehll.com/file/download/reference/8d8875e24e23d69f253a077f447ed7c3hYOLfHo), pages 24, 25 and 34. [AIIMS, New Delhi](https://www.aiims.edu/images/pdf/tender/TED168.pdf), pages 11 and 13. [Maharashtra](https://cdnbbsr.s3waas.gov.in/s3d16509f6eaca1022bd8f28d6bc582cae/uploads/2025/09/20250919371800503.pdf), page 36. [Jammu and Kashmir](https://www.jkmsclbusiness.com/pdf/SBDBIOMEDICAL.pdf), pages 17 and 25
+
+EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
+
+## More guides
+
+### Breakdown register and downtime
+
+The columns, how to count the hours, and a blank format in Excel and PDF.
+
+### Equipment history card
+
+What to write, a filled sample, and a blank format in Excel and PDF.
+
+### Medical equipment PM schedule
+
+How often to service each machine, and a blank yearly plan in Excel and PDF.
+
+### Calibration register
+
+The columns, how to read a certificate, and a blank format in Excel and PDF.
+
+## Find the machines that no contract covers.
+
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.

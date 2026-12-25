@@ -1,0 +1,183 @@
+Calibration Register for Hospital Equipment: Free Format
+Address: https://equipseva.com/guides/calibration-register/
+Updated: 2026-12-25
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
+
+# Calibration register: format and filled sample.
+
+A calibration register shows when each machine was last compared with a known standard, who did it, what came out, and when it is due again. One calibration is one line.
+
+The formats are free, and we do not ask for your name or number. Checked against public guidelines on 25 December 2026.
+
+## Take the blank format
+
+One A4 sheet holds nine calibrations. The Excel file holds 200. It counts the next due date from your interval, and it shows what is overdue, what is due in 30 days and which machine has no calibration yet.
+
+[Picture: A blank calibration register: one line for each calibration, with the certificate number, the result and the next due date]
+
+- [Blank format in Excel (Excel file, 36 KB)](https://equipseva.com/files/calibration-register-format.xlsx)
+- [Blank format to print (PDF, A4 landscape, 27 KB)](https://equipseva.com/files/calibration-register-format.pdf)
+- [Filled sample (PDF, A4 landscape, 58 KB)](https://equipseva.com/files/calibration-register-sample.pdf)
+
+## What to write in each column
+
+| Column | Write this | Why |
+| --- | --- | --- |
+| Machine, asset number, department | The same words as in your equipment register | One line must lead to one machine |
+| Make, model, serial number | Copy them from the nameplate | The same serial number must be on the certificate |
+| What was checked | The values, for example flow at 5 and 50 ml/h | A certificate for one value says nothing about the others |
+| Calibrated on | The day of the measurement | The next date counts from it, not from the day on which the paper came |
+| Calibrated by, certificate number | The company or laboratory, and its NABL number if it has one | You find the certificate again. The same number goes on the history card |
+| Within limits? | Yes, only if every value is inside its limits | One wrong value is enough for No |
+| If not: what was done | Not used from (date), adjusted or repaired by, number of the new line | Nobody works with a machine that measures wrongly |
+| Next due, interval from | The day of the calibration plus your interval, and where the interval comes from | The calendar and the sticker use this date |
+
+Start with one line for each machine that needs calibration, also when it was never done. Leave its date empty. So you see at once which machines have no calibration at all.
+
+## How to read a calibration certificate
+
+A stamp is not a result. Look for these points before you write “Yes”.
+
+- The serial number. Is it the one on the nameplate of your machine?
+- The values. For each point: what the standard gave, and what your machine showed.
+- The limits. A certificate can show how far the machine is off, and not say how far it may be off. Take the limits from the maker’s manual, or ask the maker. When you order the calibration, ask for the limits on the certificate, with their source.
+- The uncertainty. The guideline of the National Health Systems Resource Centre (NHSRC) says that a certificate must state it. It tells how exact the measurement itself was. Is a value close to its limit? Ask the calibration laboratory what this means.
+- The instrument that was used. Look for its name, its serial number and its own calibration. That one must still have been valid on the day of yours.
+- The laboratory. NABL accredits calibration laboratories in India under ISO/IEC 17025. This is voluntary for a laboratory. Our advice: look at the scope, the list of what it is accredited for, and see if your kind of measurement is in it. You can [look up a laboratory at NABL](https://nablwp.qci.org.in/laboratorysearchone): choose calibration, then medical devices.
+
+A service report with the word “calibrated” and no values does not show that a machine measures right.
+
+## Which machines need calibration?
+
+Our rule of thumb: those that measure something or give a dose. NHSRC’s guideline for public hospitals has a list of machines for testing and calibration, with the instrument that checks each of them. This is a part of it:
+
+From NHSRC’s list for public hospitals, in our words
+
+| Machine | Checked with |
+| --- | --- |
+| Ventilator, anaesthesia machine, BiPAP and CPAP machine | Gas flow analyser |
+| Multi-para monitor | Patient monitor simulator |
+| BP apparatus, digital | Blood pressure (NIBP) simulator |
+| ECG machine | ECG simulator |
+| Defibrillator | Defibrillator analyser |
+| Infusion pump and syringe pump | Infusion pump analyser |
+| Electrosurgical unit (cautery) | Electrosurgical analyser |
+| Radiant warmer | Incubator and radiant warmer analyser |
+| Phototherapy unit | Radiometer, which measures the strength of the light |
+| Weighing scale, baby scale | Reference weights |
+| Autoclave | Pressure and temperature calibrator |
+| Oxygen concentrator | Oxygen analyser and pressure gauge |
+| Dialysis machine | Dialysis reference meter |
+| Centrifuge | Tachometer, which measures the speed |
+
+For most of these machines the list names an electrical safety analyser as well. That is a separate test, see below. Laboratory analysers are checked with calibrators and controls, the way the maker says. X-ray machines, C-arms and CT scanners are tested under the rules of the AERB. This guide does not cover them.
+
+## How often?
+
+Take the interval from the maker’s manual. If the manual has none, ask the maker. Then decide in your hospital: a machine that is used a lot, is critical or was off last time can need a shorter interval. Write the rule down.
+
+NHSRC’s guideline points the same way: the interval depends, among other things, on the maker’s advice, the use, the accuracy that is needed and how stable the machine is. The only table with numbers that we found in it is the one of visits a year, and it names service and calibration together. [See the numbers in our PM schedule](https://equipseva.com/guides/medical-equipment-pm-schedule/).
+
+So write down two things for each machine: the interval, and where you found it. “12 months, manual, page 88” is an answer. “12 months” alone is not.
+
+## What to do when a machine is not within limits
+
+The guidelines that we read give no steps for this. This is our advice.
+
+1. Take it out of use at once. Ask the engineer for the readings before the visit ends, and do not wait for the certificate. Put a label “Do not use” on the machine. Give the ward the standby machine. If there is none, tell the head of the department.
+2. Look back. The machine may have been wrong since its last good calibration. Tell the head of the department and the quality in-charge in writing. The doctors decide what it means.
+3. Have it adjusted or repaired. Open a line in the [breakdown register](https://equipseva.com/guides/breakdown-register-downtime/), as for a fault that is found during service, so that the days are counted. Write the report number in both registers.
+4. Calibrate it again before it goes back. This is a new line with a new certificate. Keep both.
+
+Did the engineer adjust the machine during the same visit? Ask for the readings before and after, and write two lines with the same date: No, then Yes.
+
+Does the machine need a repair, in Telangana? We repair medical equipment. See [which machines we repair](https://equipseva.com/medical-equipment-repair/#machines).
+
+## A filled sample
+
+A made-up hospital. The syringe pump was not within limits, so it has two lines.
+
+Four of eight lines. Sample data
+
+| Machine | What was checked | Calibrated on | Certificate | Within limits? | What was done | Next due |
+| --- | --- | --- | --- | --- | --- | --- |
+| Patient monitor, ICU-MON-04 | ECG rate, SpO2, NIBP, temperature | 18 Mar 2026 | CAL-457 | Yes |  | 18 Mar 2027 |
+| Defibrillator, EMR-DEF-02 | Energy at 5 steps, charging time | 18 Mar 2026 | CAL-458 | Yes |  | 18 Mar 2027 |
+| Syringe pump, ICU-SYR-03 | Flow at 5 and 50 ml/h, occlusion alarm | 18 Mar 2026 | CAL-459 | No | Too fast at 5 ml/h. Not used from 18 March, ICU head told. Breakdown register no. 33. Adjusted by X Med on 24 March, SR-1201 |  |
+| Syringe pump, ICU-SYR-03 | Flow at 5 and 50 ml/h, occlusion alarm | 27 Mar 2026 | CAL-471 | Yes | Back in use on 27 March | 27 Mar 2027 |
+
+The interval of 12 months is made up. It is no advice. [Open the whole sheet as PDF](https://equipseva.com/files/calibration-register-sample.pdf).
+
+## Calibration, service, safety test: what is the difference?
+
+| Job | The question | The paper |
+| --- | --- | --- |
+| Calibration | Does the machine show or give the right value? | Certificate with values |
+| Service (PM) | Is it clean, complete and ready for work? | Signed service report |
+| Electrical safety test | Does electric current leak from it? | Test report with the leakage currents |
+
+One visit can hold all three. They are still three entries, each with its own next date.
+
+## What does NABH ask?
+
+Inspect and calibrate medical equipment at set times. In Entry-Level, 2nd edition, this is inside FMS.2.b, a Core element. In full accreditation it is FMS.5.d for more than 50 beds and FMS.3.d for up to 50 beds, both Commitment.
+
+In the parts that we read, NABH names no number of months. For the machines of the laboratory the Entry-Level guidebook says: as often as the maker or the professional bodies advise (AAC.5.e). The equipment elements do not name NABL.
+
+NABH’s sample file for FMS.5.d is a calibration certificate, and its sample checklist for Entry-Level of May 2026 asks for calibration records. [What NABH asks, element by element](https://equipseva.com/guides/nabh-medical-equipment/).
+
+## Mistakes that make a register useless
+
+- The certificate is filed, and nobody read the values.
+- The serial number belongs to another machine. It happens when one engineer checks eight monitors in one round.
+- Only the sticker is new, and there is no certificate.
+- The machine failed, and it is back in the ward without a second calibration.
+- The certificates are only in the e-mail of the calibration company. When the company changes, the history is gone.
+
+## How EquipSeva Desk keeps the register
+
+You enter each calibration with its date, its laboratory, the result and the certificate. Desk keeps the paper with the machine and puts the next date in the calendar. If a calibration fails, the machine stays due until it passes.
+
+In Desk you see a reminder 60, 30 and 7 days before the date, on the day, and every week while it is overdue.
+
+The report “PM and calibration status” lists each machine with the calibrations of the period that you choose, the result and the next date, in PDF and Excel. You can print stickers with the last and the next date.
+
+[Service, calibration and contract dates](https://equipseva.com/service-calibration-amc-reminders/)
+
+[Picture: First page of a sample report on service and calibration, made by EquipSeva Desk]
+
+Sample data
+
+## Sources
+
+- [NHSRC, Guidelines on Equipment Maintenance, Calibration and Testing (PDF)](https://nhsrcindia.org/sites/default/files/2026-07/Guidelines%20on%20Equipment%20Maintenance%2C%20Calibration%20and%20Testing%20(1).pdf): visits a year on the printed pages 17 to 19, laboratories on 35, certificate and interval on 36 and 37, list of machines on 39 to 50. Written for public hospitals
+- [NABH, Entry-Level guidebook, 2nd edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/11/18095913/Guidebook-to-NABH-Certification-Standards-for-Entry-Level-Hospital-2nd-Edition-1.pdf#page=137): AAC.5.e on the printed page 37, FMS.2.b on 126 and 127
+- [NABH, hospital standards, 6th edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/07/13111206/NABH-Hospital-Accreditation-Standard-6th-Edition-January-2025.pdf#page=155): FMS.5.d on the printed page 144
+- [NABH, SHCO standards, 3rd edition (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/07/13110738/SHCO-Standards-3rd-Edition.pdf#page=124): FMS.3.d on the printed page 117
+- [NABH, Entry-Level checklist for facility management, May 2026 (PDF)](https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/08/11181110/Facility-Management-System-Checklist.pdf)
+
+EquipSeva is independent and not part of NABH. NABH alone decides on certification and accreditation.
+
+## More guides
+
+### Medical equipment PM schedule
+
+How often to service each machine, and a blank yearly plan in Excel and PDF.
+
+### Equipment history card
+
+What to write, a filled sample, and a blank format in Excel and PDF.
+
+### Breakdown register and downtime
+
+The columns, how to count the hours, and a blank format in Excel and PDF.
+
+### What NABH asks about medical equipment
+
+Entry-Level and full accreditation in plain words, element by element.
+
+## Put the next calibration in your calendar.
+
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
