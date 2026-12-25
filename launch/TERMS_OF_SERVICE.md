@@ -11,7 +11,7 @@ redirect_from:
 # Terms of Service: EquipSeva
 
 **Effective:** 2026-12-14
-**Last updated:** 2026-12-14
+**Last updated:** 2026-12-25
 
 These Terms have two parts:
 
@@ -57,7 +57,7 @@ An annual maintenance contract (AMC) usually covers scheduled preventive mainten
 
 ### 7. Payment
 
-Payment terms are written on the quotation or the invoice for each job: when payment is due, for example on completion or as an advance for a part that has to be ordered, and how to pay, for example by bank transfer or UPI. AMC and CMC payments follow the contract. Our charges carry GST, and we issue a GST tax invoice.
+Payment terms are written on the quotation or the invoice for each job: when payment is due, for example on completion or as an advance for a part that has to be ordered, and how to pay, for example by bank transfer or UPI. AMC and CMC payments follow the contract. You get a bill for every payment. When GST applies, the quotation shows it.
 
 ### 8. Cancellations and refunds
 
