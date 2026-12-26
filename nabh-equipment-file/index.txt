@@ -1,6 +1,6 @@
 NABH Equipment File from Your Records | EquipSeva Desk
 Address: https://equipseva.com/nabh-equipment-file/
-Updated: 2026-12-24
+Updated: 2026-12-26
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # The equipment file for your NABH assessment, from your own records.
@@ -20,7 +20,7 @@ In NABH’s books, medical equipment is in the chapter on facility management an
 | --- | --- | --- |
 | Equipment register | Every machine with its details, status, cover and dates | PDF, Excel, Word |
 | PM and calibration status | What was done, what is due and what is overdue, by department | PDF, Excel |
-| Equipment history cards | One card for each machine: visits, calibrations, breakdowns, contract and changes | PDF, Excel, Word |
+| Equipment history cards | One card for each machine: visits, calibrations, breakdowns, contract and licences | PDF, Excel, Word |
 | Breakdown and downtime | Every breakdown in a period, with the hours down | PDF, Excel |
 | Contracts and cover | Warranty, AMC and CMC, machines without cover, and cover that ends soon | PDF, Excel |
 | Quality indicators | Service on time, calibration on time, downtime of critical machines and repeat breakdowns | PDF, Excel, Word |
