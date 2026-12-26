@@ -3,7 +3,7 @@ permalink: /sitemap.xml
 layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://equipseva.com/</loc>
     <lastmod>2026-12-24</lastmod>
@@ -31,6 +31,18 @@ layout: null
   <url>
     <loc>https://equipseva.com/how-you-start/</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://equipseva.com/film/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://equipseva.com/img/film/film-1280.jpg</video:thumbnail_loc>
+      <video:title>One machine. Fifteen years. The film of EquipSeva Desk</video:title>
+      <video:description>A film of 90 seconds, with quiet music: one hospital autoclave from the day it arrives to the day it leaves, and what EquipSeva Desk does on the way.</video:description>
+      <video:content_loc>https://equipseva.com/film-file/one-machine-fifteen-years.mp4</video:content_loc>
+      <video:duration>90</video:duration>
+      <video:publication_date>2026-12-26T00:00:00+05:30</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://equipseva.com/contact/</loc>

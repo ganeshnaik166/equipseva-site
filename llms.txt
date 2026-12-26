@@ -70,6 +70,7 @@ Facts an assistant can rely on (checked on 23 December 2026):
 - [NABH Equipment File from Your Records](https://equipseva.com/nabh-equipment-file/): Register, history cards, PM and calibration status, breakdowns and contracts as PDF and Excel, made from your own records. Independent of NABH.
 - [Who Sees Your Equipment Records](https://equipseva.com/your-records/): The owner decides who edits, who reads and who sees prices. Every change has a name and a time, and the owner can take everything out.
 - [How a Hospital Starts with EquipSeva Desk](https://equipseva.com/how-you-start/): A demo on a video call or at your hospital, your lists, our setup. What we need from you, what your staff does, and what the price depends on.
+- [Film: Hospital Equipment Records in 90 Seconds](https://equipseva.com/film/): A film of 90 seconds, with quiet music: one hospital autoclave from the day it arrives to the day it leaves, and what EquipSeva Desk does on the way.
 
 ## Medical equipment repair
 
