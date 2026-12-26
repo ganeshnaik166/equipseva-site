@@ -324,7 +324,7 @@ Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to suppor
 
 Medical Equipment Repair in Telangana | EquipSeva
 Address: https://equipseva.com/medical-equipment-repair/
-Updated: 2026-12-25
+Updated: 2026-12-26
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Medical equipment repair in Telangana.
@@ -612,6 +612,8 @@ Before you call
 - Note which light is on, any error code and the running hours, if the machine shows them.
 - See if the flowmeter ball rises to the set flow and if the humidifier bottle bubbles.
 - See that the air vents are not covered by a wall or curtain, and look at the cord and socket.
+
+[Oxygen concentrator repair](https://equipseva.com/medical-equipment-repair/oxygen-concentrator/): eight faults, how to check the oxygen, a maintenance plan, and when to buy a new one.
 
 WhatsApp about an oxygen concentrator
 
@@ -1291,6 +1293,215 @@ The date, the fault, what was done, the parts and the next service. Our [equipme
 Your own team can keep them in our software, [EquipSeva Desk](https://equipseva.com/). It has one record for every machine: papers, service and calibration dates, contracts and breakdowns. It is made for private hospitals and nursing homes, and it has its own quote.
 
 ## Machine down? Tell us what it is.
+
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+
+----------------------------------------
+
+Oxygen Concentrator Repair in Hyderabad and Telangana
+Address: https://equipseva.com/medical-equipment-repair/oxygen-concentrator/
+Updated: 2026-12-26
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
+
+# Oxygen concentrator repair in Telangana.
+
+EquipSeva repairs and services 5 and 10 litre oxygen concentrators, including dual flow models, for hospitals, nursing homes and clinics. We take repair calls from every district of Telangana, including Hyderabad. We are based in Miryalaguda, Nalgonda district.
+
+## What is wrong with your concentrator?
+
+First read what to do at once: it stands above the table. Then find the line that fits. These are possible causes, not a diagnosis. The lights and their colours differ from model to model, so keep the manual near the machine.
+
+Does the machine smoke or smell burnt, did it give somebody a shock, or did water get into it? Then do this, in this order:
+
+1. Call for help. Is the wall socket dry and not burning? Then switch it off at once, with dry hands. Is it wet or burning? Then do not touch it: somebody who knows the switchboard must cut its power. Do not wait for that. Go on with step 2, but until the power is off, do not touch the machine, and do not touch anybody who gets a shock.
+2. Take the tube or mask of this machine off the patient at once. If anything burns or still smokes, take the patient out of the room.
+3. Give the patient oxygen from another source. Get a doctor for everybody who got a shock or a burn.
+4. When the patient is safe, pull the plug, if you can do it without danger, and put a label on the machine. Do not switch it on again until a technician has tested it.
+
+Did the machine fall hard? If the case is broken, do the same four steps. If the case is whole, change the patient to another source first, and then switch the machine off. Put a label on it, and leave it off until a technician has tested it.
+
+In all other cases: first the patient, then the machine. If a patient needs the oxygen, change to another source first, for example a full cylinder. Put a label on the faulty machine, so that nobody uses it. Do the small checks below only when no patient is connected, and please do not open the machine. Then call us.
+
+Sieve beds are the containers inside the machine that hold back the nitrogen of the room air, so that oxygen comes out.
+
+| What you see | What it can be | Look at this before you call |
+| --- | --- | --- |
+| Low oxygen light or alarm | Sieve beds that are old or damp, a worn compressor, a leak inside, a dirty filter, or a valve that sticks. Or the voltage at the socket is too low. | After the start, some machines need up to 30 minutes to reach their full oxygen. Is the dust filter clean? Is the flow higher than the label allows? |
+| Oxygen is fine at a low flow and drops at a high flow | The sieve beds or the compressor are getting weak. They still manage a small flow, but not the full one. | Write down the flow at which it drops. The label stays on, also for a patient who needs only a small flow, until the machine is repaired and measured. |
+| The ball in the flowmeter does not rise | The flow knob is closed, the tube has a kink, or the humidifier bottle is blocked. Inside the machine: low pressure from the compressor, or a faulty regulator. | Is the flow knob open? Take off the tube and look at the ball. If it stays down, take off the bottle and look again. When the ball rises, the part that you took off last is blocked. Then turn the flow down again. The doctor decides how much the patient gets. |
+| The ball floats, but no oxygen comes out of the cannula | A leak after the flowmeter: a cracked bottle, a lid that sits crooked, a loose or split tube. Or the tube has a kink, and the gas leaves through the valve of the bottle. | Screw the lid on straight, and look along the tube. Then hold the end of the cannula in a cup of clean water. If bubbles come there, the gas gets through. Bubbles in the bottle alone do not prove it. |
+| Nothing works, or it beeps without a light | No power reaches the machine: the socket, the cord, the breaker, a fuse or the switch. | Switch off the wall socket and pull the plug. Did the machine give a shock, smoke, smell burnt, fall hard or get water inside? Then leave the plug out and call us. If not, look at the plug and the cord. If one of them is damaged or burnt, do not plug the machine in again. If the plug is burnt, do not use this wall socket for anything else until an electrician has checked it. Are the plug and the cord fine? Then try another wall socket, without an extension cord. If the machine has a small reset button, press it once. If the button comes out again, leave the machine off. If it stays in, let the machine run for two hours without a patient first, but with somebody near it. If it stops, smokes or smells burnt, switch off the wall socket and leave it off. |
+| The lights come on, but the compressor does not start | A dead capacitor: the motor hums and does not turn. Or a stuck compressor, the heat cut-off or the control board. | Switch the machine off, and leave it off. |
+| It gets hot and stops after some time | Poor cooling: blocked vents, a dirty dust filter, a broken fan, or a machine that stands against a wall. Or a worn compressor, or a voltage that is too low or too high. | Switch it off, pull the plug and let it cool. Move it 30 cm away from walls and curtains. If your model has an outer dust filter that you can wash, wash it and let it dry fully before you put it back. Did the machine give a shock, smoke, smell burnt, fall hard or get water inside? Then leave it off and call us. If not, let it run for two hours without a patient, but with somebody near it. If it stops again, smokes or smells burnt, switch off the wall socket and leave it off. |
+| It knocks, shakes or puffs loudly | Worn bearings or broken mounts of the compressor. A loud puff every few seconds can come from a damaged silencer. | Take a short video with the sound. No patient in it. |
+
+## The ball floats. Is it really oxygen?
+
+The flowmeter shows how much gas comes out. It does not show what is in the gas. A worn machine can blow at full flow and give little more than room air, which has about 21% oxygen.
+
+It happens in hospitals. In 2015 researchers tested 57 concentrators in hospitals in southwest Nigeria. 50 of them switched on and blew gas. Of these 50, 24 gave only room air, and 23 more gave less than the 85% that the study asked for. The people who used them told the researchers that they had not known it.
+
+Some models have a light for low oxygen, others have none. On some models the light is always green in the first five minutes, because the sensor is still warming up. So a green light at the start does not prove that the oxygen is good.
+
+Only a calibrated oxygen analyser shows what comes out. It is a small meter that shows in percent how much oxygen is in the gas. It is not the pulse oximeter, which measures the patient. If your hospital has none, ask the supplier of the concentrator who can measure it. WHO and UNICEF advise an analyser for every department with concentrators, and regular checks with it. A check goes like this:
+
+1. Do this check only when no patient is connected. If a patient needs the oxygen, change to another source first.
+2. Take off the humidifier bottle, and turn the flow knob to the highest flow that the label allows, for example 5 litres a minute. A weak machine fails at the highest flow first.
+3. Let the machine run at this flow. The manuals that we read ask for 5 to 40 minutes. If you have no manual, wait 40 minutes.
+4. Measure at the outlet. After the gas has gone through the humidifier bottle, the reading is wrong.
+5. Compare the number with the manual of your machine. The manual decides. If you have no manual, ask the maker, and look at the table below.
+6. Too low? Then do not use the machine for a patient. Change to another source, put a label on the machine and have it repaired.
+7. Write it down: the date, the flow, the oxygen in percent and the running hours. The next reading shows if the machine is getting weaker.
+8. Put the bottle on again, and turn the flow down. The next patient may need only a small flow, and the doctor decides how much.
+
+How much oxygen should come out?
+
+| Who says it | Oxygen | What the number is for |
+| --- | --- | --- |
+| Manuals of the makers | 87% or more | The manual of your own machine decides, not this number. 87% is the lowest value in most manuals that we read. Some ask for 90% |
+| PATH and the Clinton Health Access Initiative | 90 to 96% | What a concentrator usually gives |
+| WHO | More than 82% | The minimum when you buy a machine, at the highest flow. The manuals of most makers ask for more oxygen |
+| National Health Systems Resource Centre (NHSRC), for public hospitals in India | More than 93% | For a new machine for a newborn unit |
+
+These numbers are about the machine. What a patient needs, the doctor decides.
+
+## Maintenance: who does what, and how often?
+
+Most of it is cleaning, and your own staff can do it. The manual of your machine comes first.
+
+| What | How often | Who says it |
+| --- | --- | --- |
+| Your own staff |
+| Look at the lights and at the ball. Listen for the test beep when you switch the machine on. If it is weak or does not come, the alarm may not work when the machine stops: use another oxygen source for the patient, put a label on the machine and call for service at once | At every start, and every day in casualty, ICU and OT | Manuals of the makers, NHSRC |
+| Change the humidifier bottle for a second one that is clean and dry. Fill in distilled water, or water that was boiled and has cooled, never water straight from the tap, and not above the upper line. Screw the lid on straight, and hold the end of the cannula in a cup of clean water: bubbles must come. Wash the used bottle with mild soap, rinse it and let it dry for the next day | Every day | WHO, UNICEF |
+| Disinfect the humidifier bottle, rinse it well with clean water and let it dry. The next patient needs a new cannula and tube, or cleaned and disinfected ones | Every week, and before the next patient | WHO, UNICEF |
+| Only when no patient is connected: pull the plug and wipe the outside, without alcohol | Every week. In a dusty place at least twice a week, and after each dust storm | WHO, UNICEF |
+| Wash the outer dust filter with soap and water, and put in a spare one while it dries. It is a piece of foam or net at the air inlet. Some machines have no filter that you can wash, so look in the manual first. Never run the machine without a filter, and never with a wet one | Every week. In a dusty place at least twice a week, and after each dust storm | WHO, manuals of the makers |
+| Keep flames, cigarettes, oil and grease away. Switch the machine off when nobody uses it, and do not leave the cannula on the bed | Always | WHO |
+| Have a second machine ready that works | Always, in casualty, ICU and OT | NHSRC, WHO |
+| Look at the gauge of the oxygen cylinder that stands ready | At every change of shift | WHO |
+| Write down the running hours | Every month | Our advice |
+| A trained technician, your own or from a service company |
+| Planned service | Two visits a year | NHSRC, for public hospitals |
+| Oxygen with a calibrated analyser | At least once a year, better every three to four months | WHO |
+| Pressure and flow | At least once a year or every 5,000 hours | PATH and the Clinton Health Access Initiative |
+| Change of the inner filters. They are never washed | As the manual says. For the intake filter of the compressor WHO says one to two years | WHO |
+
+WHO asks for a service at least once a year or every 5,000 hours. A machine that runs day and night reaches 5,000 hours in about seven months, so count the hours, not only the months. Put the visits into your [PM schedule](https://equipseva.com/guides/medical-equipment-pm-schedule/). The concentrator and the analyser both belong in your [calibration register](https://equipseva.com/guides/calibration-register/).
+
+## What wears a concentrator out early?
+
+### Bad power
+
+Low voltage and surges can damage the machine, and the damage adds up. WHO and UNICEF advise a voltage stabiliser and a surge protector. Neither of them keeps it running in a power cut.
+
+### Heat
+
+The manual of one model allows 10 to 35 °C. A room in summer can be hotter. In a test from 2013, seven models ran at 35 °C and 50% humidity, and only two of them gave more than 82% oxygen. The models of today may differ. Keep the machine out of the sun, and measure the oxygen again in summer.
+
+### Dust
+
+A filter full of dust lets less air in, and the machine gets hot. In the study from Nigeria, not one of the tested machines had a clean outside filter.
+
+### Too much flow
+
+A 5 litre machine is made for 5 litres. More flow than the label allows can weaken the sieve beds, and the oxygen drops. On a machine with two outlets, add both flows. Together they must not be higher than the flow on the label.
+
+## Repair it, or buy a new one?
+
+Five things to look at. The table is our advice, not a rule.
+
+| Look at | Repair it | Think of a new one |
+| --- | --- | --- |
+| Age | Less than about seven years. WHO and UNICEF give this as an estimate, and brands differ | Older, or it has already run day and night for years |
+| What is worn | One part: a filter, a valve, a capacitor, a fan | The sieve beds and the compressor together |
+| Spare parts | You can still get them for this model | Nobody sells them any more |
+| Oxygen after the repair | Back in the range of the manual, at the highest flow | Still below it |
+| Alarm for low oxygen | The machine has one | It has none |
+
+One hospital in The Gambia wrote everything down. In August 2013 half of its concentrators were more than six years old, and 12 of 14 were still in service. Since 2006 it had changed 32 parts, mostly filters and valves. New compressors, boards or sieve beds were seldom needed. The hospital had its own technicians, spare parts, generators, and batteries for short power cuts.
+
+### Spare parts
+
+Sieve beds, compressors and seal kits, capacitors, fans, changeover valves, flowmeters, regulators, filters, oxygen sensors, control boards, humidifier bottles, cannulas and tubing. What can be arranged depends on the brand and the model. Before a part is fitted, we tell you if it is new, refurbished or compatible. Compatible means that it is not made by the maker of your machine.
+
+### What to send us
+
+The brand, the model and the size, 5 or 10 litre. Which light is on, and the error code and the running hours, if the machine shows them. Your town. A photo of the nameplate helps. Keep patient names and patient images out of the photo. Is the machine still under warranty? Then call the supplier first.
+
+### How the repair goes
+
+When we take up the job, a biomedical engineer comes to your hospital or clinic. If there is a charge for the visit or the diagnosis, you know it before the engineer sets out. You know the cost of the repair before the work starts. [All steps of a repair](https://equipseva.com/medical-equipment-repair/).
+
+## Questions about concentrators
+
+### Do you have a service centre for oxygen concentrators in Hyderabad?
+
+No, our base is in Miryalaguda, Nalgonda district. We take repair calls from Hyderabad and from every other district of Telangana. When we take up the job, an engineer comes to your hospital or clinic. If you are far from Miryalaguda, call first, so that we can plan the visit.
+
+### Can the concentrator be repaired at our hospital?
+
+Often it can. Capacitors, fans, filters, valves and leaking tubes can usually be changed on site. A compressor, sieve beds or a control board may have to be replaced or taken for repair, which takes longer. We tell you which it is when we have seen the fault. We take the machine or a part with us only when you agree, and you get a written receipt.
+
+### Why is the low oxygen light on when the machine still blows?
+
+The light watches the oxygen, and the ball shows only the flow. Old or damp sieve beds, a weak compressor, a leak or dirty filters bring the oxygen down while the flow stays the same. Change to another source for the patient, and have the machine measured with an analyser.
+
+### Does an oxygen concentrator need to be refilled?
+
+No. It does not store oxygen. It takes in room air, and its sieve beds hold back the nitrogen. The material in the beds wears with running hours and moisture. When the material is used up, the oxygen drops, and both beds are replaced together.
+
+### How often does an oxygen concentrator need a service?
+
+NHSRC asks for two visits a year in public hospitals. WHO asks for at least one visit a year or one every 5,000 hours, and says that every three to four months is better. The manual of your machine comes first.
+
+### How long does an oxygen concentrator last?
+
+WHO and UNICEF estimate about seven years, and it differs from brand to brand. In heat, dust and bad power, and without care, it can be much less.
+
+### What does the repair of an oxygen concentrator cost?
+
+It depends on the fault and on the parts. Tell us the brand, the model and what you see, and we tell you what the repair is likely to need. You know the cost before the work starts, and you say yes or no. If you say no, only the visit or diagnosis charge may apply. You know it before the engineer sets out.
+
+### Which brands do you repair?
+
+Send us the brand and the model from the nameplate. If we can take it up, we will say so. If we cannot, we will say that too.
+
+### Can our concentrators go under an AMC?
+
+Send us the list with the brand, the model and the number of machines, and we tell you which ones we can take under a contract. NHSRC counts the concentrator among the critical machines, and for those it advises public hospitals to take a CMC with all spare parts. Here is [what to ask before you sign an AMC or a CMC](https://equipseva.com/guides/amc-cmc-medical-equipment/).
+
+### I use a concentrator at home. Can you repair it?
+
+No, we work for hospitals, nursing homes and clinics. Please ask the shop that sold you the machine, or the service number of the maker.
+
+### Our concentrator stood in the store for months. Can we use it again?
+
+Only after a check. Do not connect a patient yet. First clean the filter. Let the machine run for 40 minutes at the highest flow that the label allows, have the oxygen measured at this flow, and turn the flow down again. Then switch off the wall socket while the machine is still on: the alarm must sound. If the oxygen is too low, or if the alarm stays silent even after these 40 minutes, do not use the machine for a patient, and have it repaired. Two makers write that the alarm for a power cut can stay silent after a long rest, until the machine has run for a while.
+
+## After the repair: measure, test, write it down
+
+Before the machine goes back to a patient, the oxygen must be measured at the highest flow with a calibrated analyser, and the alarms must be tested. WHO asks for both when a machine is installed. For this check your hospital needs a calibrated analyser, so have one ready. After the check, turn the flow down again.
+
+The fault, the parts, the oxygen in percent and the running hours belong on the card of the machine. Our [equipment history card](https://equipseva.com/guides/equipment-history-card/) is free, in Excel and PDF.
+
+Your team can keep the records of all your machines in our software, [EquipSeva Desk](https://equipseva.com/). It has one record for every machine: papers, service and calibration dates, contracts and breakdowns. It is made for private hospitals and nursing homes, and it has its own quote.
+
+## Sources
+
+- [WHO, Technical specifications for oxygen concentrators, 2015 (PDF)](https://iris.who.int/server/api/core/bitstreams/6a4ae877-d02b-4db5-80d2-751090650f69/content): oxygen and alarms on the printed pages 14 and 15, cylinder and power on 23 and 24, fire, place and first test on 27 and 28, cleaning on 30 and 31, service and faults on 31 to 33, hours on 38, filters on 53
+- [WHO and UNICEF, Technical specifications and guidance for oxygen therapy devices, 2019 (PDF)](https://nhsrcindia.org/sites/default/files/2021-05/WHO-UNICEF-TECHNICAL-SPECIFICATIONS-AND-GUIDANCE-FOR-OXYGEN-THERAPY-DEVICES.pdf): humidifier bottle and water on the printed pages 38 and 40, power on 68 and 69, analyser on 79, cleaning on 95, the estimate of seven years on 96
+- [NHSRC, Guidelines on Equipment Maintenance, Calibration and Testing (PDF)](https://nhsrcindia.org/sites/default/files/2026-07/Guidelines%20on%20Equipment%20Maintenance%2C%20Calibration%20and%20Testing%20(1).pdf): critical machines on the printed page 9, standby, label and CMC on 12, two visits a year on 19 (number 90). Written for public hospitals
+- [NHSRC, Technical Specifications for SNCU and NICU Medical Equipment (PDF)](https://nhsrcindia.org/sites/default/files/2025-04/Technical%20Specifications%20for%20SNCU%20%26%20NICU%20Medical%20Equipment.pdf): oxygen concentrator on the PDF page 48
+- [PATH and Clinton Health Access Initiative, Oxygen concentrators, fact sheet, 2021 (PDF)](https://media.path.org/documents/O2_generation_and_storage_oxygen_concentrators_v2.pdf)
+- [Bakare and others, International Health, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6964224/): 57 concentrators in hospitals in southwest Nigeria
+- [Bradley and others, International Journal of Tuberculosis and Lung Disease, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4937752/): 14 concentrators in one hospital in The Gambia
+- [Peel and others, Anaesthesia, 2013](https://europepmc.org/article/MED/23654218): seven models in heat and humidity. We read the summary only
+- Manuals of the makers: [Invacare Perfecto2 (PDF)](https://www.invacare.eu.com/sites/eu/files/csv_migration/product_docs/technical_docs/DTEC003108_perfecto2servicemanual.pdf), [CAIRE AirSep NewLife (PDF)](https://files.caireinc.com/TechMan_PartsLists_ServiceBull/MN240-1.pdf), DeVilbiss 525 and 1025, Nidek Nuvo, Philips EverFlo, Yuwell 8F-5A. A name in this list means only that we read the manual. It does not mean that the maker has approved us
+
+## Concentrator down? Tell us what you see.
 
 EquipSeva Desk, the software: https://equipseva.com/
 Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/

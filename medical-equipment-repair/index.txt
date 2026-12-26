@@ -1,6 +1,6 @@
 Medical Equipment Repair in Telangana | EquipSeva
 Address: https://equipseva.com/medical-equipment-repair/
-Updated: 2026-12-25
+Updated: 2026-12-26
 About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
 
 # Medical equipment repair in Telangana.
@@ -288,6 +288,8 @@ Before you call
 - Note which light is on, any error code and the running hours, if the machine shows them.
 - See if the flowmeter ball rises to the set flow and if the humidifier bottle bubbles.
 - See that the air vents are not covered by a wall or curtain, and look at the cord and socket.
+
+[Oxygen concentrator repair](https://equipseva.com/medical-equipment-repair/oxygen-concentrator/): eight faults, how to check the oxygen, a maintenance plan, and when to buy a new one.
 
 WhatsApp about an oxygen concentrator
 
