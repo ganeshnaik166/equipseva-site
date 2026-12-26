@@ -1236,6 +1236,8 @@ Before you call
 - Look at lead wires, electrodes and the head cable for cuts, cracks or loose plugs.
 - Note whether the fault is on one channel or all, and any error on the display.
 
+[Physiotherapy machine repair](https://equipseva.com/medical-equipment-repair/physiotherapy-equipment/): the faults machine by machine, how to check the output, a maintenance plan, and when to buy a new one.
+
 WhatsApp about physiotherapy equipment
 
 ## Your machine is not in the list?
@@ -1502,6 +1504,255 @@ Your team can keep the records of all your machines in our software, [EquipSeva 
 - Manuals of the makers: [Invacare Perfecto2 (PDF)](https://www.invacare.eu.com/sites/eu/files/csv_migration/product_docs/technical_docs/DTEC003108_perfecto2servicemanual.pdf), [CAIRE AirSep NewLife (PDF)](https://files.caireinc.com/TechMan_PartsLists_ServiceBull/MN240-1.pdf), DeVilbiss 525 and 1025, Nidek Nuvo, Philips EverFlo, Yuwell 8F-5A. A name in this list means only that we read the manual. It does not mean that the maker has approved us
 
 ## Concentrator down? Tell us what you see.
+
+EquipSeva Desk, the software: https://equipseva.com/
+Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
+Contact EquipSeva for both: call or WhatsApp +91 77319 28581, or write to support@equipseva.com.
+
+----------------------------------------
+
+Physiotherapy Machine Repair in Hyderabad and Telangana
+Address: https://equipseva.com/medical-equipment-repair/physiotherapy-equipment/
+Updated: 2026-12-26
+About: EquipSeva makes EquipSeva Desk, equipment management software for private hospitals and nursing homes in India, and repairs medical equipment for hospitals and clinics in Telangana.
+
+# Physiotherapy machine repair in Telangana.
+
+EquipSeva repairs IFT, TENS and muscle stimulators, ultrasound therapy units, shortwave diathermy units, traction units, wax baths and CPM machines for physiotherapy clinics, hospitals and rehabilitation centres. We take repair calls from every district of Telangana, including Hyderabad. We are based in Miryalaguda, Nalgonda district.
+
+## What is wrong with your machine?
+
+First read what to do at once: it stands above the table. Then find your machine and the line that fits. These are possible causes, not a diagnosis. Keep the manual near: many machines show a number for a fault, and the manual says what it means.
+
+Does somebody get a shock from a machine, or does it not stop? Does it smoke or smell burnt, did the machine fall, or did water get into it? Then do this, in this order:
+
+1. Call for help. Is the wall socket dry and not burning? Then switch it off at once, with dry hands. Is it wet or burning? Then do not touch it: somebody who knows the switchboard must cut its power. Do not touch the patient or the machine before the power is off. Must you wait for the switchboard, but there is fire or smoke, and nobody gets a shock? Then do not wait: go on with step 3, but do not touch the machine until its power is off.
+2. Does the machine still go on? First make sure that the power of its socket is really off. If the machine goes on without it, it runs on a battery: switch it off at its own switch before you touch the patient. But do not touch a machine that burns.
+3. Free the patient. With traction, the rope must be loose before you open the belts: help the patient to move slowly towards the machine. If anything burns or still smokes, take the patient out of the room. Get a doctor for everybody who got a shock or a burn.
+4. When the patient is safe, pull the plug, if you can do it without danger, and put a label on the machine. Do not switch it on again until a technician has tested it.
+
+In all other cases: first the patient. With a CPM machine, press the stop key once if it still moves, but do not press any key if it stands still. Then go to its line in the table and go on there. With all other machines, set the intensity to zero and stop the treatment. Take the electrodes or the ultrasound head off the patient. Does the display show a number or a message? Write it down, and only then switch the machine off. With traction, the rope must be loose before you open the belts. If it stays tight, for example after a power cut, help the patient to move slowly towards the machine until it is loose.
+
+Then the machine. Check cords, plugs and leads only when no patient is connected. Before you check a power cord, its plug or a shortwave cable, switch off the wall socket and pull the plug. Never change a lead while the current is on. Please do not open any machine: you can get an electric shock.
+
+When does it need a label? When it gave somebody a shock or a burn, when it smoked or smelled burnt, when it did not stop, when the table says not to use it, or when the fault is still there after the check. Then put a label on it, so that nobody uses it, and call us. Did the display show a number or a message? Then look it up in the manual first: some numbers mean that a technician must test the machine, even if it works again. If a technician must test it, or if you do not find the number or the message, do not use the machine: put a label on it and call us. In all other cases, if the fault is gone, you can use the machine again. Begin with the intensity at zero.
+
+Go to your machine: IFT, TENS and muscle stimulators, ultrasound therapy, shortwave diathermy, traction, wax bath, CPM machine, faults of every machine.
+
+| What you see | What it can be | Look at this before you call |
+| --- | --- | --- |
+| IFT, TENS and muscle stimulators |
+| The display works, but no current is felt | Most often a broken lead wire, worn carbon electrodes or dry pads. Or the output board inside the machine, if new leads make no difference. | Do not turn the intensity up to find the current. Turn it to zero and take the pads off. Look at the lead, its plugs and the pads. Wet the sponge pads, but they must not drip. Take new self-adhesive pads if the old ones no longer stick. Then use a lead and pads that work, and begin the treatment again from zero. Still no current? Then the fault is in the machine. |
+| Only one channel gives current | A damaged lead or socket of the other channel, a worn intensity knob, or a faulty output board. | With no patient connected, put the lead of channel 1 into channel 2, and the lead of channel 2 into channel 1. Then begin again from zero. If the fault moves to the other channel, the lead or its pads are the cause. If it does not move, the fault is in the machine. |
+| The current jumps | A loose contact in a lead or a socket, a worn intensity knob, or a faulty output board. Or a shortwave unit that runs near it. | Do not try the machine on anybody again. Is a shortwave unit running in the next room? Then tell us that too. |
+| The machine lowers the intensity by itself | Poor contact at the electrodes. Some machines lower the current then. | Turn the intensity to zero before you touch the pads. Are the pads clean and flat on the skin? Are the sponge pads wet? Change pads that are worn. Then begin again from zero. |
+| The vacuum cups fall off | Cracked cups, old and cracked hoses, or a hose joint that leaks. Or a weak vacuum pump. | Turn the intensity to zero before you touch a cup or put it back on the skin. Look at the cups, the hoses and the joints for cracks. |
+| Ultrasound therapy |
+| The head gives little or nothing | A crystal that is cracked or loose after a fall, or a broken head cable. Or the output board in the machine. | Look at the face of the head and at the cable. Do not use a head that has a crack or a damaged cable, because gel and water can get in. Did the head fall? Then do not use it until a technician has checked it and measured its output, even if you see no crack. The test with water on this page is not enough. |
+| The light at the head blinks, or the time stands still | On some machines this means that the head has lost its contact with the skin. | Take more gel, and put the whole face of the head on the skin. If the light still blinks, or the time still does not run, stop the treatment and leave the machine off. |
+| Shortwave diathermy |
+| Little or no heat | On older units with a valve, often a valve that has grown weak. Or a broken cable, a cracked electrode or a tuning fault. | Switch the unit off and pull the plug. Look at the electrodes, the cables and the plugs for cracks and burns. Do not use a damaged one. Never start a treatment as a test while the electrodes lie on a table or hang in the air. |
+| It stops and shows a code | The unit has found a fault in itself, the mains power was gone for a moment, or the patient has pulled the safety cord. | Take the electrodes off the patient, and look at the skin under them. Write the code down. Ask the patient if he or she pulled the cord, and why. Is the skin burnt? Then first get a doctor for the patient. After a burn, or if the heat was too strong and you do not know why, switch the unit off, leave it off and call us. In all other cases, switch the unit off and on once, with no patient connected. If the code comes back, leave the unit off and call us. |
+| Traction |
+| It does not pull, hold or let go | A worn motor or gearbox, a torn or jammed rope, or a limit switch that sticks. | Is the rope still tight? Free the patient first, as we say above the table. After a power cut the rope can stay tight without a fault. But did it stay tight with the power on, after you stopped the treatment and waited? Then do not use the unit again until a technician has tested it, even if it works now. Is the patient’s stop switch plugged in? Some units do nothing without it. Look at the rope and the knot. If threads are broken or stick out, do not use the unit. Do not tie a new knot yourself. |
+| The pull does not fit the number on the display | A faulty load sensor. | Do not use the unit for a patient until it is repaired and the force is measured. Ask the supplier of the machine who can measure it. |
+| Wax bath |
+| The wax stays hard | The wax is old, or it is a kind that melts only at a higher temperature. Or the heater, the thermostat or the heat cut-out has failed. | Is there power at the socket? Cold, hard wax needs hours to melt, at the first start and after every long stop. Do not use the bath in this time, even if the wax is already liquid: it can get too hot and burn the skin. The manual of one model says: wait at least five hours after the first start. Then measure the temperature before a patient uses it. Stay near the bath while it heats. If the wax is still hard after these hours, switch off the wall socket, pull the plug and call us. |
+| The wax gets too hot | Often the contacts of the thermostat are stuck, so it heats all the time. | Nobody may use the wax now. Did you start the bath only a short time ago? Then the wax can be too hot for some hours. Stay near the bath, wait as long as the manual says, and measure again. In all other cases, or if it gets hotter and hotter, switch off the wall socket and pull the plug at once. Leave the bath off until it is repaired. Hot wax burns, so do not move the bath before the wax is cold and hard. |
+| CPM machine |
+| It stops halfway, or shows a wrong angle | A worn motor or drive screw, a damaged cable of the hand control, or a faulty angle sensor. | If it still moves, press the stop key once. If it stands still, do not press any key: on some machines the stop key also starts the movement, in the other direction. Write down the message on the display, and switch the machine off with its main switch. Only then take the leg or the arm out. Look at the cable of the hand control. If it is damaged, do not use the machine. If not, let the machine run without a patient first. If it stops again, leave it off and call us. If the angle is wrong, do not use the machine for a patient until it is repaired. On one model, SERV. MOTOR means that 2,000 running hours are over and the service is due. |
+| Every machine |
+| It does not switch on | No power reaches it: the socket, the cord, a fuse or the switch. | Switch off the wall socket and pull the plug. Did the machine give a shock, smoke, smell burnt, fall or get wet? Then leave the plug out and call us. If not, look at the plug and the cord. If one of them is damaged or burnt, do not plug the machine in again. If the plug is burnt, do not use this wall socket for anything else until an electrician has checked it. Are the plug and the cord fine? Then try another socket with an earth, without an extension cord and without a two pin adapter. Change a fuse only if the manual allows it. Pull the plug first, and take only the same type and value, never a stronger fuse and never a piece of wire. If the new fuse blows too, leave the plug out and call us. |
+| It fell, or water got into it | Broken parts inside, or damp electronics. You may see nothing from outside. | With dry hands, switch off the wall socket first, and then pull the plug. Is the machine still on, because it has a battery? Then switch it off at its own switch too. Do not switch the machine on again until a technician has tested it. |
+
+## The display shows a number. Is it true?
+
+Not always. The display shows what you have set. It does not prove what comes out of the head or the pads. Nobody can see or hear therapy ultrasound, so a wrong output can stay hidden for years.
+
+In 2015 two researchers from Navi Mumbai published a test of machines in three colleges and two hospitals. They allowed an error of 20%. This limit came from an American rule for ultrasound units, because they found no Indian one. Of 57 ultrasound units, 29 had a bigger error at one or more settings. Of 66 muscle stimulators, 38 had a bigger error.
+
+These are only five places, and the result differed a lot from make to make. The engineers who measured came from a company whose own brand was in the test. So the study does not speak for every clinic in India. But other countries found much the same. In a study from the USA, 32 of 83 ultrasound units had an error of more than 20% at one or more settings. Three of these 32 gave no ultrasound at all.
+
+### What you can check yourself
+
+1. The timer. During a normal treatment, compare it with a clock on the wall. With ultrasound, the time can stand still while the head has no contact with the skin. In the study from Navi Mumbai some of the mechanical timers were wrong by more than 10%, but none of the digital ones.
+2. The leads. Look at the plugs, the pins and the whole wire for cuts and cracks. If you do not trust a lead, use another one that works.
+3. The ultrasound head, once a week. The international guide for these machines (IEC TS 62462) wants the user to do a simple check every week. The test with water below is one.
+4. The wax. Measure the temperature of the melted wax before each patient. The manual of one model says: use the wax only between 52 and 57 °C. Look in your own manual too. A fever thermometer cannot measure this. Take a thermometer with a scale up to 100 °C.
+
+Is only a lead bad? Then use another lead that works. If one of the other checks fails, do not use the machine for a patient. Is the wax too hot or too cold? Then do what the lines for the wax bath in the table above say. In all other cases, set the intensity to zero, stop the treatment and free the patient first. Then switch the machine off, put a label on it and call us.
+
+### The test with water, step by step
+
+1. Read the manual of your machine first. Many heads switch themselves off when they have no contact.
+2. Look at the head. If it has a crack, or if it fell, do not do this test, and do not use the head.
+3. Keep the ultrasound off. Do not hold the head above the machine, because water can run in. Hold it by its grip, not by the metal, with its face up. Put gel on it.
+4. Stand a small dish on the gel, without air bubbles. Its bottom must be a plastic film thinner than 0.3 mm. An ordinary cup does not work.
+5. Pour in water until it is 5 to 20 mm deep. That is half a centimetre to two centimetres. Then tilt the head a little.
+6. Only now switch the ultrasound on, and turn it up slowly. If the water moves, ultrasound comes out of the head.
+7. The water does not move? Look at it from the side, and change the angle of the head a little. If it still does not move, switch the ultrasound off. Then look in the manual before you say that the head is broken: it may only have switched itself off.
+8. Switch the ultrasound off before you take the dish away.
+
+Never put drops of water on the bare head as a test. The guide advises against it.
+
+### What only a measurement shows
+
+The test with water shows that ultrasound comes out. It does not show how much. For that a technician needs an ultrasound power meter, or for IFT, TENS and stimulators an oscilloscope. An electrical safety test is something else: it shows if the machine can give somebody a shock. A machine can pass it and still give the wrong output.
+
+A date on a sticker is no proof. In Navi Mumbai the hospitals said that their machines were calibrated, but nobody showed a certificate with the values. In Brazil four ultrasound machines of one physiotherapy department were measured in a study from 2023. Their service was up to date. On three of them more than half of the readings had an error of more than 20%.
+
+Repair together with calibration can help. In Scotland, after both, 95% of the readings of 76 ultrasound machines were inside the 20%. Ask the supplier of your machine who can measure its output. Then ask for a report that says:
+
+- what was set, and what was measured, at the settings that you use most
+- each ultrasound head and each frequency on its own
+- the error in percent, and the limit that was used
+- the instrument, and the date of its own calibration
+
+How big may the error be? The Indian standard for ultrasound therapy units, IS 13450 (Part 2/Sec 5), allows the same 20% in its edition of 2009. There is a newer edition of 2018, which we have not read. So ask which limit was used. For the other machines, look in the manual.
+
+## Maintenance: who does what, and how often?
+
+Your own staff can do the first part in a few minutes. The manual of your machine comes first. Before you look at cords and cables, switch off the wall socket and pull the plug.
+
+| What | How often | Who says it |
+| --- | --- | --- |
+| Your own staff |
+| IFT, TENS and stimulators: look at the leads, the plugs and the pads. Moisten the sponge pads, and change pads that are worn. Self-adhesive electrodes are for one patient only | Before each use | Manuals of BTL and Chattanooga |
+| IFT, TENS, stimulators and ultrasound: begin each treatment with the intensity at zero, and turn it up slowly. If it jumps, stop at once and do not use the machine. At the end, see that the timer really stops the treatment. Do not let the ultrasound head run in the air for this | At each treatment | Manual of Chattanooga. How to do it is our advice |
+| Ultrasound: look at the head for cracks, and at its cable and plug. If you find damage, do not use it | Before each use | Manuals of BTL and Chattanooga |
+| Traction: look at the rope and the knot, and test the stop switch of the patient | Before each use | Manual of Chattanooga |
+| Shortwave: look at the cables, the plugs and the electrodes for damage | Regularly. Our own advice: once a day | Manuals of Enraf-Nonius and Mettler |
+| Shortwave: if the unit has a safety cord for the patient, put it into the patient’s hand before you start. It must always work, so that the patient can stop the treatment. If you have a doubt, let a technician test the unit before you use it | Before each treatment | Health Canada, manual of Mettler |
+| Wax bath: measure the temperature of the wax | Before each patient | Manual of Parabath |
+| First switch the machine off and pull the plug. IFT, TENS and stimulators: clean the rubber electrodes and the vacuum cups, and wash the sponge pads. Ultrasound: clean the gel off the head. Then disinfect all of them as the manual says | After each patient | Manual of BTL |
+| Ultrasound: a simple check if the head still gives something, for example with water | Every week | IEC |
+| Look at the whole power cord and its plug, and at the whole cable of the ultrasound head | Every month | Manual of Chattanooga |
+| Write each fault and each repair into the log book of the machine | Always | NHSRC |
+| A trained technician |
+| IFT, TENS and ultrasound therapy: service and calibration, with a test of the electrical safety | Two visits a year | NHSRC, for public hospitals |
+| Ultrasound: measure the output of each head with a power meter | Every year | IEC |
+| Ultrasound: calibrate each head | Every year | Manual of Chattanooga |
+| Shortwave: check the whole unit, the cables, the electrodes and the safety cord | Every year | Manual of Enraf-Nonius, Health Canada |
+| Shortwave: test the electrical safety | Every year | Manual of Mettler |
+| Traction: calibrate the force | Every year | Manual of Chattanooga |
+| CPM: grease the joints and the drive screw | After 2,000 running hours, on one model | Manual of Kinetec |
+
+Who may do the service work? BTL, Chattanooga, Enraf-Nonius and Kinetec want it done by their own service, or by a technician that they have authorised. So look in the manual of your own model first. The times differ too: BTL, for example, wants an inspection of one model 24 months after the installation, and then every 12 months. Put the dates into your plan for preventive maintenance ([PM schedule](https://equipseva.com/guides/medical-equipment-pm-schedule/)) and into your [calibration register](https://equipseva.com/guides/calibration-register/).
+
+What the rules say. The central standard for physiotherapy centres under the Clinical Establishments Act asks for machines in good working condition, with regular checks and maintenance. It does not say how often. Your centre is registered at an office: ask there which rules count for you.
+
+The names in the table. NHSRC is the National Health Systems Resource Centre, which writes guidelines for public hospitals in India. IEC is the international body that writes standards for electrical equipment. Health Canada is the health department of Canada. The other names are makers of physiotherapy machines.
+
+## What breaks physiotherapy machines early?
+
+### Knocks
+
+Inside the ultrasound head is a crystal, and a fall can crack it. BTL writes that any knock can change the values of a head. So after a fall, let a technician measure its output before you use it again. Put the head back into its holder after each patient.
+
+### Pulled leads
+
+Lead wires break inside, mostly at the plug and at the pin. Pull the plug, not the wire. Wind the wire loosely, never tightly around the machine.
+
+### Shortwave next door
+
+A shortwave unit can disturb an IFT or TENS machine near it. One maker asks for at least 2 metres between the shortwave unit and other machines, another for 5 metres. People need distance too. While the unit runs, staff should stay at least 1 metre from the electrodes and half a metre from the cables, says Health Canada. The maker Mettler advises more, for staff and for other people: at least 2 metres from the electrodes and the cables. The manual of your unit comes first.
+
+### Age
+
+In a test in Scotland, published in 1994, ultrasound machines that were more than 10 to 12 years old did very badly. So did heads with two frequencies, which were modern at that time. An old machine needs a measurement sooner, not later.
+
+## Repair it, or buy a new one?
+
+Five things to look at. The table is our advice, not a rule.
+
+| Look at | Repair it | Think of a new one |
+| --- | --- | --- |
+| What is worn | A lead, a pad, a hose, a rope, a thermostat | The ultrasound head and the output board together |
+| Spare parts | You can still get them for this model | Nobody sells them any more |
+| Output after the repair | Inside the limit of the manual | Still outside it |
+| Timer after the repair | It ends the treatment at the right time | It is mechanical, and wrong again |
+| Age | A few years old. The manual of one combination unit gives an expected life of five years for the unit and one year for its accessories | Much older, and the same fault comes back |
+
+### Spare parts
+
+IFT, TENS and stimulators: lead wires, carbon rubber electrodes, sponge pads, straps, vacuum cups and hoses. Ultrasound: heads and head cables. Traction: ropes, belts and hand switches. Shortwave: electrode pads, cables and valves. Wax bath: heaters and thermostats. CPM: hand controls and power adapters. What can be arranged depends on the brand and the model. Some makers allow only their own parts, for example the electrode cables of a shortwave unit. Before a part is fitted, we tell you if it is new, refurbished or compatible. Compatible means that it is not made by the maker of your machine.
+
+### What to send us
+
+Which machine is it, for example IFT, traction or wax bath? Which brand and model? Is the fault on one channel or on all? What does the display say? Did it fall, or did it get wet? In which town are you? A photo of the nameplate helps: the label on the machine with the brand, the model and the serial number. Keep patient names and patient images out of the photo. Is the machine still under warranty? Then call the supplier first.
+
+### How the repair goes
+
+When we take up the job, a biomedical engineer comes to your clinic or hospital. If there is a charge for the visit or the diagnosis, you know it before the engineer sets out. You know the cost of the repair before the work starts. [All steps of a repair](https://equipseva.com/medical-equipment-repair/).
+
+## Questions about physiotherapy machines
+
+### Do you have a service centre for physiotherapy machines in Hyderabad?
+
+No, our base is in Miryalaguda, Nalgonda district. We take repair calls from Hyderabad and from every other district of Telangana. When we take up the job, an engineer comes to your clinic or hospital. If you are far from Miryalaguda, call first, so that we can plan the visit.
+
+### Can physiotherapy machines be repaired at our clinic?
+
+Many faults can be repaired there. Some repairs take longer, because they need a new output board, motor or ultrasound head, or because a part must be taken for repair. When we have seen the fault, we tell you which kind of repair it is. We take the machine or a part with us only when you agree, and you get a written receipt.
+
+### Why does no current come from my IFT machine?
+
+Most often the fault is outside the machine. Lead wires break at the plug or at the pin, and carbon electrodes get weak with age. If new leads and electrodes make no difference, the likely cause is inside the machine: the output board or the intensity control.
+
+### How do I know if my ultrasound therapy machine works?
+
+You cannot see or hear the ultrasound, and your skin cannot measure it. A test with water shows if ultrasound comes out of the head. It needs a small dish with a bottom of very thin plastic film. An ordinary cup does not work. Only a measurement with an ultrasound power meter shows how much comes out.
+
+### My ultrasound head fell down. Can it be repaired?
+
+Do not use it for a patient now, even if you see no crack. A fall can crack the crystal or loosen it from the metal face. Then the head gives little or nothing. A broken cable can usually be repaired. A damaged crystal usually means a new head for that machine. We check the head and tell you what is possible. Before you use the head for a patient again, its output must be measured. Ask the supplier of your machine who can do that.
+
+### Can I get leads, electrodes or an ultrasound head for my machine?
+
+It depends on the brand and the model, because plugs and heads differ. Send us a photo of the nameplate and of the part on WhatsApp, and we tell you what can be arranged.
+
+### How often should physiotherapy machines be calibrated?
+
+The National Health Systems Resource Centre (NHSRC) writes guidelines for public hospitals in India. For IFT, TENS and ultrasound therapy it asks for two visits by a technician every year, for maintenance and calibration together. It does not say at which visit the machine must be calibrated. The IEC guide asks for a measured test of ultrasound units every year. The manual of your own model comes first. Ask the supplier of your machine who can calibrate it.
+
+### Our technician tests the electrical safety every year. Is that enough?
+
+No. That test shows if the machine can give somebody a shock. It does not show if the output is right. NHSRC names two instruments for an ultrasound therapy unit: an electrical safety analyser and an ultrasound power meter.
+
+### What does the repair of a physiotherapy machine cost?
+
+It depends on the machine, the fault and the parts. Tell us the brand, the model and what you see, and we tell you what the repair is likely to need. You know the cost before the work starts, and you say yes or no. If you say no, only the visit or diagnosis charge that we told you about before may apply.
+
+### Which brands do you repair?
+
+Send us the brand and the model from the nameplate. If we can take it up, we will say so. If we cannot, we will say that too.
+
+### Can all our physiotherapy machines go under one AMC?
+
+Send us the list of your machines with the brand and the model of each, and how many you have. We tell you which ones we can take under a contract. Here is [what to ask before you sign an AMC or a CMC](https://equipseva.com/guides/amc-cmc-medical-equipment/).
+
+## After the repair: test, measure, write it down
+
+First, a trained technician must test the electrical safety. Only after that, and before the machine goes back to a patient, check every channel, the timer and the stop switch, as the manual says. Let a repaired CPM machine run without a patient first, and measure its angle with a goniometer. It must fit the number on the display. A repaired ultrasound, IFT, TENS or stimulator unit needs a measurement of its output, and a repaired traction unit a measurement of its force. If your clinic has no technician with the instruments for this, ask the supplier of the machine who can do these tests. Write down the values, because the next check needs a number to compare with. The IEC guide asks for this record after the repair of an ultrasound unit, for one setting at least.
+
+The fault, the parts and the measured values belong on the card of the machine. Our [equipment history card](https://equipseva.com/guides/equipment-history-card/) is free, in Excel and PDF.
+
+Do you run a private hospital or a nursing home? [EquipSeva Desk](https://equipseva.com/), our software, is made for you. Your team can keep the records of all your machines in it. It has one record for every machine: papers, service and calibration dates, contracts and breakdowns. It has its own quote.
+
+## Sources
+
+- [Salian and Yardi, International Journal of Health Sciences and Research, 2015 (PDF)](https://mail.ijhsr.org/IJHSR_Vol.5_Issue.3_March2015/33.pdf): ultrasound units, stimulators, IFT units and timers in and around Navi Mumbai, on the printed pages 207 to 214
+- [Artho and others, Physical Therapy, 2002](https://pubmed.ncbi.nlm.nih.gov/11869154/): 83 ultrasound units in the USA. We read the summary only
+- [Pye and Milford, Ultrasound in Medicine and Biology, 1994](https://pubmed.ncbi.nlm.nih.gov/8085291/): 85 ultrasound machines in Scotland. We read the summary only. We took the result after the repair from the paper from Brazil below, which reports it
+- [Nascimento and others, Revista Brasileira de Física Médica, 2023](https://doi.org/10.29384/rbfm.2023.v17.19849001709): four ultrasound machines in Brazil
+- [IEC TS 62462, Ultrasonics, output test, guidance for the maintenance of ultrasound physiotherapy systems, 2017 (PDF)](https://cdn.standards.iteh.ai/samples/22516/bffe28642c0b468a984e203dcaa015d4/IEC-TS-62462-2017.pdf): the weekly check, the yearly test and the test with water. We read the free first pages only
+- [IS 13450 (Part 2/Sec 5): 2009, the Indian standard for ultrasound therapy units (PDF)](https://law.resource.org/pub/in/bis/S09/is.13450.2.5.2009.pdf): the limit of 20% on the printed page 9. There is a newer edition of 2018
+- [Health Canada, Safety Code 25, short wave diathermy](https://www.canada.ca/en/health-canada/services/publications/health-risks-safety/safety-code-25-short-wave-diathermy-guidelines-limiting-radiofrequency-exposure.html): a yearly examination, no power on electrodes that lie free, and the distance for staff. An older text from Canada
+- [NHSRC, Guidelines on Equipment Maintenance, Calibration and Testing (PDF)](https://nhsrcindia.org/sites/default/files/2026-07/Guidelines%20on%20Equipment%20Maintenance%2C%20Calibration%20and%20Testing%20(1).pdf): two visits a year on the printed pages 18 and 19 (numbers 66, 105 and 109), instruments on 42 and 43. Written for public hospitals
+- [Clinical Establishments Act, standards for a physiotherapy centre (PDF)](https://clinicalestablishments.mohfw.gov.in/sites/default/files/2022-06/597.pdf): machines on page 8
+- Manuals of the makers: [BTL-4000 (PDF)](https://info.orthocanada.com/hubfs/Technical%20Support%20Guide%20-%20User%20Manuals/Ultrasound%20IFC/BTL-4000%20User%20Manual.pdf), [Chattanooga Intelect Transport 2 (PDF)](https://cdn11.bigcommerce.com/s-1hoyfij409/content/files/CH2781-User-Manual.pdf), Chattanooga Triton (traction), Enraf-Nonius Curapuls 670 and Mettler Auto*Therm 390 (shortwave), Parabath (wax), Kinetec Spectra (CPM), Johari STIM3 (stimulator). A name in this list means only that we read the manual. It does not mean that the maker has approved us
+
+## Machine down? Tell us what you see.
 
 EquipSeva Desk, the software: https://equipseva.com/
 Medical equipment repair in Telangana: https://equipseva.com/medical-equipment-repair/
