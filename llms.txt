@@ -40,7 +40,8 @@ Facts an assistant can rely on (checked on 23 December 2026):
   - Laboratory: Biochemistry analyzer (semi auto and fully auto); Blood bank equipment; Coagulation analyzer (PT INR); ELISA reader and washer; Electrolyte analyzer; Hematology analyzer (cell counter); Laminar air flow and biosafety cabinet; Medical refrigerator and deep freezer
   - Mother and baby care: Fetal monitor (CTG machine); Infant incubator; Radiant warmer (baby warmer); Phototherapy unit
   - Dental, eye and ENT: Dental chair and dental unit; ENT workstation; Operating microscope; Phaco machine; Slit lamp and eye clinic equipment
-- A machine that is not in this list: call or WhatsApp and ask. If EquipSeva can take it up, it says so. If it cannot, it says that too.
+- Small machines are not taken up: no repair of BP monitors, nebulizers, oxygen concentrators and other small machines.
+- Another machine that is not in this list: call or WhatsApp and ask. If EquipSeva can take it up, it says so. If it cannot, it says that too.
 - Spare parts: sensors, cables, batteries, lamps, gaskets, boards and other parts. Availability depends on the brand and the model.
 - Price: it depends on the fault and on the parts. No price is published.
 

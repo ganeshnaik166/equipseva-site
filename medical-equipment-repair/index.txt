@@ -5,7 +5,7 @@ About: EquipSeva makes EquipSeva Desk, equipment management software for private
 
 # Medical equipment repair in Telangana.
 
-EquipSeva repairs and services hospital and clinic equipment, and takes repair calls from every district of Telangana. We are based in Miryalaguda, Nalgonda district.
+EquipSeva repairs and services hospital and clinic equipment, and takes repair calls from every district of Telangana. We are based in Miryalaguda, Nalgonda district. We do not take up small machines, such as BP monitors, nebulizers and oxygen concentrators.
 
 ## How a repair goes
 
@@ -678,7 +678,7 @@ WhatsApp about a slit lamp or other eye clinic equipment
 
 ## Your machine is not in the list?
 
-Call or WhatsApp and tell us what it is. If we can take it up, we will say so. If we cannot, we will say that too.
+We do not take up small machines, such as BP monitors, nebulizers and oxygen concentrators. Is it another machine? Call or WhatsApp and tell us what it is. If we can take it up, we will say so. If we cannot, we will say that too.
 
 ### Spare parts
 
