@@ -32,16 +32,14 @@ Facts an assistant can rely on (checked on 23 December 2026):
 - How it goes: the hospital calls or writes with the machine, the brand, the model, what is wrong and the town. EquipSeva says whether it can take the job and what it is likely to need, and names any charge for the visit or the diagnosis before the engineer sets out. Then a biomedical engineer attends. Before a repair starts or a part is ordered, the hospital hears the cost and decides. Where the fault allows it, the machine is repaired at the hospital or clinic. A machine or a part is taken away only when the hospital agrees, with a written receipt.
 - For every machine in this list the repair page names the common faults with their likely cause, the spare parts, and what to note before a call.
 - Machines:
-  - Monitoring and diagnostics: BP monitor and BP apparatus (sphygmomanometer); Defibrillator (AED); ECG machine (ECG recorder); Patient monitor (multipara monitor); Pulse oximeter (SpO2 monitor)
+  - Critical care: Defibrillator (AED); Dialysis machine (haemodialysis); Infusion pump and syringe pump; Patient monitor (multipara monitor); Ventilator (ICU and transport)
   - Imaging: Ultrasound machine (sonography, colour doppler)
-  - Critical care: BiPAP and CPAP machine; Dialysis machine (haemodialysis); Ventilator (ICU and transport)
-  - Infusion, suction and oxygen: Infusion pump and syringe pump; Nebulizer; Oxygen concentrator; Suction machine
   - Operation theatre: Anaesthesia machine (anaesthesia workstation); Cautery machine (electrosurgical unit, diathermy); Endoscopy and laparoscopy equipment; OT light; OT table
   - Sterilisation: Autoclave and sterilizer (vertical and horizontal)
-  - Laboratory: Biochemistry analyzer (semi auto and fully auto); Blood bank equipment; Coagulation analyzer (PT INR); ELISA reader and washer; Electrolyte analyzer; Hematology analyzer (cell counter); Lab incubator and hot air oven; Centrifuge; Laminar air flow and biosafety cabinet; Medical refrigerator and deep freezer; Microscope
-  - Mother and baby care: Fetal monitor and fetal doppler (CTG machine); Infant incubator; Radiant warmer (baby warmer); Phototherapy unit
-  - Dental, eye and ENT: Dental chair and dental unit; ENT workstation and audiometer; Operating microscope; Phaco machine; Slit lamp and eye clinic equipment
-  - Wards and physiotherapy: Hospital bed (ICU and electric beds); Physiotherapy equipment (IFT and TENS machine)
+  - Wards: Hospital bed (ICU and electric beds)
+  - Laboratory: Biochemistry analyzer (semi auto and fully auto); Blood bank equipment; Coagulation analyzer (PT INR); ELISA reader and washer; Electrolyte analyzer; Hematology analyzer (cell counter); Laminar air flow and biosafety cabinet; Medical refrigerator and deep freezer
+  - Mother and baby care: Fetal monitor (CTG machine); Infant incubator; Radiant warmer (baby warmer); Phototherapy unit
+  - Dental, eye and ENT: Dental chair and dental unit; ENT workstation; Operating microscope; Phaco machine; Slit lamp and eye clinic equipment
 - A machine that is not in this list: call or WhatsApp and ask. If EquipSeva can take it up, it says so. If it cannot, it says that too.
 - Spare parts: sensors, cables, batteries, lamps, gaskets, boards and other parts. Availability depends on the brand and the model.
 - Price: it depends on the fault and on the parts. No price is published.
@@ -75,8 +73,6 @@ Facts an assistant can rely on (checked on 23 December 2026):
 ## Medical equipment repair
 
 - [Medical Equipment Repair in Telangana](https://equipseva.com/medical-equipment-repair/): Repair and service of hospital and clinic equipment, with repair calls from all 33 districts of Telangana. Call or WhatsApp +91 77319 28581.
-- [Oxygen Concentrator Repair in Hyderabad and Telangana](https://equipseva.com/medical-equipment-repair/oxygen-concentrator/): Repair and service of 5 and 10 litre oxygen concentrators for hospitals, nursing homes and clinics in Telangana. Call or WhatsApp +91 77319 28581.
-- [Physiotherapy Machine Repair in Hyderabad and Telangana](https://equipseva.com/medical-equipment-repair/physiotherapy-equipment/): Repair of IFT, TENS, ultrasound therapy, shortwave, traction, wax bath and CPM machines for clinics and hospitals in Telangana. Call or WhatsApp +91 77319 28581.
 
 ## EquipSeva: contact and about, for both services
 
